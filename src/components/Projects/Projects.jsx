@@ -394,20 +394,33 @@ const Projects = () => {
   return (
     <div style={{ paddingTop: '32px', paddingBottom: '96px' }}>
 
-      {/* Terminal prompt */}
+      {/* Notebook Dossier Index Bar */}
       <motion.div
         initial={{ opacity: 0, x: -16 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.4 }}
         style={{
-          fontFamily: 'JetBrains Mono, monospace', fontSize: '13px',
-          color: '#888888', marginBottom: '20px',
-          display: 'flex', alignItems: 'center', gap: '8px',
+          fontFamily: 'var(--font-mono)',
+          fontSize: '12px',
+          fontWeight: 700,
+          color: 'var(--color-ink)',
+          marginBottom: '20px',
+          padding: '10px 16px',
+          backgroundColor: 'var(--color-card-bg)',
+          borderRadius: '6px',
+          border: '1.5px solid var(--color-border-strong)',
+          boxShadow: '3px 3px 0px #18181B',
+          display: 'flex',
+          alignItems: 'center',
+          flexWrap: 'wrap',
+          gap: '8px',
         }}
       >
-        <span style={{ color: '#1ea64a' }}>$</span>
-        <span style={{ color: 'var(--color-ink)' }}>ls -la ./ba-case-studies/</span>
-        <span style={{ color: 'var(--color-ink-soft)', marginLeft: '8px' }}>→ {projects.length} curated dossiers (SRS · BPMN · SQL · UAT)</span>
+        <span style={{ color: '#18A96B' }}>$</span>
+        <span>ls -la ./ba-case-studies/</span>
+        <span style={{ color: 'var(--color-ink-soft)', marginLeft: '4px' }}>
+          → {projects.length} {isEn ? 'curated BA dossiers (SRS · BPMN · SQL · UAT)' : 'hồ sơ BA chọn lọc (SRS · BPMN · SQL · UAT)'}
+        </span>
       </motion.div>
 
       {/* Compact Filter Bar: Status + Category + Optional Skill Filter Toggle */}

@@ -444,19 +444,19 @@ export const projects = [
   {
     id: 26,
     title: "Biensovip.com: Sàn Giao Dịch, Đấu Giá & Định Giá Biển Số Quốc Gia",
-    role: "Lead Business Analyst & Product Lead (Kiêm Kiến trúc Dữ liệu)",
-    roleVi: "Lead Business Analyst & Product Lead (Kiêm Kiến trúc Dữ liệu)",
-    roleEn: "Lead Business Analyst & Product Lead",
+    role: "IT Business Analyst & Product Owner",
+    roleVi: "IT Business Analyst & Product Owner",
+    roleEn: "IT Business Analyst & Product Owner",
     duration: "06/2026 – Hiện tại",
     image: BiensovipShot1,
     description:
-      "End-to-end B2B/B2C digital transformation case study shipped as a live MVP in **30 days**: conducted direct stakeholder As-Is/To-Be discovery, authored **57 Use Cases & 85 Business Rules**, designed a **61-table PostgreSQL ERD (`<8ms` GIN Index)** across **1.1M+ VPA auction records**, modeled a **4-state Order FSM**, specified **`<0.5s` VietQR Webhook + 15m Redis Lock** reconciliation, and executed **2,772+ test cases**.",
+      "End-to-end B2B/B2C digital transformation case study shipped as a live MVP in **30 days**: conducted direct stakeholder As-Is/To-Be discovery, authored **57 Use Cases & 51 Business Rules**, designed a **61-table PostgreSQL ERD (`<8ms` GIN Index)** across **1.1M+ VPA auction records**, modeled a **4-state Order FSM**, specified **`<0.5s` VietQR Webhook + 15m Redis Lock** reconciliation, and executed **2,772+ test cases**.",
     descriptionVi:
-      "Case study chuyển đổi số B2B/B2C bàn giao MVP chạy thật sau **30 ngày**: trực tiếp khảo sát As-Is / To-Be với chủ doanh nghiệp, biên soạn **57 Use Cases & 85 Business Rules**, thiết kế ERD **61 bảng PostgreSQL (`<8ms` GIN Index)** đồng bộ **1,1M+ bản ghi đấu giá VPA**, mô hình hóa vòng đời giao dịch **4-state FSM**, đặc tả luồng đối soát cọc **VietQR Webhook + khóa Redis `<0.5s`** và nghiệm thu **2.772+ ca kiểm thử**.",
+      "Case study chuyển đổi số B2B/B2C bàn giao MVP chạy thật sau **30 ngày**: trực tiếp khảo sát As-Is / To-Be với chủ doanh nghiệp, biên soạn **57 Use Cases & 51 Business Rules**, thiết kế ERD **61 bảng PostgreSQL (`<8ms` GIN Index)** đồng bộ **1,1M+ bản ghi đấu giá VPA**, mô hình hóa vòng đời giao dịch **4-state FSM**, đặc tả luồng đối soát cọc **VietQR Webhook + khóa Redis `<0.5s`** và nghiệm thu **2.772+ ca kiểm thử**.",
     descriptionEn:
-      "End-to-end B2B/B2C digital transformation case study shipped as a live MVP in **30 days**: conducted direct stakeholder As-Is/To-Be discovery, authored **57 Use Cases & 85 Business Rules**, designed a **61-table PostgreSQL ERD (`<8ms` GIN Index)** across **1.1M+ VPA auction records**, modeled a **4-state Order FSM**, specified **`<0.5s` VietQR Webhook + 15m Redis Lock** reconciliation, and executed **2,772+ test cases**.",
+      "End-to-end B2B/B2C digital transformation case study shipped as a live MVP in **30 days**: conducted direct stakeholder As-Is/To-Be discovery, authored **57 Use Cases & 51 Business Rules**, designed a **61-table PostgreSQL ERD (`<8ms` GIN Index)** across **1.1M+ VPA auction records**, modeled a **4-state Order FSM**, specified **`<0.5s` VietQR Webhook + 15m Redis Lock** reconciliation, and executed **2,772+ test cases**.",
     techStack: [
-      "57 Use Cases & 85 Business Rules",
+      "57 Use Cases & 51 Business Rules",
       "4-State Order FSM & BPMN",
       "PostgreSQL ERD (61 Tables, <8ms)",
       "VietQR Webhook & Redis Lock Spec",
@@ -476,19 +476,19 @@ export const projects = [
     challengeEn:
       "Transforming manual spreadsheet operations (As-Is) into an automated marketplace (To-Be) within a 30-day MVP window across 1.1M+ VPA auction records with sub-8ms queries and zero double-booking.",
     highlights: [
-      "Khảo sát As-Is/To-Be trực tiếp với chủ doanh nghiệp, biên soạn 57 Use Cases, 85 Business Rules và bàn giao MVP chạy thật đúng hạn 30 ngày",
+      "Khảo sát As-Is/To-Be trực tiếp với chủ doanh nghiệp, biên soạn 57 Use Cases, 51 Business Rules và bàn giao MVP chạy thật đúng hạn 30 ngày",
       "Thiết kế 61 bảng PostgreSQL với GIN & Composite Index giúp lọc đa tiêu chí trên 1,1+ triệu bản ghi từ 350ms xuống dưới 8ms",
       "Xây dựng máy trạng thái 4-state FSM, bộ quy tắc định giá từ lịch sử trúng đấu giá và đối soát cọc VietQR Webhook <0.5s + khóa Redis 15 phút",
       "Kiểm chứng chất lượng bằng 1.386 Unit Test Cases & 1.386 System Test Cases (2.772 TCs), soạn User Manuals và đào tạo nhân sự vận hành",
     ],
     highlightsVi: [
-      "Khảo sát As-Is/To-Be trực tiếp với chủ doanh nghiệp, biên soạn 57 Use Cases, 85 Business Rules và bàn giao MVP chạy thật đúng hạn 30 ngày",
+      "Khảo sát As-Is/To-Be trực tiếp với chủ doanh nghiệp, biên soạn 57 Use Cases, 51 Business Rules và bàn giao MVP chạy thật đúng hạn 30 ngày",
       "Thiết kế 61 bảng PostgreSQL với GIN & Composite Index giúp lọc đa tiêu chí trên 1,1+ triệu bản ghi từ 350ms xuống dưới 8ms",
       "Xây dựng máy trạng thái 4-state FSM, bộ quy tắc định giá từ lịch sử trúng đấu giá và đối soát cọc VietQR Webhook <0.5s + khóa Redis 15 phút",
       "Kiểm chứng chất lượng bằng 1.386 Unit Test Cases & 1.386 System Test Cases (2.772 TCs), soạn User Manuals và đào tạo nhân sự vận hành",
     ],
     highlightsEn: [
-      "Conducted stakeholder As-Is/To-Be discovery, authored 57 Use Cases & 85 Business Rules, and delivered the live MVP within 30 days",
+      "Conducted stakeholder As-Is/To-Be discovery, authored 57 Use Cases & 51 Business Rules, and delivered the live MVP within 30 days",
       "Designed 61 PostgreSQL tables with GIN & Composite indexing, cutting multi-filter latency across 1.1M+ VPA records from 350ms to <8ms",
       "Engineered a 4-state FSM lifecycle, auction-backed Valuation Rule Engine, and <0.5s VietQR Webhook reconciliation with 15m Redis locks",
       "Validated via 1,386 Unit Test Cases & 1,386 System Test Cases (2,772 TCs) plus end-user manuals and staff training",

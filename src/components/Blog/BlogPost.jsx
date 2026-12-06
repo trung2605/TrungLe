@@ -134,7 +134,7 @@ const BlogPost = () => {
         if (slugLower.includes('mchub') && titleLower.includes('mc hub')) return true;
         if (slugLower.includes('job-finder') && titleLower.includes('job finder')) return true;
         if (slugLower.includes('jobfinder') && titleLower.includes('job finder')) return true;
-        if (slugLower.includes('servlets') && titleLower.includes('dola bakery')) return true;
+        if (slugLower.includes('dreamers') && titleLower.includes('dreamers')) return true;
         return false;
     });
 

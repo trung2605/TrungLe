@@ -118,7 +118,7 @@ export const CustomFollowerCursor = () => {
  * Circular SVG stamp with 360-degree continuously spinning <textPath> ring.
  */
 export const SpinningStickerBadge = ({
-  text = 'IT BUSINESS ANALYST • SRS • BPMN • UAT • ',
+  text = 'IT BUSINESS ANALYST • SRS • ',
   fill = '#F5C242',
   ink = '#18181B',
   centerBg = '#18181B',
@@ -179,9 +179,9 @@ export const SpinningStickerBadge = ({
       />
       <g className="gmmn-sticker-spin">
         <text
-          fontSize="9.6"
+          fontSize="8.8"
           fontWeight="800"
-          letterSpacing="1.55"
+          letterSpacing="1.35"
           fill={ink}
           fontFamily="var(--font-mono)"
         >
@@ -267,8 +267,8 @@ export const FloatingActionBubble = () => {
         size={94}
         text={
           isEn
-            ? 'IT BUSINESS ANALYST • SRS & BPMN DOSSIER • '
-            : 'HỒ SƠ IT BUSINESS ANALYST • SRS & UAT • '
+            ? 'IT BA DOSSIER • SRS & UAT • '
+            : 'HỒ SƠ IT BA • SRS & BPMN • '
         }
         fill="#F5C242"
         ink="#18181B"

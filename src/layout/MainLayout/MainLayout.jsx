@@ -11,7 +11,6 @@ import SeoHeadManager from '../../common/SeoHeadManager';
 import CommandPalette from '../../components/ui/CommandPalette';
 import InstallPrompt from '../../common/InstallPrompt';
 import RecruiterMatch from '../../components/RecruiterMatch/RecruiterMatch';
-import SideStreams from '../../components/ui/SideStreams/SideStreams';
 import { CustomFollowerCursor, FloatingActionBubble } from '../../animations/InteractiveEffects';
 
 const MainLayout = () => {
@@ -37,7 +36,6 @@ const MainLayout = () => {
             <ScrollProgressBar />
             <CommandPalette />
             <InstallPrompt />
-            {!isServicesPage && <SideStreams />}
             <RecruiterMatch open={recruiterMatchOpen} onOpenChange={setRecruiterMatchOpen} />
 
             {/* Tactile Pill Stamp Floating Button for Recruiters */}

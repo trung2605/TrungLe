@@ -838,24 +838,24 @@
   ],
   "educationItems": [
     {
-      "degree": "Founder, Head of Technology & Software Architect (SynapForge)",
-      "description": "Founder & Head of Technology at **SynapForge Venture Studio**. Directly architecting systems, standardizing Clean Architecture, and leading key technology ventures: **biensovip.com**, **The MC Hub**, and **BrandHub**, serving enterprise clients and thousands of end users."
+      "degree": "IT Business Analyst & Product Team Lead (SynapForge Solutions)",
+      "description": "Leading stakeholder elicitation, **BRD / SRS authoring (370+ Atomic FRs)**, **BPMN 2.0 / UML / 4-State FSM** modeling, **Figma Prototyping**, and **2,500+ UAT test scenarios** across live commercial platforms (**Biensovip.com**, **BrandHub**, **The MC Hub**) with a 5-member Scrum team."
     },
     {
-      "degree": "Software Developer Intern (FPT Software)",
-      "description": "Engineered enterprise applications using OutSystems Reactive Web within professional Agile/Scrum teams at FPT Software. Directly debugged, optimized database performance, and refactored codebase following 4-Layer Architecture."
+      "degree": "Requirements & Data Verification Intern (FPT Software)",
+      "description": "Worked in an **Agile/Scrum** enterprise delivery team at FPT Software Da Nang: analyzing SRS and User Stories, clarifying business rules with BAs and developers, writing **SQL** verification queries, and testing **RESTful APIs** in Postman."
     },
     {
-      "degree": "Bachelor of Software Engineering (FPT University)",
-      "description": "Pursuing **Software Engineering** at FPT University with **GPA 3.3/4.0 (8.2/10.0)**. Awarded **Winner of Hackathon Computer Vision 2026**, **National Finalist at InnoCodeCamp 2025**, and **Co-Author of International Scientific Paper (ICTA 2026)**."
+      "degree": "Bachelor of Software Engineering (FPT University · Grad 12/2026)",
+      "description": "Graduated in **Software Engineering** at FPT University with **GPA 3.4/4.0** and Honorable Student of the Semester. **1st Place Winner at Hackathon Computer Vision 2026 (SIT Singapore)**, **Co-Author of ICTA 2026 International Paper**, and **InnoCodeCamp 2025 National Finalist**."
     },
     {
-      "degree": "FPT Student Exchange Representative (International Exchange)",
-      "description": "Selected as FPT University student representative in the **International Student Exchange Programme** in **Kuala Lumpur, Malaysia** (12/2023). Broadened cross-cultural academic perspective and professional English communication (IELTS 6.0)."
+      "degree": "International Student Exchange Representative (TAR UMT Malaysia)",
+      "description": "Selected representative for the **International Study Abroad Programme** at **TAR UMT University, Kuala Lumpur, Malaysia** (12/2023), strengthening cross-cultural teamwork and professional English communication (**IELTS Academic 6.0**)."
     },
     {
-      "degree": "High School Diploma (Phan Chau Trinh High School)",
-      "description": "Graduated from Phan Chau Trinh High School with **GPA 9.0/10.0**. Built a strong foundation in mathematics, algorithms, and public speaking."
+      "degree": "High School Diploma (Phan Chau Trinh High School, Da Nang)",
+      "description": "Graduated from Phan Chau Trinh High School with **GPA 9.2/10.0**, winning 1st Place in Live Q&A Interview & 1st Runner-up Overall at the school Talent Contest."
     }
   ],
   "memoryItems": [

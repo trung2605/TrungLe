@@ -838,24 +838,24 @@
   ],
   "educationItems": [
     {
-      "degree": "Founder, Head of Technology & Software Architect (SynapForge)",
-      "description": "Founder & Head of Technology tại **SynapForge Venture Studio**. Trực tiếp thiết kế kiến trúc hệ thống, chuẩn hóa Clean Architecture và dẫn dắt phát triển các sản phẩm công nghệ trọng điểm: **biensovip.com**, **The MC Hub** và **BrandHub**, phục vụ khách hàng doanh nghiệp và hàng nghìn người dùng cuối."
+      "degree": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm (SynapForge Solutions)",
+      "description": "Chủ trì phân tích nghiệp vụ, chuẩn hóa tài liệu **BRD / SRS (370+ Atomic FRs)**, vẽ sơ đồ **BPMN 2.0 / UML / 4-State FSM**, thiết kế **Figma Prototype** và điều phối **2.500+ kịch bản nghiệm thu UAT** cho các sản phẩm vận hành thực tế (**Biensovip.com**, **BrandHub**, **The MC Hub**) cùng đội ngũ 5 thành viên."
     },
     {
-      "degree": "Thực tập sinh Software Developer (FPT Software)",
-      "description": "Phát triển các ứng dụng doanh nghiệp sử dụng OutSystems Reactive Web trong môi trường Agile/Scrum chuẩn FSoft. Trực tiếp debug, tối ưu hóa cơ sở dữ liệu và tái cấu trúc mã nguồn theo 4-Layer Architecture."
+      "degree": "Thực tập sinh Phân tích Yêu cầu & Kiểm chứng Dữ liệu (FPT Software)",
+      "description": "Làm việc trong dự án phần mềm doanh nghiệp theo mô hình **Agile/Scrum** tại FPT Software Đà Nẵng: đọc hiểu đặc tả yêu cầu (SRS / User Stories), làm rõ quy tắc nghiệp vụ cùng BA/Dev, viết truy vấn **SQL** kiểm chứng dữ liệu và kiểm thử **RESTful API** trên Postman."
     },
     {
-      "degree": "Cử nhân Kỹ thuật Phần mềm (Software Engineering)",
-      "description": "Theo học chuyên ngành **Kỹ thuật Phần mềm** tại Đại học FPT với **GPA 3.3/4.0 (8.2/10.0)**. Đạt **Quán quân Hackathon Computer Vision 2026**, **Chung kết Toàn quốc InnoCodeCamp 2025**, và là **Đồng tác giả Bài báo Khoa học Quốc tế ICTA 2026**."
+      "degree": "Cử nhân Kỹ thuật Phần mềm (Đại học FPT · Tốt nghiệp 12/2026)",
+      "description": "Tốt nghiệp chuyên ngành **Kỹ thuật Phần mềm** tại Đại học FPT với **GPA 3.4/4.0**, Danh hiệu Sinh viên Giỏi Học kỳ. Đạt **Quán quân Hackathon Computer Vision 2026 (SIT Singapore)**, **Đồng tác giả Bài báo Khoa học Quốc tế ICTA 2026** và **Đội trưởng Chung kết Toàn quốc InnoCodeCamp 2025**."
     },
     {
-      "degree": "Đại diện Trao đổi Sinh viên Quốc tế (FPT Student Exchange)",
-      "description": "Đại diện sinh viên FPT University tham gia **Chương trình Trao đổi Sinh viên Quốc tế** tại **Kuala Lumpur, Malaysia** (12/2023). Mở rộng góc nhìn học thuật đa văn hóa, phát triển kỹ năng giao tiếp quốc tế và tiếng Anh chuyên ngành (IELTS 6.0)."
+      "degree": "Đại diện Sinh viên Chương trình Trao đổi Quốc tế (TAR UMT Malaysia)",
+      "description": "Đại diện sinh viên Đại học FPT tham gia **Chương trình Du học Chuyển tiếp Quốc tế** tại **Đại học TAR UMT, Kuala Lumpur, Malaysia** (12/2023), phát triển tư duy làm việc đa văn hóa và giao tiếp tiếng Anh chuyên ngành (**IELTS Academic 6.0**)."
     },
     {
-      "degree": "Bằng Tốt nghiệp THPT (Chuyên Phan Châu Trinh)",
-      "description": "Tốt nghiệp Trường THPT Chuyên Phan Châu Trinh với **GPA 9.0/10.0**. Nền tảng tư duy toán học, thuật toán và khả năng diễn đạt trước công chúng vững chắc."
+      "degree": "Bằng Tốt nghiệp THPT (Trường THPT Phan Châu Trinh, Đà Nẵng)",
+      "description": "Tốt nghiệp Trường THPT Phan Châu Trinh với **GPA 9.2/10.0**, Giải Nhất Phần thi Ứng xử & Á quân Chung cuộc Tài năng Thanh lịch toàn trường — nền tảng tư duy logic và trình bày trước đám đông."
     }
   ],
   "memoryItems": [

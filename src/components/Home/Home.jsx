@@ -293,11 +293,12 @@ const Home = () => {
           }}
         >
           <SpinningStickerBadge
-            text="IT BUSINESS ANALYST • BRD • SRS • BPMN 2.0 • "
-            centerText="370+"
+            text="IT BUSINESS ANALYST • SRS • "
+            centerTopText="370+"
+            centerBottomText="SRS"
             size={108}
-            bg="#F5C242"
-            color="#18181B"
+            fill="#F5C242"
+            ink="#18181B"
           />
         </div>
 

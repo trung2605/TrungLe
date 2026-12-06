@@ -160,7 +160,7 @@ const Contact = () => {
   const mailtoFallbackUrl = generateMailtoLink(formData);
 
   return (
-    <div style={{ paddingTop: '28px', paddingBottom: '96px', maxWidth: '1200px', margin: '0 auto', paddingLeft: '16px', paddingRight: '16px' }}>
+    <div style={{ paddingTop: '28px', paddingBottom: '96px', width: '100%', maxWidth: '100%', margin: '0 auto' }}>
 
       {/* ── 1. HEADER SECTION ── */}
       <motion.div
@@ -629,6 +629,7 @@ const Contact = () => {
             {/* STATUS NOTIFICATIONS */}
             {submitStatus === 'success' && (
               <motion.div
+                data-testid="contact-status-success"
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 style={{
@@ -654,6 +655,7 @@ const Contact = () => {
 
             {submitStatus === 'error' && (
               <motion.div
+                data-testid="contact-status-error"
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 style={{
@@ -721,6 +723,7 @@ const Contact = () => {
                     {isEn ? 'Your Name *' : 'Họ và tên của bạn *'}
                   </label>
                   <input
+                    data-testid="contact-name"
                     type="text"
                     name="name"
                     value={formData.name}
@@ -750,6 +753,7 @@ const Contact = () => {
                     {isEn ? 'Your Email *' : 'Địa chỉ Email phản hồi *'}
                   </label>
                   <input
+                    data-testid="contact-email"
                     type="email"
                     name="email"
                     value={formData.email}
@@ -780,6 +784,7 @@ const Contact = () => {
                   {isEn ? 'Subject' : 'Tiêu đề trao đổi'}
                 </label>
                 <input
+                  data-testid="contact-subject"
                   type="text"
                   name="subject"
                   value={formData.subject}
@@ -808,6 +813,7 @@ const Contact = () => {
                   {isEn ? 'Message Details *' : 'Nội dung chi tiết *'}
                 </label>
                 <textarea
+                  data-testid="contact-message"
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
@@ -835,6 +841,7 @@ const Contact = () => {
               </div>
 
               <Button
+                data-testid="contact-submit"
                 type="submit"
                 disabled={isSubmitting}
                 variant="primary"
@@ -859,7 +866,7 @@ const Contact = () => {
                 ) : (
                   <>
                     <FaPaperPlane size={13} />
-                    <span>{isEn ? 'Send Message Directly' : 'Gửi Tin Nhắn Trực Tiếp'}</span>
+                    <span>{isEn ? 'Send message directly' : 'Gửi tin nhắn trực tiếp'}</span>
                   </>
                 )}
               </Button>

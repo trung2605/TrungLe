@@ -162,7 +162,7 @@ const Navigation = ({ onOpenRecruiterMatch }) => {
       </AnimatePresence>
 
       {/* Left Cluster: Pink Target Badge + Full-Height Flush Tab Items */}
-      <div style={{ display: 'flex', alignItems: 'center', height: '100%', gap: '0px' }}>
+      <div style={{ display: 'flex', alignItems: 'center', height: '100%', gap: '0px', position: 'relative', zIndex: 56 }}>
         {/* Pink Circular Target Icon (Robin top-left mark) */}
         <Link
           to="/"
@@ -453,7 +453,7 @@ const Navigation = ({ onOpenRecruiterMatch }) => {
       </div>
 
       {/* Right Cluster: 3 Colorful Circular Coins + Boxed ♥ CONTACT Button (Robin signature) */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0, position: 'relative', zIndex: 56 }}>
         {/* Coin 1 (Mustard Yellow): Theme Toggle */}
         <button
           onClick={toggleTheme}

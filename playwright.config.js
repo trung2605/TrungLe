@@ -1,5 +1,7 @@
 const { defineConfig, devices } = require('@playwright/test');
 
+const browserChannel = process.env.PW_CHANNEL || undefined;
+
 module.exports = defineConfig({
   testDir: './e2e',
   fullyParallel: true,
@@ -10,19 +12,20 @@ module.exports = defineConfig({
   use: {
     baseURL: 'http://localhost:3000',
     trace: 'on-first-retry',
+    ...(browserChannel ? { channel: browserChannel } : {}),
   },
   projects: [
     {
       name: 'Desktop Chrome',
-      use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 800 } },
+      use: { ...devices['Desktop Chrome'], ...(browserChannel ? { channel: browserChannel } : {}), viewport: { width: 1280, height: 800 } },
     },
     {
       name: 'Mobile Chrome',
-      use: { ...devices['Pixel 5'] },
+      use: { ...devices['Pixel 5'], ...(browserChannel ? { channel: browserChannel } : {}) },
     },
   ],
   webServer: {
-    command: 'npm start',
+    command: process.env.PW_SERVE_CMD || 'npm start',
     url: 'http://localhost:3000',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,

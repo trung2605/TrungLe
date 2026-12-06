@@ -7,10 +7,7 @@ import { FaChevronLeft, FaChevronRight, FaDownload, FaSpinner, FaFolderOpen, FaE
 import { useTranslation } from 'react-i18next';
 import { personalInfo } from '../../data';
 
-pdfjs.GlobalWorkerOptions.workerSrc = new URL(
-    'pdfjs-dist/build/pdf.worker.min.mjs',
-    import.meta.url
-).toString();
+pdfjs.GlobalWorkerOptions.workerSrc = `${process.env.PUBLIC_URL || ''}/pdf.worker.min.js`;
 
 const CV_VERSIONS = [
     {
@@ -250,11 +247,46 @@ const ResumeViewer = () => {
             </div>
 
             {failed ? (
-                <div style={{ textAlign: 'center', padding: '64px 0', color: 'var(--color-ink-soft)' }}>
-                    <p>{t('resume.viewerFailed')}</p>
-                    <a href={activeCv.file || personalInfo.cv} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-ink)' }}>
-                        {t('resume.openInNewTab')}
-                    </a>
+                <div style={{
+                    backgroundColor: 'var(--color-surface)',
+                    borderRadius: '8px',
+                    border: '2px solid #18181B',
+                    boxShadow: '6px 6px 0px #18181B',
+                    padding: '16px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '12px',
+                }}>
+                    <iframe
+                        title={isEn ? activeCv.titleEn : activeCv.titleVi}
+                        src={`${activeCv.file}#view=FitH`}
+                        style={{
+                            width: '100%',
+                            height: 'min(85vh, 1120px)',
+                            border: '1.5px solid #18181B',
+                            borderRadius: '6px',
+                            backgroundColor: '#FFFFFF',
+                        }}
+                    />
+                    <div style={{ textAlign: 'right' }}>
+                        <a
+                            href={activeCv.file || personalInfo.cv}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                gap: '6px',
+                                fontFamily: 'var(--font-mono)',
+                                fontSize: '12px',
+                                fontWeight: 700,
+                                color: 'var(--color-ink)',
+                                textDecoration: 'underline',
+                            }}
+                        >
+                            {t('resume.openInNewTab')} <FaExternalLinkAlt size={10} />
+                        </a>
+                    </div>
                 </div>
             ) : (
                 <motion.div
