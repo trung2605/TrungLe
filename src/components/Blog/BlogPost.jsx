@@ -134,7 +134,6 @@ const BlogPost = () => {
         if (slugLower.includes('mchub') && titleLower.includes('mc hub')) return true;
         if (slugLower.includes('job-finder') && titleLower.includes('job finder')) return true;
         if (slugLower.includes('jobfinder') && titleLower.includes('job finder')) return true;
-        if (slugLower.includes('dreamers') && titleLower.includes('dreamers')) return true;
         return false;
     });
 
@@ -297,8 +296,8 @@ const BlogPost = () => {
                     </div>
                     <p style={{ fontSize: '14.5px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
                         {isEn
-                            ? "IT Business Analyst & Product Team Lead at SynapForge Solutions. Authored 370+ Atomic FRs (SRS), BPMN 2.0/UML/FSM models, 61-table SQL schemas, and 2,500+ UAT test cases. Winner of SIT Singapore CV Hackathon 2026 & ICTA 2026 Co-Author."
-                            : "IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions. Chuẩn hóa 370+ yêu cầu SRS nguyên tử, mô hình BPMN 2.0/UML/FSM, 61 bảng SQL và 2.500+ kịch bản UAT. Quán quân Hackathon tại SIT Singapore 2026 & Đồng tác giả ICTA 2026."}
+                            ? "IT Business Analyst & Product Team Lead at SynapForge Solutions. Authored 374 Atomic FRs (SRS), 460+ Visual Paradigm BPMN/UML/ERD models, 97-table PostgreSQL schemas, and 8,872 Unit & UAT test cases. Winner of SIT Singapore CV Hackathon 2026 & ICTA 2026 Co-Author."
+                            : "IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions. Chuẩn hóa 374 Atomic FRs (SRS), 460+ sơ đồ Visual Paradigm BPMN/UML/ERD, thiết kế đến 97 bảng PostgreSQL và nghiệm thu 8.872 ca kiểm thử UAT. Quán quân Hackathon tại SIT Singapore 2026 & Đồng tác giả ICTA 2026."}
                     </p>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', paddingTop: '8px' }}>
                         <Link

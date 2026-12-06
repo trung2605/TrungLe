@@ -27,8 +27,8 @@ export const PROJECT_MILESTONE_MAP = {
     milestoneId: 1,
     titleVi: "SynapForge Solutions (Biensovip.com)",
     titleEn: "SynapForge Solutions (Biensovip.com)",
-    roleVi: "Lead Business Analyst & Product Lead",
-    roleEn: "Lead Business Analyst & Product Lead",
+    roleVi: "IT Business Analyst & Product Owner",
+    roleEn: "IT Business Analyst & Product Owner",
     color: "#059669",
     bg: "#ecfdf5",
     border: "#a7f3d0"
@@ -37,11 +37,31 @@ export const PROJECT_MILESTONE_MAP = {
     milestoneId: 1,
     titleVi: "SynapForge Solutions (BrandHub SaaS)",
     titleEn: "SynapForge Solutions (BrandHub SaaS)",
-    roleVi: "IT Business Analyst & QA/UAT Lead (Nhóm 5 thành viên)",
-    roleEn: "IT Business Analyst & QA/UAT Lead (Team of 5)",
+    roleVi: "Lead Business Analyst & QA/UAT Lead (Nhóm 5 thành viên)",
+    roleEn: "Lead Business Analyst & QA/UAT Lead (Team of 5)",
     color: "#6366f1",
     bg: "#eef2ff",
     border: "#c7d2fe"
+  },
+  11: {
+    milestoneId: 1,
+    titleVi: "SynapForge Solutions (The MC Hub)",
+    titleEn: "SynapForge Solutions (The MC Hub)",
+    roleVi: "Lead Business Analyst & Product Lead (Nhóm 6 thành viên)",
+    roleEn: "Lead Business Analyst & Product Lead (Team of 6)",
+    color: "#7c3aed",
+    bg: "#faf5ff",
+    border: "#ddd6fe"
+  },
+  1: {
+    milestoneId: 3,
+    titleVi: "Đại học FPT (JobFinder Platform)",
+    titleEn: "FPT University (JobFinder Platform)",
+    roleVi: "IT Business Analyst & Backend Lead (56 Atomic FRs · 1,292 TCs)",
+    roleEn: "IT Business Analyst & Backend Lead (56 Atomic FRs · 1,292 TCs)",
+    color: "#0891b2",
+    bg: "#ecfeff",
+    border: "#a5f3fc"
   },
   24: {
     milestoneId: 3,
@@ -52,84 +72,14 @@ export const PROJECT_MILESTONE_MAP = {
     color: "#7c3aed",
     bg: "#faf5ff",
     border: "#ddd6fe"
-  },
-  11: {
-    milestoneId: 1,
-    titleVi: "SynapForge Solutions (The MC Hub)",
-    titleEn: "SynapForge Solutions (The MC Hub)",
-    roleVi: "Product Business Analyst & Team Lead (Nhóm 6 thành viên)",
-    roleEn: "Product Business Analyst & Team Lead (Team of 6)",
-    color: "#7c3aed",
-    bg: "#faf5ff",
-    border: "#ddd6fe"
-  },
-  1: {
-    milestoneId: 3,
-    titleVi: "Đại học FPT (JobFinder Platform)",
-    titleEn: "FPT University (JobFinder Platform)",
-    roleVi: "Business Analyst & Backend Coordinator (56 Atomic FRs)",
-    roleEn: "Business Analyst & Backend Coordinator (56 Atomic FRs)",
-    color: "#0891b2",
-    bg: "#ecfeff",
-    border: "#a5f3fc"
-  },
-  30: {
-    milestoneId: 1,
-    titleVi: "SynapForge Solutions (Live TikTok 3D Ecosystem)",
-    titleEn: "SynapForge Solutions (Live TikTok 3D Ecosystem)",
-    roleVi: "Product Analyst & Realtime Analytics Lead",
-    roleEn: "Product Analyst & Realtime Analytics Lead",
-    color: "#d97706",
-    bg: "#fffbeb",
-    border: "#fde68a"
-  },
-  18: {
-    milestoneId: 3,
-    titleVi: "Đại học FPT (FU_DOC_WEB EdTech & Marketplace)",
-    titleEn: "FPT University (FU_DOC_WEB EdTech & Marketplace)",
-    roleVi: "Product Analyst & Full-Stack Lead",
-    roleEn: "Product Analyst & Full-Stack Lead",
-    color: "#2563eb",
-    bg: "#eff6ff",
-    border: "#bfdbfe"
-  },
-  31: {
-    milestoneId: 1,
-    titleVi: "SynapForge Solutions Portal & 8-Sprint Product Spec",
-    titleEn: "SynapForge Solutions Portal & 8-Sprint Product Spec",
-    roleVi: "IT Business Analyst & Product Scope Lead",
-    roleEn: "IT Business Analyst & Product Scope Lead",
-    color: "#7c3aed",
-    bg: "#faf5ff",
-    border: "#ddd6fe"
-  },
-  13: {
-    milestoneId: 3,
-    titleVi: "Đại học FPT (AgriLink B2B Marketplace)",
-    titleEn: "FPT University (AgriLink B2B Marketplace)",
-    roleVi: "Business & System Analyst (Nhóm 4 thành viên)",
-    roleEn: "Business & System Analyst (4-Member Team)",
-    color: "#059669",
-    bg: "#ecfdf5",
-    border: "#a7f3d0"
-  },
-  3: {
-    milestoneId: 4,
-    titleVi: "Hoạt Động Xã Hội & Cộng Đồng",
-    titleEn: "Community Leadership & Social Impact",
-    roleVi: "Project Lead & Điều phối Vận hành (30+ TNV)",
-    roleEn: "Project Lead & Operations Coordinator (30+ Volunteers)",
-    color: "#059669",
-    bg: "#ecfdf5",
-    border: "#a7f3d0"
   }
 };
 
 export const BRANDHUB_METRICS = [
-  { value: "141", labelVi: "Atomic FRs & Use Cases", labelEn: "Atomic FRs & Use Cases", subVi: "Chuẩn Karl Wiegers SRS", subEn: "Karl Wiegers SRS Standard" },
-  { value: "2.5K+", labelVi: "Test Cases & 320+ E2E", labelEn: "Test Cases & 320+ E2E", subVi: "Playwright Automation", subEn: "Playwright Automation" },
-  { value: "79", labelVi: "Màn hình Mobile App", labelEn: "Mobile App Screens", subVi: "React Native + Web", subEn: "React Native + Web" },
-  { value: "04", labelVi: "Nền tảng MXH Xuất bản", labelEn: "Social Platforms Synced", subVi: "FB, IG, TikTok, Threads", subEn: "FB, IG, TikTok, Threads" },
+  { value: "141", labelVi: "Atomic FRs & Use Cases", labelEn: "Atomic FRs & Use Cases", subVi: "65 BRs & 60 Messages (6 Vai trò)", subEn: "65 BRs & 60 Messages (6 Roles)" },
+  { value: "2,512", labelVi: "Unit & UAT Test Cases", labelEn: "Unit & UAT Test Cases", subVi: "100% Pass Vòng 3 + 320+ E2E", subEn: "100% Round 3 Pass + 320+ E2E" },
+  { value: "97+52", labelVi: "Dual-DB Entities", labelEn: "Dual-DB Entities", subVi: "97 PostgreSQL 17 + 52 MongoDB 7", subEn: "97 PostgreSQL 17 + 52 MongoDB 7" },
+  { value: "79", labelVi: "Màn hình Mobile App", labelEn: "Mobile App Screens", subVi: "150+ VP Diagrams · 16 Sprints", subEn: "150+ VP Diagrams · 16 Sprints" },
   { value: "0%", labelVi: "Tỷ lệ mất tin nhắn (DLQ)", labelEn: "Publishing Loss Rate", subVi: "RabbitMQ Retry lũy thừa", subEn: "Exponential Backoff DLQ" }
 ];
 
@@ -199,15 +149,15 @@ export const BRANDHUB_TEAM_ROLES = [
     roleEn: "IT Business Analyst, Product Lead & QA Lead",
     avatarIcon: "FaUserTie",
     contributionsVi: [
-      "Khảo sát 6 điểm nghẽn vận hành agency và chuẩn hóa 109 yêu cầu thô thành bộ SRS 141 chức năng nguyên tử (Karl Wiegers)",
-      "Mô hình hóa BPMN 2.0 phê duyệt 3 cấp, thiết kế prototype Figma cho Web & 79 màn hình Mobile và quản lý backlog Jira",
-      "Thiết lập ma trận truy vết RTM và chủ trì 2.500+ ca kiểm thử UAT cùng 320+ bộ Playwright E2E tự động",
+      "Khảo sát 6 điểm nghẽn vận hành agency và chuẩn hóa thành bộ Report 1–7 gồm 141 Atomic FRs, 141 Use Cases (UC-001–UC-141), 65 Business Rules & 60 Messages",
+      "Mô hình hóa BPMN 2.0 duyệt 3 cấp, 150+ sơ đồ Visual Paradigm, Dual-DB (97 bảng PG + 52 MongoDB), Figma Web & 79 màn hình Mobile; quản lý 16 Sprint Jira (525 man-days)",
+      "Chủ trì 3 vòng kiểm thử đạt 2.512/2.512 Unit & System/UAT Test Cases (100% Pass Vòng 3) cùng 320+ kịch bản Playwright E2E tự động",
       "Phối hợp thiết kế luồng tích hợp hàng đợi bất đồng bộ RabbitMQ DLQ đảm bảo 0% thất lạc bài xuất bản"
     ],
     contributionsEn: [
-      "Analyzed 6 agency workflow bottlenecks and refined 109 raw requests into a 141-FR Atomic SRS (Karl Wiegers)",
-      "Modeled 3-step BPMN 2.0 approvals, designed Figma prototypes across Web & 79 Mobile screens, and led Jira sprints",
-      "Maintained full RTM traceability and led 2,500+ UAT test cases alongside 320+ automated Playwright E2E suites",
+      "Analyzed 6 agency bottlenecks into a complete Report 1–7 suite: 141 Atomic FRs, 141 Use Cases (UC-001–UC-141), 65 Business Rules & 60 Messages",
+      "Modeled 3-step BPMN 2.0 approvals, 150+ Visual Paradigm figures, Dual-DB (97 PG + 52 Mongo), Figma Web & 79 Mobile screens across 16 Jira Sprints (525 man-days)",
+      "Led 3 verification rounds achieving 2,512/2,512 passing Unit & System/UAT Test Cases (100% Round 3 Pass) plus 320+ Playwright E2E suites",
       "Specified RabbitMQ DLQ asynchronous publishing retry rules ensuring 0% message loss"
     ],
     tech: ["SRS (141 FRs)", "BPMN 2.0", "Figma", "Jira & RTM", "UAT & Playwright"],

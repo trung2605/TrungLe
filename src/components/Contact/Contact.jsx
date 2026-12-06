@@ -602,7 +602,7 @@ const Contact = () => {
                 </span>
               </div>
               <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '12.5px', color: '#4b5563', lineHeight: 1.65 }}>
-                <li>{isEn ? 'Public SRS, BPMN 2.0, ERD & UAT samples ready for review.' : 'Có sẵn kho tài liệu mẫu SRS (370+ FRs), BPMN 2.0, ERD & UAT đối chiếu thực tế.'}</li>
+                <li>{isEn ? 'Public SRS (374 FRs), 460+ VP UML, ERD & 8,872 UAT samples ready.' : 'Có sẵn kho tài liệu mẫu SRS (374 Atomic FRs), 460+ VP UML, ERD & 8.872 ca UAT đối chiếu thực tế.'}</li>
                 <li>{isEn ? 'Flexible relocation & on-site work in HCMC or Da Nang.' : 'Sẵn sàng làm việc trực tiếp (On-site) tại TP. Hồ Chí Minh hoặc TP. Đà Nẵng.'}</li>
                 <li>{isEn ? 'Fast response within 15-30 minutes via Email, Phone, or Zalo.' : 'Phản hồi nhanh trong 15-30 phút qua Email, Điện thoại hoặc Zalo.'}</li>
               </ul>

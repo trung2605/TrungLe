@@ -7,12 +7,12 @@
 - **Full Name:** Lê Trí Trung (English: Le Tri Trung | Handle: `trung2605` / `trungle2605`)
 - **Date of Birth:** May 26, 2005 (26/05/2005)
 - **Location:** Ho Chi Minh City & Da Nang, Vietnam (Open to On-site IT Business Analyst roles)
-- **Target Career Focus:** **IT Business Analyst / Product Analyst** (Elicitation, As-Is/To-Be Process Analysis, BRD/SRS 370+ Atomic FRs, BPMN 2.0, UML, 4-State FSM, Figma Wireframing, SQL/ERD 61 Tables, Postman API/Webhook Specs, RTM & 2,500+ UAT Scenarios).
+- **Target Career Focus:** **IT Business Analyst / Product Analyst** (Elicitation, As-Is/To-Be Process Analysis, BRD/SRS 374 Atomic FRs, BPMN 2.0, 460+ Visual Paradigm Diagrams, 4-State FSM, Figma Wireframing, SQL/ERD 97 PG + 52 Mongo, Postman API/Webhook Specs, 1-to-1 RTM & 8,872 Unit/UAT Test Cases).
 - **Current Roles:**
   - **IT Business Analyst & Product Team Lead** at **SynapForge Solutions** (`https://www.synapforge.id.vn`) — leading business analysis, SRS/BPMN specifications, and product delivery with a 5-member cross-functional Scrum team.
-  - **IT Business Analyst & Product Owner** of **Biensovip.com** (`https://biensovip.com`) — National VIP License Plate Valuation & Live Auction Platform (57 Use Cases, 51 Business Rules, 4-state FSM, 61 PostgreSQL tables, 1.1M+ VPA records, 2,772+ test cases).
-  - **Lead Business Analyst & QA Lead** of **BrandHub** (`https://brandhub.id.vn`) — Omnichannel AI Publishing & MarTech Platform (141 Atomic FRs SRS, BPMN 2.0 3-tier approval, 79 mobile screens, 2,500+ UAT cases).
-  - **Lead Business Analyst & Product Lead** of **The MC Hub** (`https://mc-voice-training.vercel.app`) — AI Voice Coaching Platform (116 Atomic FRs, 20 Wireframes, 139 Visual Paradigm UML diagrams, 87 MCs onboarded in month 1).
+  - **IT Business Analyst & Product Owner** of **Biensovip.com** (`https://biensovip.com`) — National VIP License Plate Valuation & Live Auction Platform (61 Atomic FRs across 10 modules, 57 Use Cases, 51 Business Rules, 86 Visual Paradigm UML/ERD diagrams, 4-state FSM, 61 PostgreSQL tables, 1.1M+ VPA records, 2,980 verified test cases).
+  - **Lead Business Analyst & QA/UAT Lead** of **BrandHub** (`https://brandhub.id.vn`) — Omnichannel AI Publishing & MarTech Platform (141 Atomic FRs, 141 Use Cases `UC-001–UC-141`, 65 Business Rules, 60 Messages across 6 roles, BPMN 2.0 3-tier approval, 150+ Visual Paradigm figures, Dual-DB 97 PG 17 + 52 MongoDB 7, 79 mobile screens, 16 Jira Sprints / 525 man-days, 2,512 TCs Round 3 100% Pass + 320+ Playwright E2E).
+  - **Lead Business Analyst & Product Lead** of **The MC Hub** (`https://mc-voice-training.vercel.app`) — AI Voice Coaching Platform (116 Atomic FRs, 65 Business Rules, 60 Messages across 9 subsystems, 143 Visual Paradigm UML 2.5 diagrams, 116 UI layouts, 51 MongoDB collections, 87 MCs & 2,400+ sessions, 5 PayOS tiers, 2,088 verified test cases).
 - **Education:**
   - **FPT University (09/2023 – 12/2026):** B.S. in Information Technology — Software Engineering (**Graduation: 12/2026 · GPA 3.4/4.0**), Honorable Student of the Semester.
   - **TAR UMT University, Kuala Lumpur, Malaysia (12/2023):** Selected Representative for the International Study Abroad Programme.
@@ -25,19 +25,14 @@
   - **Co-Author (Đồng tác giả bài báo khoa học quốc tế):** ICTA 2026 International Conference — *"ThreadLearn: AI Race-Condition Detector & Fix Suggestion Engine"* (`Qwen2.5-Coder 1.5B QLoRA` + `Hybrid RAG BM25 & AST`, achieving `73.3%` fix rate vs. `GPT-3.5-turbo`'s `65.0%`).
   - **National Finalist & Team Leader:** FPTU Innocode Camp SU25 & FPT Research Festival (ResFes 2024).
   - **English Proficiency:** IELTS Academic 6.0 (CEFR B2 — IDP Education, 04/2026).
-  - **Community & Leadership:** Founder of **The Dreamers Charity Organization** (30+ student volunteers teaching free coding, math, and English to orphaned children), Professional Event MC for **50+ events (600–1,000+ attendees)**, Head Referee at FPTU AI & Robotics Competition 2025.
+  - **Community & Leadership:** Program Lead & Coordinator of **The Dreamers Charity Organization** (30+ student volunteers teaching free coding, math, and English to orphaned children), Professional Event MC for **50+ events (600–1,000+ attendees)**, Head Referee at FPTU AI & Robotics Competition 2025.
 
-## 2. 10 Curated Production, Enterprise & Research Systems
-1. **Biensovip.com (`https://biensovip.com` | `https://www.letritrung.id.vn/projects/26`):** .NET 8 Clean Architecture, 61 PostgreSQL tables (<8ms GIN Index), 1.1M+ VPA auction records, 4-state FSM, <0.5s VietQR Webhook + Redis Lock, 2,772+ test cases.
-2. **BrandHub (`https://brandhub.id.vn` | `https://www.letritrung.id.vn/projects/14`):** 7 Microservices (Spring Cloud Gateway, Java 21, RabbitMQ DLQ 0% loss, FastAPI ChromaDB RAG), 141 Atomic FRs (BPMN 2.0), 79-screen React Native app, 2,500+ UAT cases & 320+ Playwright E2E suites.
-3. **ThreadLearn AI (`https://www.letritrung.id.vn/projects/24`):** ICTA 2026 paper — Qwen2.5-Coder 1.5B QLoRA + Hybrid RAG (BM25 + AST) over 2,050 documents, 73.3% accuracy on JavaScript concurrency bug repair.
-4. **The MC Hub (`https://mc-voice-training.vercel.app` | `https://www.letritrung.id.vn/projects/11`):** 87 MCs & 20 paid subscriptions in month 1; 10-Metric Acoustic DSP + Faster-Whisper, 116 Atomic FRs, 139 Visual Paradigm UML diagrams.
-5. **Job Finder AI (`https://fe-jobfinder.vercel.app` | `https://www.letritrung.id.vn/projects/1`):** 3-tier AI recruitment platform (Spring Boot 3, Elasticsearch 8.x, PayOS Webhook, FastAPI BERT/Gemini matching, 56 Atomic FRs).
-6. **12-Game TikTok Live 3D Ecosystem (`https://www.letritrung.id.vn/projects/30`):** 12 real-time 9:16 Three.js/WebGL TikTok Live games governed by AdminTong (21 ApexCharts), 193/193 automated tests passing.
-7. **FU_DOC_WEB (`https://www.letritrung.id.vn/projects/18`):** Full-stack FPT University study & course marketplace (Spring Boot 3 + MongoDB + JWT + Node.js Curriculum Seeder + React 18 TypeScript).
-8. **SynapForge Solutions Portal (`https://www.synapforge.id.vn` | `https://www.letritrung.id.vn/projects/31`):** 13-module SaaS scope estimator & 8-Sprint AI Film HLS Streaming architecture.
-9. **AgriLink (`https://www.letritrung.id.vn/projects/13`):** Cross-platform agricultural B2B marketplace (Next.js + Mapbox + NestJS + TypeORM + Flutter).
-10. **The Dreamers Organization (`https://www.letritrung.id.vn/projects/3`):** 30+ volunteer student charity organization & Spring Boot operations portal.
+## 2. 5 Flagship BA Case Studies (Synced with Report 1–7 & Visual Paradigm Suites)
+1. **Biensovip.com (`https://biensovip.com` | `https://www.letritrung.id.vn/projects/26`):** 61 Atomic FRs (10 modules), 57 Use Cases, 51 Business Rules, 86 Visual Paradigm UML/ERD diagrams, 61 UI Layouts + 3 Screen Flows, 61 PostgreSQL tables (<8ms GIN Index on 1.1M+ VPA rows), 4-state FSM, <0.5s VietQR Webhook + 15m Redis Lock, 2,980 Test Cases (100% Pass, 1-to-1 RTM).
+2. **BrandHub (`https://brandhub.id.vn` | `https://www.letritrung.id.vn/projects/14`):** 141 Atomic FRs, 141 Use Cases (UC-001–UC-141), 65 Business Rules (BR-01–BR-65), 60 Messages across 6 roles, BPMN 2.0 3-step approval, 150+ Visual Paradigm figures, Dual-DB (97 PostgreSQL 17 + 52 MongoDB 7), Web + 79-screen React Native app, 16 Jira Sprints (525 man-days), 2,512 Unit & System/UAT Test Cases (100% Round 3 Pass) & 320+ Playwright E2E suites.
+3. **The MC Hub (`https://mc-voice-training.vercel.app` | `https://www.letritrung.id.vn/projects/11`):** 116 Atomic FRs, 65 Business Rules, 60 Messages across 9 subsystems, 143 Visual Paradigm UML 2.5 diagrams, 116 UI Screen Layouts, 51 MongoDB collections, 87 MCs & 2,400+ practice sessions (101 exercises, 5 PayOS tiers, 10-metric acoustic scoring rubric), 2,088 verified test cases (100% Pass).
+4. **Job Finder (`https://fe-jobfinder.vercel.app` | `https://www.letritrung.id.vn/projects/1`):** 56 Atomic FRs (Zero-Manage Rule), Planguage NFRs, 65-code Message Catalog across 3 roles, 81 Visual Paradigm diagrams (10 Class, 56 Sequence, 42-table PostgreSQL 16 Physical ERD), 56 Full-HD UI Guides & 3 Screen Flows, AI CV–JD matching (`P@5 = 89.6%`, `NDCG@10 = 0.91`, 0.0% hallucination), PayOS VIP Webhooks, and 6-way 1-to-1 RTM over 1,292 test cases (100% Pass).
+5. **ThreadLearn AI (`https://www.letritrung.id.vn/projects/24`):** Accepted ICTA 2026 international paper — curated 2,050-document BM25 + AST RAG corpus & 300-case quantitative benchmark across 8 JS concurrency defect categories achieving 73.3% accuracy vs. GPT-3.5-turbo's 65.0%.
 
 ## 3. Direct Contact & Verified Profiles
 - **Primary Email:** letritrung2605@gmail.com | **Secondary Email:** trungletri@synapforge.id.vn

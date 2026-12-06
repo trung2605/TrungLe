@@ -38,7 +38,7 @@
     "roles": {
       "fullstack": {
         "label": "IT Business Analyst (BRD / SRS / BPMN 2.0)",
-        "blurb": "Trực tiếp khảo sát nghiệp vụ (Elicitation), phân tích quy trình As-Is/To-Be, viết hơn 370 yêu cầu chức năng nguyên tử (Atomic FRs SRS theo chuẩn Karl Wiegers), vẽ sơ đồ BPMN 2.0 / 139 sơ đồ UML / máy trạng thái 4-state FSM và thiết kế Wireframe Figma trên Biensovip.com, BrandHub & The MC Hub."
+        "blurb": "Trực tiếp khảo sát nghiệp vụ (Elicitation), phân tích quy trình As-Is/To-Be, viết 374 Atomic FRs (Karl Wiegers SRS), dựng 460+ sơ đồ Visual Paradigm (UML/BPMN/ERD), 4-state FSM và thiết kế Wireframe Figma cho Biensovip.com, BrandHub, The MC Hub & Job Finder."
       },
       "backend": {
         "label": "Data & Fintech BA (SQL / ERD / Webhook)",
@@ -75,12 +75,12 @@
     "greeting": "Xin chào,",
     "roles": [
       "IT Business Analyst & Trưởng nhóm Sản phẩm",
-      "Đặc tả SRS (370+ Atomic FRs) & BPMN 2.0 / UML",
-      "Phân tích SQL / ERD (61 Bảng) & UAT (2.500+ Ca)",
+      "Đặc tả SRS (374 Atomic FRs) & 460+ Sơ đồ VP",
+      "Phân tích SQL / ERD (97 PG + 52 Mongo) & 8.872 TCs",
       "Quán quân Hackathon CV 2026 (SIT Singapore)"
     ],
     "iAm": "Tôi là",
-    "heroDesc": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát yêu cầu (Elicitation), chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0 & UML, viết đặc tả SRS (370+ Atomic FRs), truy vấn SQL (61 bảng PostgreSQL) và điều phối 2.500+ kịch bản UAT. Tốt nghiệp ĐH FPT (12/2026, GPA 3.4/4.0), Quán quân Hackathon tại SIT Singapore.",
+    "heroDesc": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát yêu cầu (Elicitation), chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0 & 460+ sơ đồ Visual Paradigm, viết đặc tả SRS (374 Atomic FRs), truy vấn SQL (97 bảng PG BrandHub / 61 bảng Biensovip / 42 bảng Job Finder) và nghiệm thu 8.872 ca kiểm thử UAT.",
     "viewProjects": "Xem Case Study BA",
     "downloadCV": "Xem CV BA & SRS",
     "statsByNumbers": "Những con số xác thực",
@@ -94,7 +94,7 @@
     "testimonialsTitle": "Mọi người nói gì",
     "stats": [
       {
-        "label": "Case Study Hệ thống Thực tế"
+        "label": "Case Study BA Chủ Lực"
       },
       {
         "label": "Chứng chỉ xác thực"
@@ -138,7 +138,7 @@
     "phoneLabel": "Điện thoại / Zalo",
     "ecosystemLabel": "Hệ sinh thái & Kết nối",
     "ecosystemTitle": "Khám phá các trang liên kết",
-    "ecosystemSubtitle": "Xem thêm hồ sơ Case Study phân tích nghiệp vụ phần mềm, kho tài liệu SRS/BPMN mẫu và chứng chỉ chuyên môn."
+    "ecosystemSubtitle": "Xem thêm 5 Case Study BA chủ lực, kho tài liệu SRS/BPMN mẫu và 12 chứng chỉ chuyên môn xác thực."
   },
   "contact": {
     "label": "Liên hệ",
@@ -180,9 +180,9 @@
       "subtitle": "Tư duy phân tích nghiệp vụ, nền tảng kỹ thuật phần mềm và kỹ năng kết nối các bên liên quan."
     },
     "projects": {
-      "eyebrow": "10 Case Study Chọn Lọc",
+      "eyebrow": "5 Case Study BA Chủ Lực",
       "title": "Dự án & Hồ sơ Nghiệp vụ BA",
-      "subtitle": "Các hệ thống thực tế mình trực tiếp khảo sát yêu cầu, viết đặc tả SRS/BPMN/FSM, thiết kế dữ liệu và nghiệm thu UAT."
+      "subtitle": "5 hệ thống chủ lực mình trực tiếp khảo sát yêu cầu, viết 374 Atomic FRs SRS, 460+ sơ đồ Visual Paradigm, thiết kế SQL ERD và nghiệm thu 8.872 ca kiểm thử UAT."
     },
     "education": {
       "eyebrow": "Hành trình học vấn",
@@ -364,7 +364,7 @@
     "letsConnect": "Kết nối với tôi",
     "builtWith": "Xây dựng bằng React 19 & Robin Notebook System",
     "backToTop": "Về đầu trang",
-    "tagline": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát nghiệp vụ, chuẩn hóa SRS (370+ Atomic FRs), BPMN 2.0/UML, SQL & 2.500+ ca UAT. Cử nhân Kỹ thuật Phần mềm ĐH FPT (GPA 3.4/4.0), Quán quân Hackathon tại SIT Singapore.",
+    "tagline": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát nghiệp vụ, chuẩn hóa 374 Atomic FRs SRS, 460+ sơ đồ Visual Paradigm, SQL & 8.872 Test Cases. Cử nhân Kỹ thuật Phần mềm ĐH FPT (GPA 3.4/4.0), Quán quân SIT Singapore.",
     "location": "TP. Hồ Chí Minh & TP. Đà Nẵng, Việt Nam"
   },
   "notFound": {
@@ -407,11 +407,6 @@
       "description": "Đội trưởng nhóm nghiên cứu vào Vòng Chung kết Toàn quốc liên 5 cơ sở của FPT ResFes 2024 (20/06/2024), tổng hợp dữ liệu định lượng và bảo vệ kết quả trước hội đồng giám khảo."
     },
     {
-      "title": "FPT Code Talent & Code Mosaic Contests",
-      "position": "Vào Chung Kết",
-      "description": "Góp mặt tại vòng chung kết cả hai cuộc thi lập trình FPT Code Talent và Code Mosaic về cấu trúc dữ liệu, thiết kế OOP và tối ưu độ phức tạp thuật toán."
-    },
-    {
       "title": "Cuộc Thi Tài Năng THPT Phan Châu Trinh — Phần Thi Ứng Xử",
       "position": "Giải Nhất Ứng Xử & Á Quân Chung Cuộc",
       "description": "Đạt Giải Nhất phần thi Ứng xử sân khấu trực tiếp và Á quân Chung cuộc tại Cuộc thi Tài năng Thanh lịch thường niên của Trường THPT Phan Châu Trinh (04/2022)."
@@ -419,26 +414,26 @@
   ],
   "personalInfo": {
     "storyTitle": "Định hướng & Hành trình Business Analyst",
-    "storyContent": "Mình là **Lê Trí Trung** (sinh năm 2005), định hướng chuyên sâu ở vai trò **IT Business Analyst (Chuyên viên Phân tích Nghiệp vụ Phần mềm)**, hiện là **IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm** tại **SynapForge Solutions** (`synapforge.id.vn`). Thế mạnh của mình nằm ở việc đứng giữa bài toán kinh doanh và đội ngũ kỹ thuật: trực tiếp phỏng vấn các bên liên quan, bóc tách quy trình **As-Is / To-Be**, chuẩn hóa tài liệu **BRD / SRS (hơn 370 yêu cầu chức năng nguyên tử)**, vẽ sơ đồ **BPMN 2.0 / UML / ERD / 4-State FSM**, dựng **Figma Prototype** và kiểm soát nghiệm thu **UAT** đến khi sản phẩm vận hành ổn định.\n\nNền tảng Cử nhân Kỹ thuật Phần mềm tại **[Đại học FPT](/achievements#education)** (**Tốt nghiệp: 12/2026 · GPA 3.4/4.0**) cùng kỳ thực tập tại **FPT Software** giúp mình trao đổi cùng ngôn ngữ với Developer và QA: chủ động viết **SQL** kiểm chứng dữ liệu trên **61 bảng PostgreSQL**, đọc hiểu kiến trúc `.NET 8` / `Java Spring Boot`, đặc tả payload **RESTful API / Webhook** trên Postman và kiểm soát các ca biên (edge cases) ngay từ khâu phân tích.\n\nBên cạnh đó, trải nghiệm **Du học chuyển tiếp tại ĐH TAR UMT (Malaysia)**, chứng chỉ **IELTS Academic 6.0**, giải **[Quán quân Hackathon Computer Vision 2026](/achievements#prizes)** tại **SIT Singapore**, vai trò **[Đồng tác giả bài báo quốc tế ICTA 2026](/achievements#prizes)** và kinh nghiệm làm **MC cho hơn 50 sự kiện lớn (600–1.000+ người)** rèn cho mình sự tự tin khi điều phối workshop khảo sát yêu cầu, thuyết trình giải pháp và bảo vệ phạm vi sản phẩm.\n\nBốn hồ sơ dự án thực tế minh chứng rõ nhất năng lực phân tích nghiệp vụ của mình:\n1. **[Biensovip.com](/projects/26) (IT Business Analyst & Product Owner):** Phỏng vấn trực tiếp chủ doanh nghiệp để chốt phạm vi MVP 30 ngày; biên soạn **SRS 57 Use Cases & 51 Business Rules**, thiết kế **máy trạng thái giữ chỗ 4-state FSM**, mô hình hóa **61 bảng dữ liệu** (1,1+ triệu bản ghi đấu giá VPA), đặc tả luồng đối soát cọc **VietQR Webhook (`<0.5s`)** và nghiệm thu **2.772+ kịch bản kiểm thử**.\n2. **[BrandHub](/projects/14) (Lead Business Analyst & QA Lead):** Phân tích 109 yêu cầu thô từ phía agency thành **141 Atomic FRs SRS**, chuẩn hóa quy trình phê duyệt 3 cấp bằng **BPMN 2.0**, thiết kế luồng phân quyền đa không gian làm việc cho Web & **79 màn hình Mobile**, lập ma trận **RTM** và chủ trì **2.500+ ca UAT** tại `brandhub.id.vn`.\n3. **[The MC Hub](/projects/11) (Lead Business Analyst & Product Lead):** Khảo sát nhu cầu thực tế của học viên và giảng viên MC để chuẩn hóa **116 Atomic FRs**, dựng **20 Wireframe** và **139 sơ đồ UML (Visual Paradigm)**, định nghĩa tiêu chí chấm điểm giọng nói 10 chỉ số — thu hút **87 MC** đăng ký ngay tháng đầu ra mắt.\n4. **[Job Finder](/projects/1) (IT Business Analyst & Backend Analyst):** Phân tích luồng nghiệp vụ 3 vai trò (Ứng viên – Nhà tuyển dụng – Quản trị viên), viết **56 Atomic FRs**, đặc tả tiêu chí chấm điểm độ khớp CV–JD và luồng thanh toán gói VIP qua **PayOS Webhook**.",
+    "storyContent": "Mình là **Lê Trí Trung** (sinh năm 2005), định hướng chuyên sâu ở vai trò **IT Business Analyst (Chuyên viên Phân tích Nghiệp vụ Phần mềm)**, hiện là **IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm** tại **SynapForge Solutions** (`synapforge.id.vn`). Thế mạnh của mình nằm ở việc đứng giữa bài toán kinh doanh và đội ngũ kỹ thuật: trực tiếp phỏng vấn các bên liên quan, bóc tách quy trình **As-Is / To-Be**, chuẩn hóa tài liệu **BRD / SRS (374 Atomic FRs)**, vẽ **460+ sơ đồ Visual Paradigm (BPMN 2.0 / UML / ERD / 4-State FSM)**, dựng **Figma Prototype** và kiểm soát nghiệm thu **UAT (8.872 Test Cases)** đến khi sản phẩm vận hành ổn định.\n\nNền tảng Cử nhân Kỹ thuật Phần mềm tại **[Đại học FPT](/achievements#education)** (**Tốt nghiệp: 12/2026 · GPA 3.4/4.0**) cùng kỳ thực tập tại **FPT Software** giúp mình trao đổi cùng ngôn ngữ với Developer và QA: chủ động viết **SQL** kiểm chứng dữ liệu trên **61–97 bảng PostgreSQL**, đọc hiểu kiến trúc `.NET 8` / `Java Spring Boot`, đặc tả payload **RESTful API / Webhook** trên Postman và kiểm soát các ca biên (edge cases) ngay từ khâu phân tích.\n\nBên cạnh đó, trải nghiệm **Du học chuyển tiếp tại ĐH TAR UMT (Malaysia)**, chứng chỉ **IELTS Academic 6.0**, giải **[Quán quân Hackathon Computer Vision 2026](/achievements#prizes)** tại **SIT Singapore**, vai trò **[Đồng tác giả bài báo quốc tế ICTA 2026](/achievements#prizes)** và kinh nghiệm làm **MC cho hơn 50 sự kiện lớn (600–1.000+ người)** rèn cho mình sự tự tin khi điều phối workshop khảo sát yêu cầu, thuyết trình giải pháp và bảo vệ phạm vi sản phẩm.\n\nNăm hồ sơ dự án chủ lực minh chứng rõ nhất năng lực phân tích nghiệp vụ của mình:\n1. **[Biensovip.com](/projects/26) (IT Business Analyst & Product Owner):** Khảo sát trực tiếp chủ doanh nghiệp cho MVP 30 ngày; chuẩn hóa **61 Atomic FRs, 57 Use Cases & 51 Business Rules**, **86 sơ đồ Visual Paradigm**, **61 bảng PostgreSQL**, máy trạng thái **4-state FSM**, đối soát **VietQR Webhook (`<0.5s`)** và **2.980 Test Cases (100% Pass)**.\n2. **[BrandHub](/projects/14) (Lead Business Analyst & QA Lead):** Chuẩn hóa **141 Atomic FRs**, **141 Use Cases (`UC-001–UC-141`)**, **65 Business Rules & 60 Messages** trên 6 vai trò; vẽ **BPMN 2.0 duyệt 3 cấp**, **150+ sơ đồ Visual Paradigm**, Dual-DB **97 bảng PostgreSQL 17 + 52 MongoDB 7**, **79 màn hình Mobile**, **16 Sprint Jira (525 man-days)** và **2.512 ca UAT (100% Pass Vòng 3)** tại `brandhub.id.vn`.\n3. **[The MC Hub](/projects/11) (Lead Business Analyst & Product Lead):** Khảo sát 50+ chuyên gia MC để chuẩn hóa **116 Atomic FRs, 65 Business Rules** trên 9 phân hệ, dựng **143 sơ đồ Visual Paradigm UML 2.5 & 116 UI Layouts**, **51 MongoDB Collections**, **5 gói PayOS** — thu hút **87 MC & 2.400+ phiên luyện tập** với **2.088 Test Cases**.\n4. **[Job Finder](/projects/1) (IT Business Analyst & Backend Lead):** Chuẩn hóa **56 Atomic FRs** (Zero-Manage Rule), Planguage NFRs, 65 mã thông báo, **81 sơ đồ Visual Paradigm**, ERD vật lý **42 bảng PostgreSQL 16**, AI khớp CV–JD (**`P@5 = 89,6%`, `NDCG@10 = 0,91`**) và **RTM 6 chiều 1-to-1 trên 1.292 Test Cases**.\n5. **[ThreadLearn AI](/projects/24) (Research Analyst & ICTA 2026 Co-Author):** Thiết kế kho **2.050 tài liệu Hybrid RAG (BM25 + AST)** và đánh giá **benchmark 300 ca** trên 8 nhóm lỗi JS đạt **73,3%** (vượt GPT-3.5 `65,0%`).",
     "title": "IT Business Analyst & Product Team Lead",
-    "intro": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát yêu cầu (Elicitation), chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0 & UML, viết đặc tả SRS (370+ Atomic FRs), truy vấn SQL (61 bảng PostgreSQL) và điều phối 2.500+ kịch bản UAT. Tốt nghiệp Kỹ thuật Phần mềm ĐH FPT (12/2026, GPA 3.4/4.0), cựu Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore và IELTS 6.0."
+    "intro": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát yêu cầu (Elicitation), chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0 & 460+ sơ đồ Visual Paradigm, viết 374 Atomic FRs SRS, truy vấn SQL (97 bảng PG / 61 bảng Marketplace) và nghiệm thu 8.872 ca kiểm thử UAT."
   },
   "highlights": [
     {
       "title": "Khảo sát Nghiệp vụ & Đặc tả SRS / BPMN",
-      "description": "Phỏng vấn các bên liên quan, phân tích quy trình As-Is/To-Be, biên soạn hơn 370 yêu cầu chức năng nguyên tử (BRD/SRS, User Stories/AC) và mô hình hóa bằng BPMN 2.0, 139 sơ đồ UML & máy trạng thái 4-state FSM."
+      "description": "Phỏng vấn các bên liên quan, phân tích quy trình As-Is/To-Be, biên soạn 374 Atomic FRs (BRD/SRS, User Stories/AC) và mô hình hóa bằng BPMN 2.0, 460+ sơ đồ Visual Paradigm UML & máy trạng thái 4-state FSM."
     },
     {
       "title": "Phân tích Dữ liệu SQL, ERD & Đặc tả API",
-      "description": "Thiết kế ERD cho 61 bảng PostgreSQL, thành thạo truy vấn SQL phức tạp (JOIN, GROUP BY, CTE, Window Functions) đối soát 1,1M+ bản ghi đấu giá VPA và đặc tả hợp đồng RESTful API / Webhook VietQR trên Postman."
+      "description": "Thiết kế ERD quy mô lớn (97 PostgreSQL 17 BrandHub, 61 PostgreSQL Biensovip, 42 PostgreSQL 16 Job Finder), viết SQL nâng cao (JOIN, GROUP BY, CTE, Window Functions) và đặc tả RESTful API / Webhook VietQR & PayOS."
     },
     {
       "title": "Nghiệm thu UAT, Truy vết RTM & Kiểm soát Chất lượng",
-      "description": "Xây dựng ma trận truy vết yêu cầu (RTM), trực tiếp biên soạn và điều phối hơn 2.500 kịch bản kiểm thử nghiệm thu (UAT) cùng kiểm thử tự động E2E cho các nền tảng thương mại đang vận hành thực tế."
+      "description": "Xây dựng ma trận truy vết RTM 1-to-1 hai chiều, trực tiếp thiết kế và nghiệm thu 8.872 ca Unit & System/UAT Test Cases (100% Pass) cùng 320+ bộ Playwright E2E cho các nền tảng đang vận hành."
     },
     {
       "title": "Giao tiếp Stakeholder, Agile Delivery & Tư duy Quốc tế",
-      "description": "Điều phối nhóm sản phẩm 5 thành viên theo Scrum, dẫn dắt 50+ sự kiện quy mô đến 1.000 người, sở hữu IELTS 6.0, Quán quân Hackathon tại SIT Singapore 2026 và Đồng tác giả bài báo quốc tế ICTA 2026."
+      "description": "Điều phối nhóm 5–6 kỹ sư qua 16 Sprint Jira (525 man-days), dẫn dắt 50+ sự kiện quy mô đến 1.000 người, sở hữu IELTS 6.0, Quán quân Hackathon tại SIT Singapore 2026 và Đồng tác giả bài báo quốc tế ICTA 2026."
     }
   ],
   "funFacts": [
@@ -451,8 +446,8 @@
       "description": "Dẫn dắt hơn 50 sự kiện trường và hội thảo công nghệ quy mô đến 1.000 người, rèn khả năng trình bày gãy gọn trước đám đông."
     },
     {
-      "title": "Sáng lập The Dreamers (30+ thành viên)",
-      "description": "Điều hành hơn 30 tình nguyện viên dạy Tin học, Toán và Tiếng Anh miễn phí cho trẻ em mồ côi tại Đà Nẵng."
+      "title": "Điều phối The Dreamers (30+ thành viên)",
+      "description": "Tuyển dụng và điều hành hơn 30 tình nguyện viên dạy Tin học, Toán và Tiếng Anh miễn phí cho trẻ em mồ côi tại Đà Nẵng."
     },
     {
       "title": "Chạy bộ & đá bóng lúc 5:30 sáng",
@@ -464,9 +459,9 @@
       "role": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm",
       "company": "SynapForge Solutions",
       "type": "Phân tích Nghiệp vụ & Quản trị Sản phẩm",
-      "duration": "01/2026 – Hiện tại",
+      "duration": "04/2026 – Hiện tại",
       "status": "Hiện tại",
-      "description": "Chủ trì khảo sát yêu cầu với khách hàng doanh nghiệp, chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0, biên soạn BRD/SRS (370+ Atomic FRs) và thiết kế Figma Prototype cho Biensovip.com, BrandHub & The MC Hub. Thiết kế ERD 61 bảng PostgreSQL, đặc tả hợp đồng REST API / Webhook VietQR và điều phối 2.500+ ca nghiệm thu UAT cùng nhóm 5 thành viên theo Scrum."
+      "description": "Chủ trì khảo sát yêu cầu với khách hàng doanh nghiệp, chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0, biên soạn BRD/SRS (374 Atomic FRs), dựng 460+ sơ đồ Visual Paradigm và thiết kế Figma Prototype cho Biensovip.com, BrandHub, The MC Hub & Job Finder. Quản lý 16 Sprint Jira (525 man-days) và nghiệm thu 8.872 Test Cases."
     },
     {
       "role": "Thực tập sinh Phân tích Yêu cầu & Kiểm chứng Dữ liệu (OJT)",
@@ -493,10 +488,10 @@
           "name": "Khảo sát yêu cầu (Elicitation) & Phân tích As-Is / To-Be"
         },
         {
-          "name": "BRD / SRS (370+ Atomic FRs), User Stories & Tiêu chí AC"
+          "name": "BRD / SRS (374 Atomic FRs), User Stories & Tiêu chí AC"
         },
         {
-          "name": "Mô hình hóa BPMN 2.0, UML (139 sơ đồ), ERD & 4-State FSM"
+          "name": "Mô hình hóa BPMN 2.0, 460+ Sơ đồ VP UML/ERD & 4-State FSM"
         },
         {
           "name": "Thiết kế Wireframe & Interactive Prototype trên Figma"
@@ -510,7 +505,7 @@
           "name": "SQL nâng cao (JOIN, GROUP BY, CTE, Window Functions)"
         },
         {
-          "name": "Thiết kế CSDL quan hệ (61 bảng PostgreSQL) & Data Dictionary"
+          "name": "Thiết kế CSDL quan hệ (97 PG BrandHub / 61 PG Biensovip) & Data Dictionary"
         },
         {
           "name": "Đặc tả RESTful API, JSON Payload & Webhook trên Postman"
@@ -524,7 +519,7 @@
       "category": "Nghiệm thu UAT, Truy vết RTM & Quản trị Agile",
       "items": [
         {
-          "name": "Lập kế hoạch & điều phối kiểm thử nghiệm thu (2.500+ UAT TCs)"
+          "name": "Lập kế hoạch & nghiệm thu 8.872 Test Cases Unit / System & UAT"
         },
         {
           "name": "Ma trận truy vết yêu cầu (RTM) & Kiểm soát ca biên (Edge Cases)"
@@ -684,7 +679,7 @@
       ]
     },
     {
-      "role": "Tech Lead & CEO",
+      "role": "Lead Business Analyst & Product Lead",
       "description": "Nền tảng luyện giọng nói và kỹ năng dẫn chương trình ứng dụng AI (React 19 + Java Spring Boot 3.3 + Python FastAPI), có doanh thu ngay từ tháng đầu ra mắt: 87 MC đăng ký sử dụng, 20 giao dịch trả phí (~4 triệu VNĐ) qua 2 gói Basic và Full.\n\nMình cùng nhóm xây dựng microservice phân tích giọng nói bằng Python FastAPI, Librosa và OpenAI Whisper để đo 10 chỉ số âm học (F0, HNR, Jitter, Shimmer, tốc độ nói, ngắt nghỉ, từ đệm...), phục vụ 101 bài luyện tập, 40 bài đọc lý thuyết và 4 khóa học theo 6 thể loại MC.\n\nMình dẫn dắt nhóm 6 thành viên phát triển sản phẩm từ con số 0 lên môi trường thực tế trong 6 tháng, viết 116 Atomic Functional Requirements và 139 sơ đồ Visual Paradigm.",
       "challenge": "Xây dựng và đưa ra thị trường nền tảng luyện giọng MC có tích hợp chấm điểm âm học AI thời gian thực trong vòng 6 tháng cùng nhóm 6 kỹ sư.",
       "highlights": [
@@ -839,7 +834,7 @@
   "educationItems": [
     {
       "degree": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm (SynapForge Solutions)",
-      "description": "Chủ trì phân tích nghiệp vụ, chuẩn hóa tài liệu **BRD / SRS (370+ Atomic FRs)**, vẽ sơ đồ **BPMN 2.0 / UML / 4-State FSM**, thiết kế **Figma Prototype** và điều phối **2.500+ kịch bản nghiệm thu UAT** cho các sản phẩm vận hành thực tế (**Biensovip.com**, **BrandHub**, **The MC Hub**) cùng đội ngũ 5 thành viên."
+      "description": "Chủ trì phân tích nghiệp vụ, chuẩn hóa tài liệu **BRD / SRS (374 Atomic FRs)**, **460+ sơ đồ Visual Paradigm (BPMN 2.0 / UML / 4-State FSM)**, thiết kế **Figma Prototype** và điều phối **8.872 ca kiểm thử UAT** cho các sản phẩm vận hành thực tế (**Biensovip.com**, **BrandHub**, **The MC Hub**, **Job Finder**) qua 16 Sprint Jira."
     },
     {
       "degree": "Thực tập sinh Phân tích Yêu cầu & Kiểm chứng Dữ liệu (FPT Software)",

@@ -335,7 +335,7 @@ const About = () => {
                 { badge: '🏆 Champion', text: isEn ? 'Hackathon CV 2026' : 'Quán Quân CV 2026', bg: '#FDE68A' },
                 { badge: '📄 Co-Author', text: isEn ? 'ICTA 2026 Paper' : 'Bài báo ICTA 2026', bg: '#DBEAFE' },
                 { badge: '✈️ Global', text: isEn ? 'TAR UMT Malaysia' : 'Giao lưu Malaysia', bg: '#A7E8BD' },
-                { badge: '📋 IT BA', text: isEn ? '370+ Atomic FRs' : '370+ Atomic FRs', bg: '#FCE7F3' },
+                { badge: '📋 IT BA', text: isEn ? '374 Atomic FRs' : '374 Atomic FRs', bg: '#FCE7F3' },
               ].map((m, idx) => (
                 <div
                   key={idx}
@@ -471,10 +471,10 @@ const About = () => {
                     : 'Quán quân Hackathon Computer Vision 2026 (SIT Singapore) · Đồng tác giả bài báo quốc tế ICTA 2026 · Chung kết InnoCodeCamp 2025 & ResFes 2024',
                 },
                 {
-                  label: isEn ? 'Flagship Production Systems' : 'Hệ thống thực chiến chủ lực',
+                  label: isEn ? 'Flagship BA Case Studies' : 'Hồ sơ BA chủ lực',
                   value: isEn
-                    ? 'Biensovip.com (30-day MVP, 1.1M+ VPA, 2,772+ TCs) · BrandHub (141 FRs, 79 Mobile screens, 2,500+ UAT) · The MC Hub (87 MCs, 10-Metric DSP)'
-                    : 'Biensovip.com (MVP 30 ngày, 1,1M+ bản ghi VPA, 2.772+ ca test) · BrandHub (141 FRs, 79 màn hình Mobile, 2.500+ UAT) · The MC Hub (87 MC, 10-Metric DSP)',
+                    ? 'Biensovip.com (61 FRs, 86 VP UML, 2,980 TCs) · BrandHub (141 FRs, 150+ UML, 2,512 TCs) · The MC Hub (116 FRs, 143 UML, 2,088 TCs)'
+                    : 'Biensovip.com (61 FRs, 86 VP UML, 2.980 TCs) · BrandHub (141 FRs, 150+ UML, 2.512 TCs) · The MC Hub (116 FRs, 143 UML, 2.088 TCs)',
                 },
               ].map((row, idx) => (
                 <div

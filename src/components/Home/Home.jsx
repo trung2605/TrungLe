@@ -27,9 +27,9 @@ import {
 } from "../../animations/InteractiveEffects";
 
 const TECH_MARQUEE = [
-  "BRD / SRS (370+ Atomic FRs)", "BPMN 2.0 & UML (139+)", "Figma Wireframing", "SQL & PostgreSQL (61 Tables)",
-  "UAT (2,500+ Test Cases)", "Jira & Confluence", "Postman API & VietQR Flows", "Java Spring Boot", ".NET 8 Clean Architecture",
-  "Playwright E2E", "User Stories & Acceptance Criteria"
+  "BRD / SRS (374 Atomic FRs)", "BPMN 2.0 & VP UML (460+)", "Figma Wireframing (79+)", "SQL & PostgreSQL (97 Tables)",
+  "UAT (8,872 Test Cases)", "Jira (16 Sprints · 525d)", "Postman API & VietQR Flows", "Java Spring Boot", ".NET 8 Clean Architecture",
+  "Playwright E2E (320+)", "User Stories & Acceptance Criteria"
 ];
 
 const TECH_MARQUEE_REVERSE = [
@@ -42,55 +42,55 @@ const HORIZONTAL_FILMSTRIP_ITEMS = [
   {
     code: "BA CASE // 01",
     accent: "#F5C242",
-    badge: "57 UCS • 85 BRS • 4-STATE FSM",
+    badge: "61 FRS • 57 UCS • 86 VP UML",
     titleVi: "Biensovip.com — Chuyển Đổi Số Sàn Biển Số Quốc Gia",
     titleEn: "Biensovip.com — National Marketplace BA Case Study",
-    descVi: "Khảo sát As-Is/To-Be, ERD 61 bảng PostgreSQL, đối soát VietQR <0.5s & 2.772+ ca test (MVP 30 ngày).",
-    descEn: "As-Is/To-Be discovery, 61-table PostgreSQL ERD, <0.5s VietQR flow & 2,772+ test cases (30-day MVP).",
+    descVi: "61 Atomic FRs, 86 sơ đồ VP, 61 bảng PostgreSQL, VietQR <0.5s & 2.980 ca test 100% Pass (MVP 30 ngày).",
+    descEn: "61 Atomic FRs, 86 VP UMLs, 61-table PostgreSQL ERD, <0.5s VietQR & 2,980 TCs 100% Pass (30-day MVP).",
     img: "/docs/images/biensovip_home_real.png",
     to: "/projects/26",
   },
   {
     code: "BA CASE // 02",
     accent: "#A7E8BD",
-    badge: "141 ATOMIC FRS • BPMN 2.0 • 2.5K+ UAT",
+    badge: "141 FRS • BPMN 2.0 • 2,512 TCS",
     titleVi: "BrandHub — Đặc Tả SRS & UAT Hệ Sinh Thái SaaS Đa Kênh",
     titleEn: "BrandHub — 141-FR SRS & UAT for Omnichannel SaaS",
-    descVi: "Chuẩn hóa 109 yêu cầu thô thành 141 FRs, luồng duyệt 3 cấp BPMN, Figma 79 màn hình Mobile & 320+ E2E.",
-    descEn: "Refined 109 raw requests into 141 FRs, 3-step BPMN approvals, 79 Figma Mobile screens & 320+ E2E.",
+    descVi: "141 Atomic FRs, 150+ VP UML, 97 PG + 52 Mongo, 79 Mobile screens & 2.512 ca UAT (100% R3) + 320+ E2E.",
+    descEn: "141 Atomic FRs, 150+ VP UMLs, 97 PG + 52 Mongo, 79 Mobile screens & 2,512 UAT TCs + 320+ E2E.",
     img: "/docs/images/DA-D19-06.png",
     to: "/projects/14",
   },
   {
     code: "BA CASE // 03",
     accent: "#FCE7F3",
-    badge: "116 ATOMIC FRS • 139 UML DIAGRAMS",
+    badge: "116 FRS • 143 VP UML • 2,088 TCS",
     titleVi: "The MC Hub — Phân Tích Sản Phẩm EdTech Luyện Giọng AI",
     titleEn: "The MC Hub — AI Voice EdTech Product Analysis",
-    descVi: "116 FRs, 139 sơ đồ Visual Paradigm, ma trận chấm 5 trụ cột giọng nói (87 MC & 20 gói trả phí tháng đầu).",
-    descEn: "116 FRs, 139 Visual Paradigm UMLs, 5-pillar scoring rubric (87 MCs & 20 paid plans in month 1).",
+    descVi: "116 Atomic FRs, 143 VP UML 2.5, 51 Mongo collections, 87 MCs (2.400+ phiên) & 2.088 ca kiểm thử.",
+    descEn: "116 Atomic FRs, 143 VP UML 2.5, 51 Mongo collections, 87 MCs (2,400+ sessions) & 2,088 test cases.",
     img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579575/my-website/assets/projects/screenshots/01-landing.png",
     to: "/projects/11",
   },
   {
     code: "BA CASE // 04",
     accent: "#DBEAFE",
-    badge: "56 ATOMIC FRS • 33 MYSQL TABLES",
+    badge: "56 FRS • 81 VP UML • 42 PG TABLES",
     titleVi: "Job Finder — Đặc Tả Luồng Tuyển Dụng 3 Tác Nhân & PayOS",
     titleEn: "Job Finder — 3-Actor Recruitment & PayOS Billing Spec",
-    descVi: "Đặc tả 56 FRs trên 11 phân hệ, ERD 33 bảng MySQL, luồng gói VIP PayOS & tiêu chí khớp CV – JD.",
-    descEn: "56 FRs across 11 modules, 33-table MySQL ERD, PayOS VIP billing flow & AI CV–JD matching criteria.",
+    descVi: "56 Atomic FRs, 81 sơ đồ VP, 42 bảng PostgreSQL 16, AI CV-JD P@5=89,6% & RTM 6 chiều trên 1.292 TCs.",
+    descEn: "56 Atomic FRs, 81 VP UMLs, 42 PG 16 tables, AI CV-JD P@5=89.6% & 6-way RTM across 1,292 TCs.",
     img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579568/my-website/assets/projects/screenshots/yfy17yiopbaz9vlzvv1m.png",
     to: "/projects/1",
   },
   {
     code: "BA CASE // 05",
     accent: "#FDE68A",
-    badge: "ICTA 2026 PAPER • ROOT CAUSE ANALYSIS",
+    badge: "ICTA 2026 • 300-CASE BENCHMARK",
     titleVi: "ThreadLearn — Phân Tích Dữ Liệu Lỗi & Công Bố ICTA 2026",
     titleEn: "ThreadLearn — Defect Root Cause & ICTA 2026 Paper",
-    descVi: "Chuẩn hóa kho 2.050 tài liệu kỹ thuật, đánh giá thực nghiệm 30 lỗi đạt 73,3% (vượt GPT-3.5 65,0%).",
-    descEn: "Curated 2,050 technical docs & benchmarked 30 concurrency defects to 73.3% accuracy (ICTA 2026).",
+    descVi: "Chuẩn hóa kho 2.050 tài liệu & benchmark 300 ca trên 8 nhóm lỗi JS đạt 73,3% (vượt GPT-3.5 65,0%).",
+    descEn: "Curated 2,050-doc RAG & 300-case benchmark across 8 JS defect types to 73.3% accuracy (ICTA 2026).",
     img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579605/my-website/assets/projects/screenshots/slide_07_pipeline.png",
     to: "/projects/24",
   },
@@ -122,8 +122,8 @@ const FLAGSHIP_FOLDERS = [
     id: 26,
     date: "BA CASE STUDY #01 • FINTECH & MARKETPLACE",
     title: "Biensovip.com",
-    subtitleVi: "Khảo sát As-Is / To-Be trực tiếp với chủ doanh nghiệp: biên soạn 57 Use Cases & 85 Business Rules, thiết kế ERD 61 bảng PostgreSQL, máy trạng thái 4-state FSM, đối soát cọc VietQR <0.5s và nghiệm thu 2.772+ ca kiểm thử đưa MVP chạy thật sau 30 ngày.",
-    subtitleEn: "Stakeholder As-Is / To-Be discovery to 30-day live MVP: 57 Use Cases & 85 Business Rules, 61-table PostgreSQL ERD, 4-state Order FSM, <0.5s VietQR deposit flow, and 2,772+ verified test cases.",
+    subtitleVi: "Khảo sát As-Is / To-Be trực tiếp với chủ doanh nghiệp: biên soạn 61 Atomic FRs, 57 Use Cases & 51 Business Rules, dựng 86 sơ đồ Visual Paradigm UML/ERD, thiết kế 61 bảng PostgreSQL, máy trạng thái 4-state FSM, đối soát cọc VietQR <0.5s và nghiệm thu 2.980 ca kiểm thử (100% Pass).",
+    subtitleEn: "Stakeholder As-Is / To-Be discovery to 30-day live MVP: 61 Atomic FRs, 57 Use Cases & 51 Business Rules, 86 Visual Paradigm UML/ERD diagrams, 61 PostgreSQL tables, 4-state Order FSM, <0.5s VietQR deposit flow, and 2,980 verified test cases (100% Pass).",
     tabBg: "#2563EB",
     tabColor: "#FFFFFF",
     folderBg: "#18181B",
@@ -139,15 +139,15 @@ const FLAGSHIP_FOLDERS = [
       "/docs/images/biensovip_real_fengshui.png",
     ],
     liveUrl: "https://biensovip.com",
-    metrics: ["57 UCs & 85 BRs", "4-State Order FSM", "2,772+ Test Cases"],
+    metrics: ["61 FRs · 86 VP UML", "4-State Order FSM", "2,980 TCs (100% Pass)"],
   },
   {
     num: "02",
     id: 14,
     date: "BA CASE STUDY #02 • MULTI-ROLE SAAS & BPMN",
     title: "BrandHub Platform",
-    subtitleVi: "Phân tích 6 điểm nghẽn vận hành agency để chuyển hóa 109 yêu cầu thô thành 141 Atomic FRs SRS (Karl Wiegers), vẽ BPMN 2.0 phê duyệt 3 cấp, wireframe Figma (Web & 79 màn hình Mobile) và chủ trì 2.500+ ca UAT.",
-    subtitleEn: "Resolved 6 agency workflow bottlenecks into a 141-FR Atomic SRS (Karl Wiegers), 3-step BPMN 2.0 approval workflows, Figma prototypes (Web & 79 Mobile screens), and 2,500+ UAT test cases.",
+    subtitleVi: "Chuẩn hóa 141 Atomic FRs, 141 Use Cases (UC-001–UC-141), 65 Business Rules, 60 Messages trên 6 vai trò; vẽ BPMN 2.0 duyệt 3 bước, 150+ sơ đồ Visual Paradigm, Dual-DB (97 bảng PostgreSQL 17 + 52 MongoDB 7), Figma 79 màn hình Mobile & 2.512 ca UAT (100% Pass Vòng 3).",
+    subtitleEn: "Standardized 141 Atomic FRs, 141 Use Cases (UC-001–UC-141), 65 Business Rules & 60 Messages across 6 roles; modeled BPMN 2.0 3-step approvals, 150+ Visual Paradigm figures, Dual-DB (97 PG 17 + 52 Mongo 7), 79 Mobile screens, and 2,512 UAT TCs (100% R3 Pass).",
     tabBg: "#18181B",
     tabColor: "#FFFFFF",
     folderBg: "#2563EB",
@@ -163,15 +163,15 @@ const FLAGSHIP_FOLDERS = [
       "/docs/images/DA-D19-12.png",
     ],
     liveUrl: "https://brandhub.id.vn",
-    metrics: ["141 Atomic FRs", "BPMN 2.0 & Figma", "2,500+ UAT Cases"],
+    metrics: ["141 FRs · 150+ VP UML", "97 PG + 52 Mongo", "2,512 TCs + 320+ E2E"],
   },
   {
     num: "03",
     id: 11,
     date: "BA CASE STUDY #03 • EDTECH PRODUCT & UML",
     title: "The MC Hub",
-    subtitleVi: "Khảo sát chuyên gia đào tạo MC để biên soạn 116 Atomic FRs SRS kèm 139 sơ đồ UML trên Visual Paradigm, định nghĩa ma trận chấm điểm 5 trụ cột từ 10 chỉ số âm học — thu hút 87 MC và 20 gói trả phí ngay tháng đầu.",
-    subtitleEn: "Domain discovery with professional MCs into 116 Atomic FRs SRS, 139 Visual Paradigm UML diagrams, and a 5-pillar scoring rubric — onboarding 87 MCs with 20 paid plans in month 1.",
+    subtitleVi: "Khảo sát 50+ chuyên gia MC để chuẩn hóa 116 Atomic FRs, 65 Business Rules trên 9 phân hệ, dựng 143 sơ đồ Visual Paradigm UML 2.5 & 116 UI Screen Layouts, 51 MongoDB Collections — thu hút 87 MC (2.400+ phiên luyện tập) & 2.088 ca test (100% Pass).",
+    subtitleEn: "Domain discovery with 50+ MCs into 116 Atomic FRs, 65 Business Rules across 9 subsystems, 143 Visual Paradigm UML 2.5 diagrams & 116 UI layouts, 51 MongoDB collections — onboarding 87 MCs (2,400+ sessions) & 2,088 verified TCs.",
     tabBg: "#F5C242",
     tabColor: "#18181B",
     folderBg: "#F5C242",
@@ -186,15 +186,15 @@ const FLAGSHIP_FOLDERS = [
       "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579580/my-website/assets/projects/screenshots/04-voice-library.png",
     ],
     liveUrl: "https://mc-voice-training.vercel.app/",
-    metrics: ["116 Atomic FRs", "139 UML Diagrams", "87 MCs Month 1"],
+    metrics: ["116 FRs · 143 VP UML", "87 MCs · 2,400+ Sessions", "2,088 TCs (100% Pass)"],
   },
   {
     num: "04",
     id: 1,
     date: "BA CASE STUDY #04 • HR-TECH & PAYOS BILLING",
     title: "Job Finder Platform",
-    subtitleVi: "Phân tích nghiệp vụ tuyển dụng 3 tác nhân (Ứng viên, Nhà tuyển dụng, Admin): biên soạn 56 Atomic FRs trên 11 phân hệ, thiết kế ERD 33 bảng MySQL, luồng thanh toán VIP PayOS Webhook và tiêu chí chấm khớp CV – JD.",
-    subtitleEn: "3-actor recruitment workflow analysis: authored 56 Atomic FRs across 11 modules, 33-table MySQL ERD, PayOS VIP webhook billing flows, and AI CV–JD matching criteria.",
+    subtitleVi: "Phân tích nghiệp vụ tuyển dụng 3 tác nhân: biên soạn 56 Atomic FRs (Zero-Manage Rule), Planguage NFRs, 65 mã thông báo, 81 sơ đồ Visual Paradigm & ERD vật lý 42 bảng PostgreSQL 16; AI khớp CV–JD đạt P@5 = 89,6% & RTM 6 chiều 1-to-1 trên 1.292 ca kiểm thử.",
+    subtitleEn: "3-actor hiring workflow analysis: 56 Atomic FRs (Zero-Manage Rule), Planguage NFRs, 65-code catalog, 81 Visual Paradigm UMLs & 42-table PostgreSQL 16 Physical ERD; AI CV–JD matching at P@5 = 89.6% & 6-way 1-to-1 RTM across 1,292 test cases.",
     tabBg: "#18A96B",
     tabColor: "#FFFFFF",
     folderBg: "#18A96B",
@@ -208,7 +208,7 @@ const FLAGSHIP_FOLDERS = [
       "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1783870959/my-website/assets/projects/screenshots/1-job-finder.png",
     ],
     liveUrl: "https://fe-jobfinder.vercel.app/",
-    metrics: ["56 Atomic FRs", "33 MySQL Tables", "PayOS VIP Flow"],
+    metrics: ["56 FRs · 81 VP UML", "42 PG Tables · P@5=89.6%", "1,292 TCs (6-Way RTM)"],
   },
 ];
 
@@ -294,7 +294,7 @@ const Home = () => {
         >
           <SpinningStickerBadge
             text="IT BUSINESS ANALYST • SRS • "
-            centerTopText="370+"
+            centerTopText="374"
             centerBottomText="SRS"
             size={108}
             fill="#F5C242"
@@ -746,7 +746,7 @@ const Home = () => {
               {
                 to: '/resume',
                 tag: isEn ? 'FOR RECRUITERS & HR' : 'NHÀ TUYỂN DỤNG & HR',
-                title: isEn ? 'IT BA CV · 370+ FRs & Google Drive SRS' : 'CV IT BA · Kho SRS 370+ FRs & BPMN',
+                title: isEn ? 'IT BA CV · 374 FRs & Google Drive SRS' : 'CV IT BA · Kho SRS 374 FRs & BPMN',
                 bg: '#A7E8BD',
                 accent: '#18A96B',
                 fly: 'fan-left',
@@ -755,7 +755,7 @@ const Home = () => {
               {
                 to: '/projects/26',
                 tag: isEn ? 'FLAGSHIP BA CASE STUDY' : 'CASE STUDY BA THỰC TẾ',
-                title: isEn ? 'Biensovip: 57 UCs, 4-State FSM & 2.7K TCs' : 'Biensovip: 57 UCs, 4-State FSM & MVP 30 Ngày',
+                title: isEn ? 'Biensovip: 57 UCs, 86 VP UML & 2,980 TCs' : 'Biensovip: 61 FRs, 86 VP UML & 2.980 TCs',
                 bg: '#FDE68A',
                 accent: '#F5C242',
                 fly: 'scale-pop',
@@ -764,7 +764,7 @@ const Home = () => {
               {
                 to: '/projects/14',
                 tag: isEn ? 'ENTERPRISE SRS & UAT' : 'ĐẶC TẢ SRS & UAT SAAS',
-                title: isEn ? 'BrandHub: 141 Atomic FRs, Figma & 2.5K UAT' : 'BrandHub: 141 FRs, Figma & 2.500+ Ca UAT',
+                title: isEn ? 'BrandHub: 141 FRs, 150+ UML & 2,512 UAT' : 'BrandHub: 141 FRs, 150+ UML & 2.512 UAT',
                 bg: '#DBEAFE',
                 accent: '#2563EB',
                 fly: 'fan-right',
@@ -1386,7 +1386,7 @@ const Home = () => {
 
                     <Link
                       to="/projects"
-                      data-cursor={isEn ? 'All 10 Systems' : 'Tất cả 10 hệ thống'}
+                      data-cursor={isEn ? 'All 5 BA Flagships' : 'Cả 5 Case Study BA'}
                       style={{
                         display: 'inline-flex',
                         alignItems: 'center',
@@ -1401,7 +1401,7 @@ const Home = () => {
                         textDecoration: 'none',
                       }}
                     >
-                      <span>{isEn ? 'ALL 10 CURATED SYSTEMS →' : 'XEM TẤT CẢ 10 HỆ THỐNG →'}</span>
+                      <span>{isEn ? 'VIEW ALL 5 BA FLAGSHIPS →' : 'XEM CẢ 5 CASE STUDY BA CHỦ LỰC →'}</span>
                     </Link>
                   </div>
                 </div>
@@ -1543,10 +1543,10 @@ const Home = () => {
           style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '20px' }}
         >
           {[
-            { value: 10, suffix: '', labelKey: 'home.stats.0.label', link: '/projects', hintVi: 'Xem Dự Án', hintEn: 'View Projects', bg: '#FEF3C7', accent: '#F5C242', text: '#18181B', serial: 'PROOF // 01', fly: 'fan-left' },
-            { value: 19, suffix: '+', labelKey: 'home.stats.1.label', link: '/achievements#certificates', hintVi: 'Xem Chứng Chỉ', hintEn: 'View Certificates', bg: '#ECFDF5', accent: '#A7E8BD', text: '#18181B', serial: 'PROOF // 02', fly: 'left' },
-            { value: 6,  suffix: '', labelKey: 'home.stats.2.label', link: '/achievements#prizes', hintVi: 'Xem Giải Thưởng', hintEn: 'View Prizes', bg: '#FDF2F8', accent: '#FCE7F3', text: '#18181B', serial: 'PROOF // 03', fly: 'right' },
-            { value: 370, suffix: '+', labelKey: 'home.stats.3.label', link: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', hintVi: 'Xem Hồ Sơ BA', hintEn: 'View BA SRS', bg: '#EFF6FF', accent: '#DBEAFE', text: '#18181B', serial: 'PROOF // 04', fly: 'fan-right' },
+            { value: 5,   suffix: '', labelKey: 'home.stats.0.label', link: '/projects', hintVi: 'Xem 5 Case Study', hintEn: 'View 5 Case Studies', bg: '#FEF3C7', accent: '#F5C242', text: '#18181B', serial: 'PROOF // 01', fly: 'fan-left' },
+            { value: 12,  suffix: '', labelKey: 'home.stats.1.label', link: '/achievements#certificates', hintVi: 'Xem 12 Chứng Chỉ', hintEn: 'View 12 Credentials', bg: '#ECFDF5', accent: '#A7E8BD', text: '#18181B', serial: 'PROOF // 02', fly: 'left' },
+            { value: 5,   suffix: '', labelKey: 'home.stats.2.label', link: '/achievements#prizes', hintVi: 'Xem 5 Giải Thưởng', hintEn: 'View 5 Honors', bg: '#FDF2F8', accent: '#FCE7F3', text: '#18181B', serial: 'PROOF // 03', fly: 'right' },
+            { value: 374, suffix: '', labelKey: 'home.stats.3.label', link: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', hintVi: 'Xem Hồ Sơ BA', hintEn: 'View BA SRS', bg: '#EFF6FF', accent: '#DBEAFE', text: '#18181B', serial: 'PROOF // 04', fly: 'fan-right' },
           ].map((stat, i) => {
             const handleStatClick = (e) => {
               if (stat.isScroll) {
@@ -1774,8 +1774,8 @@ const Home = () => {
               </h2>
               <p style={{ fontSize: '14px', color: 'var(--color-ink-soft)', margin: 0, lineHeight: 1.55 }}>
                 {isEn
-                  ? 'B.S. Software Engineering @ FPT University (Grad 12/2026, GPA 3.4/4.0) · IELTS 6.0 · 370+ Atomic FRs SRS · 2,500+ UAT Cases · SIT Singapore Hackathon #1.'
-                  : 'Cử nhân Kỹ thuật Phần mềm ĐH FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0) · IELTS 6.0 · Biên soạn 370+ Atomic FRs SRS & 2.500+ ca UAT · Quán quân tại SIT Singapore.'}
+                  ? 'B.S. Software Engineering @ FPT University (Grad 12/2026, GPA 3.4/4.0) · IELTS 6.0 · 374 Atomic FRs SRS · 460+ VP UML · 8,872 Test Cases · SIT Singapore #1.'
+                  : 'Cử nhân Kỹ thuật Phần mềm ĐH FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0) · IELTS 6.0 · 374 Atomic FRs SRS · 460+ VP UML · 8.872 ca UAT · Quán quân SIT Singapore.'}
               </p>
             </div>
 
@@ -1868,11 +1868,11 @@ const Home = () => {
                 <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: 0 }}>
                   {isEn ? (
                     <>
-                      Specializing in As-Is / To-Be gap analysis and requirements engineering, <strong>Lê Trí Trung</strong> has authored over <strong>370 Atomic Functional Requirements</strong> (Karl Wiegers 3rd Ed.), <strong>BPMN 2.0</strong> workflows, <strong>139+ UML diagrams</strong>, and <strong>4-state FSMs</strong>, backed by strong <strong>SQL</strong> (61 PostgreSQL tables), <strong>Figma</strong> wireframing, and <strong>Postman API</strong> analysis.
+                      Specializing in As-Is / To-Be gap analysis and requirements engineering, <strong>Lê Trí Trung</strong> has authored <strong>374 Atomic Functional Requirements</strong> (Karl Wiegers 3rd Ed.), <strong>BPMN 2.0</strong> workflows, <strong>460+ Visual Paradigm UML/ERD diagrams</strong>, and <strong>4-state FSMs</strong>, backed by strong <strong>SQL</strong> (97 PostgreSQL tables), <strong>Figma</strong> wireframing, and <strong>Postman API</strong> analysis.
                     </>
                   ) : (
                     <>
-                      Chuyên sâu khảo sát As-Is / To-Be và đặc tả yêu cầu phần mềm, <strong>Lê Trí Trung</strong> đã biên soạn hơn <strong>370 Atomic Functional Requirements</strong> chuẩn Karl Wiegers, mô hình hóa <strong>BPMN 2.0</strong>, <strong>139+ sơ đồ UML</strong> và <strong>máy trạng thái 4-state FSM</strong>, kết hợp thành thạo <strong>SQL</strong> (61 bảng PostgreSQL), <strong>Figma</strong> wireframe và kiểm thử <strong>Postman API</strong>.
+                      Chuyên sâu khảo sát As-Is / To-Be và đặc tả yêu cầu phần mềm, <strong>Lê Trí Trung</strong> đã biên soạn <strong>374 Atomic Functional Requirements</strong> chuẩn Karl Wiegers, mô hình hóa <strong>BPMN 2.0</strong>, <strong>460+ sơ đồ Visual Paradigm UML/ERD</strong> và <strong>máy trạng thái 4-state FSM</strong>, kết hợp thành thạo <strong>SQL</strong> (97 bảng PostgreSQL), <strong>Figma</strong> wireframe và kiểm thử <strong>Postman API</strong>.
                     </>
                   )}
                 </p>
@@ -1894,11 +1894,11 @@ const Home = () => {
                 <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: 0 }}>
                   {isEn ? (
                     <>
-                      Key BA deliverables include <strong>Biensovip.com</strong> (30-day MVP, 57 UCs, 85 BRs, 2,772+ test cases), <strong>BrandHub</strong> (141-FR SRS, 79 Mobile screens, 2,500+ UAT cases), and <strong>The MC Hub</strong> (116 FRs, 87 MCs in month 1). Academic honors include <strong>1st Place at SIT Singapore Hackathon 2026</strong> and <strong>ICTA 2026 Co-Author</strong>.
+                      Key BA deliverables include <strong>Biensovip.com</strong> (61 FRs, 86 VP UMLs, 2,980 TCs), <strong>BrandHub</strong> (141 FRs, 150+ VP UMLs, 2,512 UAT TCs), <strong>The MC Hub</strong> (116 FRs, 143 VP UMLs, 2,088 TCs), and <strong>Job Finder</strong> (56 FRs, 81 VP UMLs, 1,292 TCs). Academic honors include <strong>1st Place at SIT Singapore Hackathon 2026</strong> and <strong>ICTA 2026 Co-Author</strong>.
                     </>
                   ) : (
                     <>
-                      Các sản phẩm BA chủ lực gồm <strong>Biensovip.com</strong> (MVP 30 ngày, 57 UCs, 85 BRs, 2.772+ ca kiểm thử), <strong>BrandHub</strong> (SRS 141 FRs, 79 màn hình Mobile, 2.500+ ca UAT) và <strong>The MC Hub</strong> (116 FRs, 87 MC tháng đầu). Thành tích nổi bật: <strong>Quán quân Hackathon CV 2026 tại SIT Singapore</strong> và <strong>Đồng tác giả ICTA 2026</strong>.
+                      Các sản phẩm BA chủ lực gồm <strong>Biensovip.com</strong> (61 FRs, 86 VP UML, 2.980 TCs), <strong>BrandHub</strong> (141 FRs, 150+ VP UML, 2.512 UAT), <strong>The MC Hub</strong> (116 FRs, 143 VP UML, 2.088 TCs) và <strong>Job Finder</strong> (56 FRs, 81 VP UML, 1.292 TCs). Thành tích nổi bật: <strong>Quán quân Hackathon CV 2026 tại SIT Singapore</strong> và <strong>Đồng tác giả ICTA 2026</strong>.
                     </>
                   )}
                 </p>

@@ -38,7 +38,7 @@
     "roles": {
       "fullstack": {
         "label": "IT Business Analyst (BRD / SRS / BPMN 2.0)",
-        "blurb": "Conducting stakeholder elicitation, As-Is/To-Be process analysis, 370+ Atomic Functional Requirements (Karl Wiegers SRS), BPMN 2.0 workflows, 139 UML diagrams, 4-state reservation FSMs, and Figma prototypes across Biensovip.com, BrandHub, and The MC Hub."
+        "blurb": "Conducting stakeholder elicitation, As-Is/To-Be process analysis, 374 Atomic FRs (Karl Wiegers SRS), 460+ Visual Paradigm diagrams (UML/BPMN/ERD), 4-state reservation FSMs, and Figma prototypes across Biensovip.com, BrandHub, The MC Hub, and Job Finder."
       },
       "backend": {
         "label": "Data & Fintech BA (SQL / ERD / Webhook)",
@@ -75,12 +75,12 @@
     "greeting": "Xin chào,",
     "roles": [
       "IT Business Analyst & Product Team Lead",
-      "SRS Authoring (370+ Atomic FRs) & BPMN 2.0",
-      "SQL / ERD (61 Tables) & UAT Lead (2,500+ Cases)",
+      "SRS Authoring (374 Atomic FRs) & 460+ VP Diagrams",
+      "SQL / ERD (97 PG + 52 Mongo) & 8,872 Test Cases",
       "Hackathon CV 2026 Winner (SIT Singapore)"
     ],
     "iAm": "I'm an",
-    "heroDesc": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, As-Is/To-Be process modeling (BPMN 2.0 & UML), atomic SRS authoring (370+ FRs), SQL data analysis (61 PostgreSQL tables), and leading 2,500+ UAT scenarios. B.S. in Software Engineering at FPT University (12/2026, GPA 3.4/4.0), SIT Singapore Hackathon Winner.",
+    "heroDesc": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, As-Is/To-Be modeling (BPMN 2.0 & 460+ Visual Paradigm diagrams), 374 Atomic FRs SRS, SQL data design (97 PG BrandHub / 61 PG Biensovip / 42 PG Job Finder), and verifying 8,872 Unit & UAT test cases.",
     "viewProjects": "View BA Case Studies",
     "downloadCV": "BA CV & SRS Dossier",
     "statsByNumbers": "Verified numbers",
@@ -94,7 +94,7 @@
     "testimonialsTitle": "What people say",
     "stats": [
       {
-        "label": "BA & Production Case Studies"
+        "label": "Flagship BA Case Studies"
       },
       {
         "label": "Verified Credentials"
@@ -138,7 +138,7 @@
     "phoneLabel": "Phone / Zalo",
     "ecosystemLabel": "Ecosystem & Connections",
     "ecosystemTitle": "Explore Connected Work & Pages",
-    "ecosystemSubtitle": "Browse 10 curated Business Analyst case studies, public SRS/BPMN samples, and verified credentials."
+    "ecosystemSubtitle": "Browse all 5 flagship Business Analyst case studies, public SRS/BPMN samples, and 12 verified credentials."
   },
   "contact": {
     "label": "Get in touch",
@@ -180,9 +180,9 @@
       "subtitle": "Business analysis mindset, software engineering foundation, and stakeholder communication."
     },
     "projects": {
-      "eyebrow": "10 Curated Case Studies",
+      "eyebrow": "5 Flagship Case Studies",
       "title": "BA Case Studies & Systems",
-      "subtitle": "Real-world platforms where I led requirements elicitation, SRS/BPMN/FSM specifications, SQL modeling, and UAT sign-off."
+      "subtitle": "5 flagship platforms where I led stakeholder elicitation, authored 374 Atomic FRs SRS, modeled 460+ Visual Paradigm diagrams, and verified 8,872 UAT test cases."
     },
     "education": {
       "eyebrow": "Academic Journey",
@@ -364,7 +364,7 @@
     "letsConnect": "Let's Connect",
     "builtWith": "Built with React 19 & Robin Notebook System",
     "backToTop": "Back to top",
-    "tagline": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, SRS (370+ Atomic FRs), BPMN 2.0/UML, SQL & 2,500+ UAT test cases. B.S. Software Engineering at FPT University (GPA 3.4/4.0), SIT Singapore Hackathon Winner.",
+    "tagline": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, 374 Atomic FRs SRS, 460+ Visual Paradigm diagrams, SQL & 8,872 test cases. B.S. Software Engineering at FPT University (GPA 3.4/4.0), SIT Singapore Hackathon Winner.",
     "location": "Ho Chi Minh City & Da Nang, Vietnam"
   },
   "notFound": {
@@ -407,11 +407,6 @@
       "description": "Led the Dreamer ResFres research team to the 5-campus National Final Round (20/06/2024), defending quantitative research methodology and data findings before academic juries."
     },
     {
-      "title": "FPT Code Talent & Code Mosaic Contests",
-      "position": "Finalist",
-      "description": "Reached the Final Rounds of both FPT Code Talent and Code Mosaic algorithmic competitions covering data structures, OOP system design, and time-complexity optimization."
-    },
-    {
       "title": "Phan Chau Trinh Talent Contest — Best Interview",
       "position": "Winner (First Place) & 1st Runner-up Overall",
       "description": "Won First Place in the Final Live Q&A Interview Round and First Runner-up Overall at Phan Chau Trinh High School's annual Talent Contest (04/2022)."
@@ -419,26 +414,26 @@
   ],
   "personalInfo": {
     "storyTitle": "My Business Analyst Focus & Journey",
-    "storyContent": "I am **Lê Trí Trung** (born 2005), an **IT Business Analyst** currently serving as **IT Business Analyst & Product Team Lead** at **SynapForge Solutions** (`synapforge.id.vn`). My core strength lies at the intersection of business operations and software engineering: interviewing stakeholders, mapping **As-Is / To-Be** workflows, authoring **BRD / SRS documents (370+ Atomic Functional Requirements)**, modeling **BPMN 2.0 / UML / ERD / 4-State FSMs**, designing **Figma Prototypes**, and governing **UAT** through live release.\n\nBacked by a B.S. in Software Engineering from **[FPT University](/achievements#education)** (**Graduation: 12/2026 · GPA 3.4/4.0**) and an enterprise internship at **FPT Software**, I speak the same technical language as Developers and QA engineers — writing **SQL** queries across **61 PostgreSQL tables**, understanding `.NET 8` / `Java Spring Boot` architectures, specifying **RESTful API / Webhook** contracts in Postman, and catching edge cases before development starts.\n\nAdditionally, representing FPT in the **International Exchange at TAR UMT (Malaysia)**, holding **IELTS Academic 6.0**, winning **[1st Place at Hackathon Computer Vision 2026](/achievements#prizes)** at **SIT Singapore**, co-authoring an **[ICTA 2026 paper](/achievements#prizes)**, and hosting **50+ major events as an MC (600–1,000+ attendees)** enable me to facilitate requirement workshops, align stakeholders, and communicate complex trade-offs clearly.\n\nFour real-world case studies best demonstrate my Business Analysis deliverables:\n1. **[Biensovip.com](/projects/26) (IT Business Analyst & Product Owner):** Conducted direct discovery with the business owner to scope a 30-day MVP; authored **57 Use Cases & 51 Business Rules**, designed a **4-state reservation FSM**, modeled **61 SQL tables** (1.1M+ VPA auction records), specified `<0.5s` **VietQR Webhook** deposit settlement, and verified **2,772+ test scenarios**.\n2. **[BrandHub](/projects/14) (Lead Business Analyst & QA Lead):** Refined 109 raw agency requests into **141 Atomic FRs SRS**, modeled 3-tier **BPMN 2.0** approval flows, designed multi-workspace RBAC across Web & **79 Mobile screens**, maintained the **RTM**, and led **2,500+ UAT test cases** at `brandhub.id.vn`.\n3. **[The MC Hub](/projects/11) (Lead Business Analyst & Product Lead):** Elicited learner and coach pain points to author **116 Atomic FRs**, built **20 Wireframes** and **139 UML diagrams (Visual Paradigm)**, and defined the 10-metric voice evaluation rubric — onboarding **87 MCs** in month one.\n4. **[Job Finder](/projects/1) (IT Business Analyst & Backend Analyst):** Modeled 3-role workflows (Candidate – Recruiter – Admin), authored **56 Atomic FRs**, and specified AI CV–JD matching criteria plus **PayOS Webhook** VIP billing.",
+    "storyContent": "I am **Lê Trí Trung** (born 2005), an **IT Business Analyst** currently serving as **IT Business Analyst & Product Team Lead** at **SynapForge Solutions** (`synapforge.id.vn`). My core strength lies at the intersection of business operations and software engineering: interviewing stakeholders, mapping **As-Is / To-Be** workflows, authoring **BRD / SRS documents (374 Atomic Functional Requirements)**, modeling **460+ Visual Paradigm diagrams (BPMN 2.0 / UML / ERD / 4-State FSMs)**, designing **Figma Prototypes**, and governing **UAT (8,872 Test Cases)** through live release.\n\nBacked by a B.S. in Software Engineering from **[FPT University](/achievements#education)** (**Graduation: 12/2026 · GPA 3.4/4.0**) and an enterprise internship at **FPT Software**, I speak the same technical language as Developers and QA engineers — writing **SQL** queries across **61–97 PostgreSQL tables**, understanding `.NET 8` / `Java Spring Boot` architectures, specifying **RESTful API / Webhook** contracts in Postman, and catching edge cases before development starts.\n\nAdditionally, representing FPT in the **International Exchange at TAR UMT (Malaysia)**, holding **IELTS Academic 6.0**, winning **[1st Place at Hackathon Computer Vision 2026](/achievements#prizes)** at **SIT Singapore**, co-authoring an **[ICTA 2026 paper](/achievements#prizes)**, and hosting **50+ major events as an MC (600–1,000+ attendees)** enable me to facilitate requirement workshops, align stakeholders, and communicate complex trade-offs clearly.\n\nFive flagship case studies best demonstrate my Business Analysis deliverables:\n1. **[Biensovip.com](/projects/26) (IT Business Analyst & Product Owner):** Conducted direct discovery with the business owner to scope a 30-day MVP; authored **61 Atomic FRs, 57 Use Cases & 51 Business Rules**, **86 Visual Paradigm UML/ERD diagrams**, a **4-state FSM**, **61 PostgreSQL tables**, `<0.5s` **VietQR Webhook** deposit settlement, and **2,980 verified test cases (100% Pass)**.\n2. **[BrandHub](/projects/14) (Lead Business Analyst & QA Lead):** Refined **141 Atomic FRs**, **141 Use Cases (`UC-001–UC-141`)**, **65 Business Rules & 60 Messages** across 6 roles; modeled **BPMN 2.0 3-step approvals**, **150+ Visual Paradigm figures**, Dual-DB **97 PostgreSQL 17 + 52 MongoDB 7**, **79 Mobile screens**, **16 Jira Sprints (525 man-days)**, and **2,512 UAT test cases (100% Round 3 Pass)** at `brandhub.id.vn`.\n3. **[The MC Hub](/projects/11) (Lead Business Analyst & Product Lead):** Surveyed 50+ MCs to author **116 Atomic FRs & 65 Business Rules** across 9 subsystems, built **143 Visual Paradigm UML 2.5 diagrams & 116 UI Layouts**, **51 MongoDB collections**, **5 PayOS tiers** — onboarding **87 MCs (2,400+ sessions)** with **2,088 passing test cases**.\n4. **[Job Finder](/projects/1) (IT Business Analyst & Backend Lead):** Authored **56 Atomic FRs** (Zero-Manage Rule), Planguage NFRs, 65-code Message Catalog, **81 Visual Paradigm diagrams**, **42 PostgreSQL 16 tables**, AI CV–JD matching (**`P@5 = 89.6%`, `NDCG@10 = 0.91`**), and **6-way 1-to-1 RTM over 1,292 test cases**.\n5. **[ThreadLearn AI](/projects/24) (Research Analyst & ICTA 2026 Co-Author):** Curated a **2,050-document** BM25 + AST RAG corpus and **300-case quantitative benchmark** achieving **73.3%** vs. GPT-3.5-turbo's `65.0%`.",
     "title": "IT Business Analyst & Product Team Lead",
-    "intro": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, As-Is/To-Be process modeling (BPMN 2.0 & UML), atomic SRS authoring (370+ FRs), SQL data analysis (61 PostgreSQL tables), and leading 2,500+ UAT scenarios. B.S. in Software Engineering at FPT University (12/2026, GPA 3.4/4.0), FPT Software alumnus, SIT Singapore Hackathon Winner, and IELTS 6.0."
+    "intro": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, As-Is/To-Be process modeling (BPMN 2.0 & 460+ Visual Paradigm diagrams), 374 Atomic FRs SRS authoring, SQL data modeling (97 PG BrandHub / 61 PG Biensovip), and verifying 8,872 Unit & UAT test cases."
   },
   "highlights": [
     {
       "title": "Requirements Elicitation & SRS / BPMN",
-      "description": "Stakeholder interviews, As-Is/To-Be gap analysis, 370+ Atomic Functional Requirements (BRD/SRS, User Stories/AC), BPMN 2.0 workflows, 139 UML diagrams, and 4-state FSMs."
+      "description": "Stakeholder interviews, As-Is/To-Be gap analysis, 374 Atomic Functional Requirements (BRD/SRS, User Stories/AC), BPMN 2.0 workflows, 460+ Visual Paradigm UML diagrams, and 4-state FSMs."
     },
     {
       "title": "SQL Data Analysis, ERD & API Specs",
-      "description": "Designed 61-table PostgreSQL ERDs, wrote complex SQL queries (JOIN, GROUP BY, CTE, Window Functions) across 1.1M+ VPA auction records, and specified RESTful API / VietQR Webhook contracts in Postman."
+      "description": "Designed large relational schemas (97 PostgreSQL 17 BrandHub, 61 PostgreSQL Biensovip, 42 PostgreSQL 16 Job Finder), complex SQL queries (JOIN, CTE, Window Fn), and RESTful API / VietQR & PayOS webhooks."
     },
     {
       "title": "UAT Governance, RTM & Quality Sign-Off",
-      "description": "Maintained end-to-end Requirements Traceability Matrices (RTM) and authored/coordinated 2,500+ User Acceptance Testing (UAT) scenarios alongside E2E suites for live commercial platforms."
+      "description": "Maintained end-to-end 1-to-1 Requirements Traceability Matrices (RTM) and verified 8,872 Unit & System/UAT test cases (100% Pass) alongside 320+ Playwright E2E suites for live commercial systems."
     },
     {
       "title": "Stakeholder Comms, Agile & Global Mindset",
-      "description": "Coordinating a 5-member Scrum product team, hosted 50+ events up to 1,000+ attendees, IELTS Academic 6.0, 1st Place at SIT Singapore Hackathon 2026, and ICTA 2026 Co-Author."
+      "description": "Managing a 5–6 member Scrum team across 16 Jira Sprints (525 man-days), hosted 50+ events up to 1,000+ attendees, IELTS Academic 6.0, 1st Place at SIT Singapore Hackathon 2026, and ICTA 2026 Co-Author."
     }
   ],
   "funFacts": [
@@ -451,8 +446,8 @@
       "description": "Hosted over 50 tech talks and university galas with live audiences up to 1,000+ attendees."
     },
     {
-      "title": "Founded The Dreamers (30+ Members)",
-      "description": "Built a 30+ volunteer team teaching free coding, math, and English classes to orphaned children."
+      "title": "The Dreamers Coordinator (30+ Members)",
+      "description": "Recruited and coordinate a 30+ volunteer team teaching free coding, math, and English classes to orphaned children."
     },
     {
       "title": "5:30 AM Runner & Team Football",
@@ -464,9 +459,9 @@
       "role": "IT Business Analyst & Product Team Lead",
       "company": "SynapForge Solutions",
       "type": "Business Analysis & Product Delivery",
-      "duration": "01/2026 – Present",
+      "duration": "04/2026 – Present",
       "status": "Current",
-      "description": "Leading stakeholder discovery, As-Is/To-Be BPMN 2.0 modeling, BRD/SRS authoring (370+ Atomic FRs), and Figma prototyping across Biensovip.com, BrandHub, and The MC Hub. Designing 61-table PostgreSQL ERDs, specifying REST API / VietQR Webhook contracts, and coordinating 2,500+ UAT scenarios with a 5-member Scrum team."
+      "description": "Leading stakeholder discovery, As-Is/To-Be BPMN 2.0 modeling, BRD/SRS authoring (374 Atomic FRs), 460+ Visual Paradigm UML/ERD figures, and Figma prototyping across Biensovip.com, BrandHub, The MC Hub, and Job Finder. Managing 16 Jira Sprints (525 man-days) and verifying 8,872 Unit & UAT test cases."
     },
     {
       "role": "Requirements & Data Verification Intern (OJT)",
@@ -493,10 +488,10 @@
           "name": "Stakeholder Elicitation & As-Is / To-Be Gap Analysis"
         },
         {
-          "name": "BRD / SRS (370+ Atomic FRs), User Stories & Acceptance Criteria"
+          "name": "BRD / SRS (374 Atomic FRs), User Stories & Acceptance Criteria"
         },
         {
-          "name": "BPMN 2.0, UML (139 Diagrams), ERD & 4-State FSM Modeling"
+          "name": "BPMN 2.0, 460+ Visual Paradigm Diagrams, ERD & 4-State FSM"
         },
         {
           "name": "Wireframing & Interactive Prototyping in Figma"
@@ -510,7 +505,7 @@
           "name": "Advanced SQL (JOIN, GROUP BY, CTE, Window Functions)"
         },
         {
-          "name": "Relational Schema Design (61 PostgreSQL Tables) & Data Dictionary"
+          "name": "Relational Schema Design (97 PG BrandHub / 61 PG Biensovip) & Data Dictionary"
         },
         {
           "name": "RESTful API Contracts, JSON Payloads & Webhooks in Postman"
@@ -524,7 +519,7 @@
       "category": "UAT, Traceability & Agile Delivery",
       "items": [
         {
-          "name": "UAT Test Planning & Execution (2,500+ Test Scenarios)"
+          "name": "UAT Test Planning & Execution (8,872 Verified Test Scenarios)"
         },
         {
           "name": "Requirements Traceability Matrix (RTM) & Edge-Case Analysis"
@@ -622,7 +617,7 @@
       ]
     },
     {
-      "role": "Founder & Project Lead",
+      "role": "Program Lead",
       "description": "I founded and run The Dreamers, a student charity group at FPT University Da Nang. We organize basic coding workshops, communication sessions, and charity visits for orphaned children and underprivileged youth in Central Vietnam.\n\nI coordinate member recruitment, plan our semester roadmap, partner with local shelters, and manage accounting for our fundraising campaigns.\n\nSince launching, our team has organized Tốt Hy Vọng, Vòng vào Mộng mơ, Dream High, and a Charity Music Performance concert. We are also building an internal backend in Java Spring Boot to track member records and event history.",
       "challenge": "Keeping a student charity group active across multiple semesters by recruiting new cohorts, running transparent fundraising, and building an internal backend to track members and events.",
       "highlights": [
@@ -684,7 +679,7 @@
       ]
     },
     {
-      "role": "Tech Lead & CEO",
+      "role": "Lead Business Analyst & Product Lead",
       "description": "An AI voice and public speaking training platform (React 19 + Java Spring Boot 3.3 + Python FastAPI) that generated revenue in its first month: 87 MCs onboarded and 20 paid subscriptions (~4M VND) across Basic and Full tiers.\n\nWe built a Python FastAPI, Librosa, and OpenAI Whisper microservice that extracts 10 acoustic metrics (F0 pitch, HNR, Jitter, Shimmer, speaking pace, pauses, filler words) to score 101 practice exercises, 40 theory lessons, and 4 courses across 6 MC categories.\n\nI led our 6-person team from initial specification (116 Atomic FRs and 139 Visual Paradigm diagrams) to production in 6 months.",
       "challenge": "Build and launch a commercial AI voice training platform with real-time acoustic scoring in 6 months with a 6-person engineering team.",
       "highlights": [
@@ -839,7 +834,7 @@
   "educationItems": [
     {
       "degree": "IT Business Analyst & Product Team Lead (SynapForge Solutions)",
-      "description": "Leading stakeholder elicitation, **BRD / SRS authoring (370+ Atomic FRs)**, **BPMN 2.0 / UML / 4-State FSM** modeling, **Figma Prototyping**, and **2,500+ UAT test scenarios** across live commercial platforms (**Biensovip.com**, **BrandHub**, **The MC Hub**) with a 5-member Scrum team."
+      "description": "Leading stakeholder elicitation, **BRD / SRS authoring (374 Atomic FRs)**, **460+ Visual Paradigm BPMN/UML/ERD** models, **Figma Prototyping**, and **8,872 Unit & UAT test cases** across live commercial platforms (**Biensovip.com**, **BrandHub**, **The MC Hub**, **Job Finder**) across 16 Jira Sprints."
     },
     {
       "degree": "Requirements & Data Verification Intern (FPT Software)",
@@ -1050,7 +1045,7 @@
       "description": "Certificate of participation in the 'Non Xanh Nước Biếc' campus environmental campaign organized by the FPT University Student Union."
     },
     {
-      "description": "Certificate of Honor from The Dreamers recognizing my work as Founder and President leading our community charity projects."
+      "description": "Certificate of Honor from The Dreamers recognizing my work as Program Lead coordinating our community charity projects."
     },
     {
       "description": "Completed CertNexus's Create and Lead an Ethical Data-Driven Organization course on Coursera on data governance practices."

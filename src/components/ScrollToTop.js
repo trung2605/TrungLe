@@ -9,8 +9,8 @@ const ROUTE_SEO = {
   "/": {
     titleVi: "Lê Trí Trung (Le Tri Trung) — IT Business Analyst & Product Team Lead | Portfolio",
     titleEn: "Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead | Portfolio",
-    descVi: "Portfolio chính thức của Lê Trí Trung (IT Business Analyst & Product Team Lead tại SynapForge Solutions). Chuyên khảo sát nghiệp vụ, mô hình hóa BPMN 2.0/UML/FSM, đặc tả SRS (370+ Atomic FRs), SQL/ERD 61 bảng và điều phối 2.500+ ca UAT (Biensovip.com, BrandHub, The MC Hub).",
-    descEn: "Official Business Analyst portfolio of Le Tri Trung — IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in requirements elicitation, BPMN 2.0/UML/FSM modeling, 370+ Atomic FRs SRS, 61-table SQL/ERD, and 2,500+ UAT test cases.",
+    descVi: "Portfolio chính thức của Lê Trí Trung (IT Business Analyst & Product Team Lead tại SynapForge Solutions). Chuyên khảo sát nghiệp vụ, mô hình hóa BPMN 2.0 & 460+ sơ đồ Visual Paradigm, đặc tả 374 Atomic FRs SRS, SQL/ERD 97 bảng và 8.872 ca UAT.",
+    descEn: "Official Business Analyst portfolio of Le Tri Trung — IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in requirements elicitation, BPMN 2.0 & 460+ Visual Paradigm diagrams, 374 Atomic FRs SRS, 97-table SQL/ERD, and 8,872 UAT test cases.",
     keywords: "Lê Trí Trung, Le Tri Trung, IT Business Analyst, Business Analyst Portfolio, Product Analyst, SRS Karl Wiegers, BPMN 2.0, UML, SQL, UAT, Biensovip, BrandHub, The MC Hub"
   },
   "/dich-vu": {
@@ -28,24 +28,24 @@ const ROUTE_SEO = {
     keywords: "thiết kế website Đà Nẵng, tự động hóa SaaS, VietQR đối soát tự động, AI Agent bán hàng, BrandHub, Biensovip, lập trình web doanh nghiệp"
   },
   "/projects": {
-    titleVi: "10 Case Study Nghiệp Vụ BA & Hệ Thống Thực Tế | Lê Trí Trung",
-    titleEn: "10 Business Analysis Case Studies & Production Systems | Le Tri Trung",
-    descVi: "Danh mục 10 Case Study phân tích nghiệp vụ phần mềm (BRD/SRS, BPMN 2.0, UML, FSM, SQL ERD, UAT) và hệ thống vận hành thực tế: Biensovip.com, BrandHub, The MC Hub, Job Finder.",
-    descEn: "10 curated Business Analyst case studies (SRS, BPMN 2.0, UML, FSM, SQL ERD, UAT) and live systems: Biensovip.com, BrandHub, The MC Hub, and Job Finder.",
-    keywords: "BA Case Study, SRS mẫu, BPMN 2.0, Biensovip, BrandHub, The MC Hub, IT Business Analyst"
+    titleVi: "5 Case Study Nghiệp Vụ BA Chủ Lực | Lê Trí Trung",
+    titleEn: "5 Flagship Business Analysis Case Studies | Le Tri Trung",
+    descVi: "Danh mục 5 Case Study phân tích nghiệp vụ BA chủ lực (374 Atomic FRs SRS, 460+ sơ đồ Visual Paradigm, SQL ERD & 8.872 Test Cases): Biensovip.com, BrandHub, The MC Hub, Job Finder & ThreadLearn ICTA 2026.",
+    descEn: "5 flagship Business Analyst case studies (374 Atomic FRs SRS, 460+ Visual Paradigm diagrams, SQL ERD & 8,872 test cases): Biensovip.com, BrandHub, The MC Hub, Job Finder & ThreadLearn ICTA 2026.",
+    keywords: "BA Case Study, SRS mẫu, BPMN 2.0, Biensovip, BrandHub, The MC Hub, Job Finder, IT Business Analyst"
   },
   "/projects/26": {
-    titleVi: "Biensovip.com — Case Study IT BA: 57 Use Cases, 4-State FSM & VietQR | Lê Trí Trung",
-    titleEn: "Biensovip.com — IT BA Case Study: 57 Use Cases, 4-State FSM & VietQR | Le Tri Trung",
-    descVi: "Hồ sơ nghiệp vụ BA sàn Biensovip.com: 57 Use Cases, 51 Business Rules, máy trạng thái giữ chỗ 4-state FSM, 61 bảng PostgreSQL (<8ms) và đối soát VietQR <0.5s.",
-    descEn: "IT Business Analyst case study of Biensovip.com: 57 Use Cases, 51 Business Rules, 4-state reservation FSM, 61 PostgreSQL tables, and zero-fee VietQR reconciliation.",
-    keywords: "Biensovip BA case study, 57 Use Cases, 4-state FSM, PostgreSQL ERD, VietQR webhook"
+    titleVi: "Biensovip.com — Case Study IT BA: 61 FRs, 57 UCs, 86 VP UML & 2.980 TCs | Lê Trí Trung",
+    titleEn: "Biensovip.com — IT BA Case Study: 61 FRs, 57 UCs, 86 VP UML & 2,980 TCs | Le Tri Trung",
+    descVi: "Hồ sơ nghiệp vụ BA sàn Biensovip.com: 61 Atomic FRs, 57 Use Cases, 51 Business Rules, 86 sơ đồ Visual Paradigm, 61 bảng PostgreSQL (<8ms), đối soát VietQR <0.5s & 2.980 Test Cases (100% Pass).",
+    descEn: "IT Business Analyst case study of Biensovip.com: 61 Atomic FRs, 57 Use Cases, 51 Business Rules, 86 Visual Paradigm UMLs, 61 PostgreSQL tables, zero-fee VietQR & 2,980 verified TCs.",
+    keywords: "Biensovip BA case study, 61 Atomic FRs, 57 Use Cases, 4-state FSM, PostgreSQL ERD, VietQR webhook"
   },
   "/projects/14": {
-    titleVi: "BrandHub — Case Study IT BA: 141 Atomic FRs, BPMN 2.0 & 2.500+ UAT | Lê Trí Trung",
-    titleEn: "BrandHub — IT BA Case Study: 141 Atomic FRs, BPMN 2.0 & 2,500+ UAT | Le Tri Trung",
-    descVi: "Hồ sơ phân tích nghiệp vụ BrandHub: Chuẩn hóa SRS 141 Atomic FRs, mô hình hóa BPMN 2.0 đa kênh 5 MXH, thiết kế 79 màn hình di động và nghiệm thu 2.500+ kịch bản UAT.",
-    descEn: "IT Business Analyst case study of BrandHub: 141 Atomic FRs SRS, 5-social BPMN 2.0 workflows, 79 mobile screens, and 2,500+ UAT test scenarios.",
+    titleVi: "BrandHub — Case Study IT BA: 141 Atomic FRs, 150+ VP UML & 2.512 TCs | Lê Trí Trung",
+    titleEn: "BrandHub — IT BA Case Study: 141 Atomic FRs, 150+ VP UML & 2,512 TCs | Le Tri Trung",
+    descVi: "Hồ sơ phân tích nghiệp vụ BrandHub: 141 Atomic FRs, 141 Use Cases (UC-001–UC-141), 65 BRs, Dual-DB (97 PG + 52 Mongo), 79 màn hình di động & 2.512 ca UAT (100% Vòng 3).",
+    descEn: "IT Business Analyst case study of BrandHub: 141 Atomic FRs, 141 Use Cases, 65 BRs, Dual-DB (97 PG + 52 Mongo), 79 mobile screens, and 2,512 UAT TCs (100% Round 3 Pass).",
     keywords: "BrandHub BA case study, 141 Atomic FRs, BPMN 2.0, UAT RTM, Omnichannel SaaS"
   },
   "/about": {
@@ -65,8 +65,8 @@ const ROUTE_SEO = {
   "/blog": {
     titleVi: "Góc Nhìn Nghiệp Vụ BA, Dữ Liệu & Hệ Thống | Lê Trí Trung",
     titleEn: "Business Analysis, Data & System Notes | Le Tri Trung",
-    descVi: "11 bài viết phân tích thực tế về đặc tả SRS, máy trạng thái giao dịch, đối soát thanh toán VietQR, thiết kế dữ liệu PostgreSQL và điều phối UAT.",
-    descEn: "11 practical notes on SRS documentation, transaction state machines, VietQR reconciliation workflows, PostgreSQL modeling, and UAT governance.",
+    descVi: "8 bài viết phân tích thực tế về đặc tả SRS (374 Atomic FRs), máy trạng thái giao dịch, đối soát thanh toán VietQR, thiết kế dữ liệu PostgreSQL và điều phối 8.872 ca UAT.",
+    descEn: "8 practical notes on SRS documentation (374 Atomic FRs), transaction state machines, VietQR reconciliation workflows, PostgreSQL modeling, and 8,872 UAT governance.",
     keywords: "blog Business Analyst, viết SRS, BPMN 2.0, VietQR workflow, PostgreSQL ERD"
   },
   "/contact": {
@@ -79,8 +79,8 @@ const ROUTE_SEO = {
   "/resume": {
     titleVi: "CV IT Business Analyst & Kho Hồ Sơ SRS / BPMN / UAT | Lê Trí Trung",
     titleEn: "IT Business Analyst CV & SRS / BPMN / UAT Dossier | Le Tri Trung",
-    descVi: "Xem và tải CV IT Business Analyst (Tiếng Việt & Tiếng Anh) cùng kho Google Drive mẫu tài liệu thực tế: 370+ Atomic FRs SRS, BPMN 2.0, 139 UML, ERD và 2.500+ ca UAT.",
-    descEn: "View and download Le Tri Trung's IT Business Analyst CV (EN/VI) and public Google Drive portfolio of SRS (370+ FRs), BPMN 2.0, UML, ERD, and UAT deliverables.",
+    descVi: "Xem và tải CV IT Business Analyst (Tiếng Việt & Tiếng Anh) cùng kho Google Drive mẫu tài liệu thực tế: 374 Atomic FRs SRS, 460+ sơ đồ VP UML/BPMN, ERD và 8.872 ca kiểm thử UAT.",
+    descEn: "View and download Le Tri Trung's IT Business Analyst CV (EN/VI) and public Google Drive portfolio of SRS (374 FRs), 460+ VP UML/BPMN, ERD, and 8,872 UAT deliverables.",
     keywords: "CV IT Business Analyst, CV Lê Trí Trung, mẫu tài liệu SRS BPMN UAT, Business Analyst Resume"
   }
 };

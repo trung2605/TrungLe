@@ -11,9 +11,9 @@ export const ROUTE_META = {
     titleVi: 'Lê Trí Trung (Le Tri Trung) — IT Business Analyst & Product Team Lead | Portfolio',
     titleEn: 'Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead | Portfolio',
     descVi:
-      'Trang Portfolio chính thức của Lê Trí Trung (IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions). Chuyên khảo sát nghiệp vụ, mô hình hóa BPMN 2.0/UML/FSM, đặc tả SRS (370+ Atomic FRs), SQL/ERD 61 bảng & 2.500+ ca UAT (Biensovip.com, BrandHub, The MC Hub). Tốt nghiệp ĐH FPT (12/2026, GPA 3.4/4.0), Quán quân SIT Singapore 2026.',
+      'Trang Portfolio chính thức của Lê Trí Trung (IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions). Chuyên khảo sát nghiệp vụ, mô hình hóa BPMN 2.0 & 460+ sơ đồ Visual Paradigm, đặc tả 374 Atomic FRs SRS, SQL/ERD 97 bảng & 8.872 ca kiểm thử UAT (Biensovip.com, BrandHub, The MC Hub, Job Finder).',
     descEn:
-      'Official Business Analyst Portfolio of Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, BPMN 2.0/UML/FSM modeling, 370+ Atomic FRs SRS, 61-table SQL/ERD, and 2,500+ UAT test cases. B.S. Software Engineering at FPT University (GPA 3.4/4.0), SIT Singapore Winner 2026.',
+      'Official Business Analyst Portfolio of Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, BPMN 2.0 & 460+ Visual Paradigm diagrams, 374 Atomic FRs SRS, 97-table SQL/ERD, and 8,872 UAT test cases.',
     keywords:
       'Lê Trí Trung, Le Tri Trung, Lê Trí Trung Business Analyst, Lê Trí Trung IT BA, Lê Trí Trung portfolio, Lê Trí Trung FPT, Lê Trí Trung SynapForge, Karl Wiegers SRS, BPMN 2.0, Biensovip, BrandHub, The MC Hub, trung2605, trungle2605',
     breadcrumbVi: 'Trang Chủ — Lê Trí Trung (IT Business Analyst)',
@@ -34,16 +34,16 @@ export const ROUTE_META = {
   },
   '/projects': {
     pageType: 'CollectionPage',
-    titleVi: '10 Case Study Nghiệp Vụ BA & Hệ Thống Thực Tế — Biensovip, BrandHub, The MC Hub | Lê Trí Trung',
-    titleEn: '10 Business Analyst Case Studies & Live Systems — Biensovip, BrandHub, The MC Hub | Le Tri Trung',
+    titleVi: '5 Case Study Nghiệp Vụ BA Chủ Lực — Biensovip, BrandHub, The MC Hub, Job Finder | Lê Trí Trung',
+    titleEn: '5 Flagship Business Analyst Case Studies — Biensovip, BrandHub, The MC Hub, Job Finder | Le Tri Trung',
     descVi:
-      '10 Case Study phân tích nghiệp vụ phần mềm chọn lọc của Lê Trí Trung: Biensovip.com (57 Use Cases, 4-state FSM, 61 bảng SQL), BrandHub (141 Atomic FRs, BPMN 2.0, 2.500+ ca UAT), The MC Hub (116 FRs, 139 sơ đồ UML) và Job Finder (56 FRs).',
+      '5 Case Study phân tích nghiệp vụ BA chủ lực của Lê Trí Trung: Biensovip.com (61 FRs, 86 VP UML, 2.980 TCs), BrandHub (141 FRs, 150+ UML, 2.512 TCs), The MC Hub (116 FRs, 143 UML, 2.088 TCs), Job Finder (56 FRs, 81 UML, 42 PG tables, 1.292 TCs) & ThreadLearn (ICTA 2026).',
     descEn:
-      '10 curated Business Analyst case studies by Le Tri Trung: Biensovip.com (57 Use Cases, 4-state FSM, 61 SQL tables), BrandHub (141 Atomic FRs, BPMN 2.0, 2,500+ UAT cases), The MC Hub (116 FRs, 139 UML diagrams), and Job Finder (56 FRs).',
+      '5 flagship Business Analyst case studies by Le Tri Trung: Biensovip.com (61 FRs, 86 VP UML, 2,980 TCs), BrandHub (141 FRs, 150+ UML, 2,512 TCs), The MC Hub (116 FRs, 143 UML, 2,088 TCs), Job Finder (56 FRs, 81 UML, 42 PG tables, 1,292 TCs), and ThreadLearn (ICTA 2026).',
     keywords:
       'Case Study Business Analyst, dự án Lê Trí Trung, SRS mẫu, BPMN 2.0, Lê Trí Trung Biensovip, Lê Trí Trung BrandHub, Lê Trí Trung The MC Hub, Le Tri Trung BA projects',
-    breadcrumbVi: '10 Case Study Nghiệp Vụ BA',
-    breadcrumbEn: '10 BA Case Studies',
+    breadcrumbVi: '5 Case Study Nghiệp Vụ BA Chủ Lực',
+    breadcrumbEn: '5 Flagship BA Case Studies',
   },
   '/dich-vu': {
     pageType: 'WebPage',
@@ -60,12 +60,12 @@ export const ROUTE_META = {
   },
   '/achievements': {
     pageType: 'CollectionPage',
-    titleVi: 'Thành Tích Lê Trí Trung — Quán Quân SIT Singapore 2026, ICTA 2026 & 19+ Chứng Chỉ Xác Thực',
-    titleEn: 'Achievements of Le Tri Trung — SIT Singapore Hackathon Winner, ICTA 2026 & 19+ Credentials',
+    titleVi: 'Thành Tích Lê Trí Trung — Quán Quân SIT Singapore 2026, ICTA 2026 & 12 Chứng Chỉ BA/PM/Dữ Liệu',
+    titleEn: 'Achievements of Le Tri Trung — SIT Singapore Hackathon Winner, ICTA 2026 & 12 Verified Credentials',
     descVi:
-      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 19+ chứng chỉ quốc tế chọn lọc.',
+      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 12 chứng chỉ BA, PM & Dữ liệu xác thực.',
     descEn:
-      'Verified academic honors and credentials of Le Tri Trung: FPT University (Grad 12/2026, GPA 3.4/4.0), TAR UMT Malaysia exchange, SIT Singapore Hackathon CV 2026 Winner, ICTA 2026 Co-Author, IELTS 6.0, and 19+ curated certifications.',
+      'Verified academic honors and credentials of Le Tri Trung: FPT University (Grad 12/2026, GPA 3.4/4.0), TAR UMT Malaysia exchange, SIT Singapore Hackathon CV 2026 Winner, ICTA 2026 Co-Author, IELTS 6.0, and 12 curated BA, PM & Data credentials.',
     keywords:
       'thành tích Lê Trí Trung, giải thưởng Lê Trí Trung, Lê Trí Trung Hackathon Computer Vision 2026, Lê Trí Trung SIT Singapore, Lê Trí Trung ICTA 2026, chứng chỉ Lê Trí Trung, Lê Trí Trung IELTS 6.0',
     breadcrumbVi: 'Thành Tích & Chứng Chỉ',
@@ -76,9 +76,9 @@ export const ROUTE_META = {
     titleVi: 'Blog Kỹ Thuật Lê Trí Trung — Clean Architecture, Technical BA (Karl Wiegers SRS) & AI',
     titleEn: 'Engineering Blog by Le Tri Trung — Clean Architecture, Technical BA (SRS) & AI',
     descVi:
-      '11 bài viết chuyên sâu đúc kết từ dự án thật của Lê Trí Trung: Chuẩn hóa 370+ Atomic FRs theo Karl Wiegers, tối ưu PostgreSQL GIN Index dưới 8ms trên Biensovip.com, RabbitMQ DLQ trên BrandHub và QLoRA LLM (ICTA 2026).',
+      '8 bài viết phân tích thực chiến đúc kết từ dự án thật của Lê Trí Trung: Chuẩn hóa 374 Atomic FRs theo Karl Wiegers, tối ưu PostgreSQL GIN Index dưới 8ms trên Biensovip.com, RabbitMQ DLQ trên BrandHub và QLoRA LLM (ICTA 2026).',
     descEn:
-      '11 technical case studies authored by Le Tri Trung: Standardizing 370+ Atomic FRs per Karl Wiegers, sub-8ms PostgreSQL GIN indexing on Biensovip.com, RabbitMQ DLQ resilience on BrandHub, and QLoRA LLM fine-tuning.',
+      '8 technical & BA case studies authored by Le Tri Trung: Standardizing 374 Atomic FRs per Karl Wiegers, sub-8ms PostgreSQL GIN indexing on Biensovip.com, RabbitMQ DLQ resilience on BrandHub, and QLoRA LLM fine-tuning.',
     keywords:
       'blog Lê Trí Trung, bài viết kỹ thuật Lê Trí Trung, Karl Wiegers SRS Lê Trí Trung, Clean Architecture .NET 8 Lê Trí Trung, Biensovip PostgreSQL GIN, BrandHub RabbitMQ DLQ',
     breadcrumbVi: 'Blog Kỹ Thuật',
@@ -89,9 +89,9 @@ export const ROUTE_META = {
     titleVi: 'CV IT Business Analyst Lê Trí Trung (PDF Anh/Việt) & Kho Hồ Sơ SRS / BPMN / UAT',
     titleEn: 'IT Business Analyst Resume / CV of Le Tri Trung (EN/VI PDF) & SRS / BPMN Vault',
     descVi:
-      'Xem trực tuyến và tải xuống bản PDF CV IT Business Analyst (Tiếng Việt & Tiếng Anh) chính thức của Lê Trí Trung kèm kho Google Drive mẫu SRS (370+ FRs), BPMN 2.0, UML, ERD và UAT thực tế.',
+      'Xem trực tuyến và tải xuống bản PDF CV IT Business Analyst (Tiếng Việt & Tiếng Anh) chính thức của Lê Trí Trung kèm kho Google Drive mẫu SRS (374 FRs), 460+ sơ đồ VP UML/BPMN, ERD và 8.872 ca UAT.',
     descEn:
-      'View and download the official English and Vietnamese IT Business Analyst PDF CVs of Le Tri Trung with public Google Drive SRS (370+ FRs), BPMN 2.0, UML, ERD, and UAT samples.',
+      'View and download the official English and Vietnamese IT Business Analyst PDF CVs of Le Tri Trung with public Google Drive SRS (374 FRs), 460+ VP UML/BPMN, ERD, and 8,872 UAT samples.',
     keywords:
       'CV IT Business Analyst, CV Lê Trí Trung, resume Lê Trí Trung, tải CV Business Analyst PDF, mẫu tài liệu SRS BPMN UAT, Le Tri Trung BA CV',
     breadcrumbVi: 'CV IT BA & Kho SRS',

@@ -1,58 +1,37 @@
 const GITHUB_USERNAME = 'trung2605';
 const API_BASE = 'https://api.github.com';
-const CACHE_KEY = 'github_stats_cache_v4_curated';
+const CACHE_KEY = 'github_stats_cache_v5_5flagships';
 const CACHE_TTL_MS = 60 * 60 * 1000; // 1 hour
 
-// Curated flagship public repositories across Lê Trí Trung's GitHub organizations & production systems.
-// Excludes personal practice/tutorial/coursework repos so recruiters & clients only see real systems.
+// Strictly curated 5 BA Flagship public repositories across Lê Trí Trung's GitHub organizations.
 const CURATED_FLAGSHIP_REPOS = [
     {
         fullName: 'BienSoDep/biensovip-web',
         fallback: {
             name: 'BienSoDep/biensovip-web',
-            description: 'Sàn giao dịch, đấu giá & định giá biển số xe quốc gia (1.1M+ bản ghi VPA, <8ms GIN, VietQR Webhook)',
+            description: '61 Atomic FRs, 57 UCs, 86 VP UML/ERD, 61 bảng PostgreSQL (<8ms GIN), VietQR <0.5s & 2.980 Test Cases (100% Pass)',
             htmlUrl: 'https://github.com/BienSoDep/biensovip-web',
             language: 'TypeScript',
             stars: 1,
         },
     },
     {
-        fullName: 'BrandHubOrganization/brandhub-docs-portal',
+        fullName: 'BrandHubOrganization/brandhub-infrastructure',
         fallback: {
-            name: 'BrandHubOrganization/brandhub',
-            description: 'Nền tảng SaaS quản trị thương hiệu & xuất bản đa kênh AI (141 Atomic FRs, 2.500+ Test Cases, 320+ Playwright E2E)',
-            htmlUrl: 'https://github.com/BrandHubOrganization',
+            name: 'BrandHubOrganization/brandhub-infrastructure',
+            description: '141 Atomic FRs, BPMN 2.0, 150+ VP UML, 97 PG + 52 Mongo entities, 79 Mobile screens & 2.512 TCs (100% R3 Pass)',
+            htmlUrl: 'https://github.com/BrandHubOrganization/brandhub-infrastructure',
             language: 'TypeScript',
-            stars: 1,
-        },
-    },
-    {
-        fullName: 'ThreadLearn/ThreadLearn_AI_Trainning',
-        fallback: {
-            name: 'ThreadLearn/ThreadLearn_AI',
-            description: 'ICTA 2026 Research: Qwen2.5-Coder 1.5B QLoRA + Hybrid RAG (BM25 & AST) sửa lỗi bất đồng bộ JavaScript (73.3%)',
-            htmlUrl: 'https://github.com/ThreadLearn/ThreadLearn_AI_Trainning',
-            language: 'Python',
             stars: 1,
         },
     },
     {
         fullName: 'The-MC-Hub/MC_Voice_Training_Backend',
         fallback: {
-            name: 'The-MC-Hub/MC_Voice_Training',
-            description: 'Nền tảng luyện giọng nói AI: 10-Metric Acoustic DSP + Whisper Engine, 116 Atomic FRs (87 MCs tháng đầu)',
-            htmlUrl: 'https://github.com/The-MC-Hub',
+            name: 'The-MC-Hub/MC_Voice_Training_Backend',
+            description: '116 Atomic FRs, 143 VP UML 2.5, 51 Mongo collections, 87 MCs & 2.400+ sessions, 5 PayOS tiers & 2.088 TCs (100% Pass)',
+            htmlUrl: 'https://github.com/The-MC-Hub/MC_Voice_Training_Backend',
             language: 'Java',
-            stars: 1,
-        },
-    },
-    {
-        fullName: 'SynapForge/SynapForge_LandingPage',
-        fallback: {
-            name: 'SynapForge/SynapForge_Portal',
-            description: 'Cổng giải pháp phần mềm & ước tính chi phí mô-đun của SynapForge Solutions (synapforge.id.vn)',
-            htmlUrl: 'https://github.com/SynapForge/SynapForge_LandingPage',
-            language: 'TypeScript',
             stars: 1,
         },
     },
@@ -60,9 +39,19 @@ const CURATED_FLAGSHIP_REPOS = [
         fullName: 'SWPGr/be-jobfinder',
         fallback: {
             name: 'SWPGr/be-jobfinder',
-            description: 'Backend tuyển dụng thông minh 3 tầng: Spring Boot 3 (31 Controllers), Elasticsearch 8.x, FastAPI BERT & PayOS',
+            description: '56 Atomic FRs, 81 VP UML, 42 PG 16 tables, AI CV-JD Matching (P@5=89.6%) & 6-Way 1-to-1 RTM over 1.292 TCs',
             htmlUrl: 'https://github.com/SWPGr/be-jobfinder',
             language: 'Java',
+            stars: 1,
+        },
+    },
+    {
+        fullName: 'ThreadLearn/ThreadLearn_AI_Trainning',
+        fallback: {
+            name: 'ThreadLearn/ThreadLearn_AI_Trainning',
+            description: 'ICTA 2026 Co-Author: 2.050-doc BM25 + AST RAG corpus & 300-case benchmark achieving 73.3% accuracy (vs GPT-3.5 65.0%)',
+            htmlUrl: 'https://github.com/ThreadLearn/ThreadLearn_AI_Trainning',
+            language: 'Python',
             stars: 1,
         },
     },
@@ -124,7 +113,7 @@ async function fetchLive() {
             htmlUrl: profileData.html_url,
         },
         recentRepo: sortedByRecent[0] || curatedRepos[0],
-        topRepos: curatedRepos.slice(0, 4),
+        topRepos: curatedRepos.slice(0, 5),
     };
 }
 
@@ -141,13 +130,13 @@ export async function fetchGitHubStats() {
         if (cached) return cached.data;
         return {
             profile: {
-                publicRepos: '14 Orgs · 30+',
+                publicRepos: '5 BA Orgs · 15+',
                 followers: 12,
                 avatarUrl: '',
                 htmlUrl: `https://github.com/${GITHUB_USERNAME}`,
             },
             recentRepo: CURATED_FLAGSHIP_REPOS[0].fallback,
-            topRepos: CURATED_FLAGSHIP_REPOS.slice(0, 4).map((e) => e.fallback),
+            topRepos: CURATED_FLAGSHIP_REPOS.map((e) => e.fallback),
         };
     }
 }
