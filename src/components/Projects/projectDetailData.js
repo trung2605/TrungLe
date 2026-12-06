@@ -25,143 +25,103 @@ export const BLOCK_COLORS = ['#dceeb1', '#c5b0f4', '#f4ecd6', '#c8e6cd', '#efd4d
 export const PROJECT_MILESTONE_MAP = {
   26: {
     milestoneId: 1,
-    titleVi: "SynapForge Venture Studio (Biensovip.com)",
-    titleEn: "SynapForge Venture Studio (Biensovip.com)",
-    roleVi: "Founder & Solo Software Architect",
-    roleEn: "Founder & Solo Software Architect",
+    titleVi: "SynapForge Solutions (Biensovip.com)",
+    titleEn: "SynapForge Solutions (Biensovip.com)",
+    roleVi: "Lead Business Analyst & Product Lead",
+    roleEn: "Lead Business Analyst & Product Lead",
     color: "#059669",
     bg: "#ecfdf5",
     border: "#a7f3d0"
   },
-  11: {
-    milestoneId: 1,
-    titleVi: "SynapForge Venture Studio (The MC Hub)",
-    titleEn: "SynapForge Venture Studio (The MC Hub)",
-    roleVi: "CEO & Tech Lead (Team 6 Kỹ sư)",
-    roleEn: "CEO & Tech Lead (6-Engineer Team)",
-    color: "#7c3aed",
-    bg: "#faf5ff",
-    border: "#ddd6fe"
-  },
   14: {
-    milestoneId: 3,
-    titleVi: "Đại học FPT Đà Nẵng (BrandHub MarTech Platform)",
-    titleEn: "FPT University Da Nang (BrandHub MarTech Platform)",
-    roleVi: "Tech Lead & Solutions Architect (Team 5 Kỹ sư)",
-    roleEn: "Tech Lead & Solutions Architect (5-Engineer Team)",
+    milestoneId: 1,
+    titleVi: "SynapForge Solutions (BrandHub SaaS)",
+    titleEn: "SynapForge Solutions (BrandHub SaaS)",
+    roleVi: "IT Business Analyst & QA/UAT Lead (Nhóm 5 thành viên)",
+    roleEn: "IT Business Analyst & QA/UAT Lead (Team of 5)",
     color: "#6366f1",
     bg: "#eef2ff",
     border: "#c7d2fe"
   },
   24: {
     milestoneId: 3,
-    titleVi: "Đại học FPT Đà Nẵng (ThreadLearn AI Research)",
-    titleEn: "FPT University Da Nang (ThreadLearn AI Research)",
-    roleVi: "AI Engineer & Đồng tác giả ICTA 2026",
-    roleEn: "AI Engineer & ICTA 2026 Co-Author",
+    titleVi: "Đại học FPT (ThreadLearn · ICTA 2026)",
+    titleEn: "FPT University (ThreadLearn · ICTA 2026)",
+    roleVi: "Research Analyst & Đồng tác giả ICTA 2026",
+    roleEn: "Research Analyst & ICTA 2026 Co-Author",
     color: "#7c3aed",
     bg: "#faf5ff",
     border: "#ddd6fe"
   },
-  5: {
-    milestoneId: 2,
-    titleVi: "FPT Software (FSoft Đà Nẵng)",
-    titleEn: "FPT Software (FSoft Da Nang)",
-    roleVi: "Thực tập sinh Software Developer (OJT)",
-    roleEn: "Software Developer Intern (OJT)",
-    color: "#d97706",
-    bg: "#fffbeb",
-    border: "#fde68a"
-  },
-  25: {
-    milestoneId: 3,
-    titleVi: "Đại học FPT Đà Nẵng",
-    titleEn: "FPT University Da Nang",
-    roleVi: "Dự án khách hàng thực tế (Team 6 devs)",
-    roleEn: "Client Web Project (6-dev team)",
-    color: "#2563eb",
-    bg: "#eff6ff",
-    border: "#bfdbfe"
-  },
-  3: {
-    milestoneId: 4,
-    titleVi: "Trao Đổi Quốc Tế & Hoạt Động Xã Hội",
-    titleEn: "Global Exchange & Community Leadership",
-    roleVi: "Sáng lập The Dreamers Organization",
-    roleEn: "Founder of The Dreamers Organization",
-    color: "#059669",
-    bg: "#ecfdf5",
-    border: "#a7f3d0"
-  },
-  28: {
+  11: {
     milestoneId: 1,
-    titleVi: "Khởi Nghiệp EdTech & Sản Phẩm Số",
-    titleEn: "EdTech Startup & Digital Products",
-    roleVi: "Backend Architect & Trưởng nhóm",
-    roleEn: "Backend Architect & Team Lead",
-    color: "#0891b2",
-    bg: "#ecfeff",
-    border: "#a5f3fc"
-  },
-  29: {
-    milestoneId: 3,
-    titleVi: "Đại học FPT Đà Nẵng (Mobile & Cloud IoT)",
-    titleEn: "FPT University Da Nang (Mobile & Cloud IoT)",
-    roleVi: "Full-Stack & Mobile Developer",
-    roleEn: "Full-Stack & Mobile Developer",
-    color: "#0284c7",
-    bg: "#f0f9ff",
-    border: "#bae6fd"
-  },
-  30: {
-    milestoneId: 1,
-    titleVi: "SynapForge Venture Studio (Live TikTok 3D Ecosystem)",
-    titleEn: "SynapForge Venture Studio (Live TikTok 3D Ecosystem)",
-    roleVi: "Lead 3D Game & Realtime Systems Architect",
-    roleEn: "Lead 3D Game & Realtime Systems Architect",
-    color: "#d97706",
-    bg: "#fffbeb",
-    border: "#fde68a"
-  },
-  31: {
-    milestoneId: 1,
-    titleVi: "SynapForge Venture Studio & AI Film Platform",
-    titleEn: "SynapForge Venture Studio & AI Film Platform",
-    roleVi: "Founder, Tech Lead & Technical BA",
-    roleEn: "Founder, Tech Lead & Technical BA",
+    titleVi: "SynapForge Solutions (The MC Hub)",
+    titleEn: "SynapForge Solutions (The MC Hub)",
+    roleVi: "Product Business Analyst & Team Lead (Nhóm 6 thành viên)",
+    roleEn: "Product Business Analyst & Team Lead (Team of 6)",
     color: "#7c3aed",
     bg: "#faf5ff",
     border: "#ddd6fe"
-  },
-  32: {
-    milestoneId: 1,
-    titleVi: "Career Studio & JD Intelligence Engine",
-    titleEn: "Career Studio & JD Intelligence Engine",
-    roleVi: "Creator & Technical Business Analyst",
-    roleEn: "Creator & Technical Business Analyst",
-    color: "#059669",
-    bg: "#ecfdf5",
-    border: "#a7f3d0"
-  },
-  33: {
-    milestoneId: 1,
-    titleVi: "AHTS Da Nang International Terminal Portal",
-    titleEn: "AHTS Da Nang International Terminal Portal",
-    roleVi: "Frontend & Data Model Architect",
-    roleEn: "Frontend & Data Model Architect",
-    color: "#2563eb",
-    bg: "#eff6ff",
-    border: "#bfdbfe"
   },
   1: {
     milestoneId: 3,
-    titleVi: "Đại học FPT Đà Nẵng (JobFinder AI Ecosystem)",
-    titleEn: "FPT University Da Nang (JobFinder AI Ecosystem)",
-    roleVi: "Lead Backend Architect & Senior BA (56 Atomic FRs)",
-    roleEn: "Lead Backend Architect & Senior BA (56 Atomic FRs)",
+    titleVi: "Đại học FPT (JobFinder Platform)",
+    titleEn: "FPT University (JobFinder Platform)",
+    roleVi: "Business Analyst & Backend Coordinator (56 Atomic FRs)",
+    roleEn: "Business Analyst & Backend Coordinator (56 Atomic FRs)",
     color: "#0891b2",
     bg: "#ecfeff",
     border: "#a5f3fc"
+  },
+  30: {
+    milestoneId: 1,
+    titleVi: "SynapForge Solutions (Live TikTok 3D Ecosystem)",
+    titleEn: "SynapForge Solutions (Live TikTok 3D Ecosystem)",
+    roleVi: "Product Analyst & Realtime Analytics Lead",
+    roleEn: "Product Analyst & Realtime Analytics Lead",
+    color: "#d97706",
+    bg: "#fffbeb",
+    border: "#fde68a"
+  },
+  18: {
+    milestoneId: 3,
+    titleVi: "Đại học FPT (FU_DOC_WEB EdTech & Marketplace)",
+    titleEn: "FPT University (FU_DOC_WEB EdTech & Marketplace)",
+    roleVi: "Product Analyst & Full-Stack Lead",
+    roleEn: "Product Analyst & Full-Stack Lead",
+    color: "#2563eb",
+    bg: "#eff6ff",
+    border: "#bfdbfe"
+  },
+  31: {
+    milestoneId: 1,
+    titleVi: "SynapForge Solutions Portal & 8-Sprint Product Spec",
+    titleEn: "SynapForge Solutions Portal & 8-Sprint Product Spec",
+    roleVi: "IT Business Analyst & Product Scope Lead",
+    roleEn: "IT Business Analyst & Product Scope Lead",
+    color: "#7c3aed",
+    bg: "#faf5ff",
+    border: "#ddd6fe"
+  },
+  13: {
+    milestoneId: 3,
+    titleVi: "Đại học FPT (AgriLink B2B Marketplace)",
+    titleEn: "FPT University (AgriLink B2B Marketplace)",
+    roleVi: "Business & System Analyst (Nhóm 4 thành viên)",
+    roleEn: "Business & System Analyst (4-Member Team)",
+    color: "#059669",
+    bg: "#ecfdf5",
+    border: "#a7f3d0"
+  },
+  3: {
+    milestoneId: 4,
+    titleVi: "Hoạt Động Xã Hội & Cộng Đồng",
+    titleEn: "Community Leadership & Social Impact",
+    roleVi: "Project Lead & Điều phối Vận hành (30+ TNV)",
+    roleEn: "Project Lead & Operations Coordinator (30+ Volunteers)",
+    color: "#059669",
+    bg: "#ecfdf5",
+    border: "#a7f3d0"
   }
 };
 
@@ -235,22 +195,22 @@ export const BRANDHUB_MICROSERVICES = [
 export const BRANDHUB_TEAM_ROLES = [
   {
     name: "Lê Trí Trung",
-    roleVi: "Tech Lead & Solutions Architect",
-    roleEn: "Tech Lead & Solutions Architect",
+    roleVi: "IT Business Analyst, Product Lead & QA Lead",
+    roleEn: "IT Business Analyst, Product Lead & QA Lead",
     avatarIcon: "FaUserTie",
     contributionsVi: [
-      "Kiến trúc tổng thể hệ thống 7 Microservices & điều phối sprint Agile/Scrum",
-      "Xây dựng Spring Cloud Gateway (WebFlux, JWT token, Redis rate-limiting)",
-      "Thiết kế hàng đợi RabbitMQ Dead Letter Queue (DLQ) retry lũy thừa chống mất tin nhắn 100%",
-      "Cụm hạ tầng Docker Compose & cấu hình triển khai AWS EC2 production"
+      "Khảo sát 6 điểm nghẽn vận hành agency và chuẩn hóa 109 yêu cầu thô thành bộ SRS 141 chức năng nguyên tử (Karl Wiegers)",
+      "Mô hình hóa BPMN 2.0 phê duyệt 3 cấp, thiết kế prototype Figma cho Web & 79 màn hình Mobile và quản lý backlog Jira",
+      "Thiết lập ma trận truy vết RTM và chủ trì 2.500+ ca kiểm thử UAT cùng 320+ bộ Playwright E2E tự động",
+      "Phối hợp thiết kế luồng tích hợp hàng đợi bất đồng bộ RabbitMQ DLQ đảm bảo 0% thất lạc bài xuất bản"
     ],
     contributionsEn: [
-      "Overall 7-microservice architecture & Agile/Scrum sprint coordination",
-      "Spring Cloud Gateway engineering (WebFlux, JWT, Redis rate limiting)",
-      "RabbitMQ DLQ with exponential backoff retry ensuring 100% zero message loss",
-      "Docker Compose cluster orchestration & AWS EC2 production deployment"
+      "Analyzed 6 agency workflow bottlenecks and refined 109 raw requests into a 141-FR Atomic SRS (Karl Wiegers)",
+      "Modeled 3-step BPMN 2.0 approvals, designed Figma prototypes across Web & 79 Mobile screens, and led Jira sprints",
+      "Maintained full RTM traceability and led 2,500+ UAT test cases alongside 320+ automated Playwright E2E suites",
+      "Specified RabbitMQ DLQ asynchronous publishing retry rules ensuring 0% message loss"
     ],
-    tech: ["Spring Cloud Gateway", "RabbitMQ DLQ", "Docker Compose", "AWS EC2", "Java 21"],
+    tech: ["SRS (141 FRs)", "BPMN 2.0", "Figma", "Jira & RTM", "UAT & Playwright"],
     color: "#dceeb1"
   },
   {

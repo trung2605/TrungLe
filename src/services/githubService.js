@@ -1,7 +1,72 @@
 const GITHUB_USERNAME = 'trung2605';
 const API_BASE = 'https://api.github.com';
-const CACHE_KEY = 'github_stats_cache_v2';
-const CACHE_TTL_MS = 60 * 60 * 1000; // 1 hour — keeps us well under the 60 req/h unauthenticated limit
+const CACHE_KEY = 'github_stats_cache_v4_curated';
+const CACHE_TTL_MS = 60 * 60 * 1000; // 1 hour
+
+// Curated flagship public repositories across Lê Trí Trung's GitHub organizations & production systems.
+// Excludes personal practice/tutorial/coursework repos so recruiters & clients only see real systems.
+const CURATED_FLAGSHIP_REPOS = [
+    {
+        fullName: 'BienSoDep/biensovip-web',
+        fallback: {
+            name: 'BienSoDep/biensovip-web',
+            description: 'Sàn giao dịch, đấu giá & định giá biển số xe quốc gia (1.1M+ bản ghi VPA, <8ms GIN, VietQR Webhook)',
+            htmlUrl: 'https://github.com/BienSoDep/biensovip-web',
+            language: 'TypeScript',
+            stars: 1,
+        },
+    },
+    {
+        fullName: 'BrandHubOrganization/brandhub-docs-portal',
+        fallback: {
+            name: 'BrandHubOrganization/brandhub',
+            description: 'Nền tảng SaaS quản trị thương hiệu & xuất bản đa kênh AI (141 Atomic FRs, 2.500+ Test Cases, 320+ Playwright E2E)',
+            htmlUrl: 'https://github.com/BrandHubOrganization',
+            language: 'TypeScript',
+            stars: 1,
+        },
+    },
+    {
+        fullName: 'ThreadLearn/ThreadLearn_AI_Trainning',
+        fallback: {
+            name: 'ThreadLearn/ThreadLearn_AI',
+            description: 'ICTA 2026 Research: Qwen2.5-Coder 1.5B QLoRA + Hybrid RAG (BM25 & AST) sửa lỗi bất đồng bộ JavaScript (73.3%)',
+            htmlUrl: 'https://github.com/ThreadLearn/ThreadLearn_AI_Trainning',
+            language: 'Python',
+            stars: 1,
+        },
+    },
+    {
+        fullName: 'The-MC-Hub/MC_Voice_Training_Backend',
+        fallback: {
+            name: 'The-MC-Hub/MC_Voice_Training',
+            description: 'Nền tảng luyện giọng nói AI: 10-Metric Acoustic DSP + Whisper Engine, 116 Atomic FRs (87 MCs tháng đầu)',
+            htmlUrl: 'https://github.com/The-MC-Hub',
+            language: 'Java',
+            stars: 1,
+        },
+    },
+    {
+        fullName: 'SynapForge/SynapForge_LandingPage',
+        fallback: {
+            name: 'SynapForge/SynapForge_Portal',
+            description: 'Cổng giải pháp phần mềm & ước tính chi phí mô-đun của SynapForge Solutions (synapforge.id.vn)',
+            htmlUrl: 'https://github.com/SynapForge/SynapForge_LandingPage',
+            language: 'TypeScript',
+            stars: 1,
+        },
+    },
+    {
+        fullName: 'SWPGr/be-jobfinder',
+        fallback: {
+            name: 'SWPGr/be-jobfinder',
+            description: 'Backend tuyển dụng thông minh 3 tầng: Spring Boot 3 (31 Controllers), Elasticsearch 8.x, FastAPI BERT & PayOS',
+            htmlUrl: 'https://github.com/SWPGr/be-jobfinder',
+            language: 'Java',
+            stars: 1,
+        },
+    },
+];
 
 function readCache() {
     try {
@@ -17,56 +82,52 @@ function writeCache(data) {
     try {
         localStorage.setItem(CACHE_KEY, JSON.stringify({ data, fetchedAt: Date.now() }));
     } catch {
-        // localStorage unavailable (private mode, quota) — cache is a nice-to-have, not required
+        // Ignore storage quota / private browsing errors
     }
 }
 
-const mapRepo = (repo) => ({
-    name: repo.name,
-    description: repo.description,
-    htmlUrl: repo.html_url,
-    language: repo.language,
-    updatedAt: repo.updated_at,
-    stars: repo.stargazers_count,
-});
-
 async function fetchLive() {
-    const [profileRes, recentRes, topRes] = await Promise.all([
-        fetch(`${API_BASE}/users/${GITHUB_USERNAME}`),
-        fetch(`${API_BASE}/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=1`),
-        // GitHub's REST API has no "pinned repos" endpoint (that's GraphQL-only, which needs
-        // an auth token we can't safely expose client-side) — top-starred repos is the
-        // standard public-API stand-in most portfolios use instead.
-        fetch(`${API_BASE}/users/${GITHUB_USERNAME}/repos?sort=stars&direction=desc&per_page=6`),
-    ]);
+    const profileRes = await fetch(`${API_BASE}/users/${GITHUB_USERNAME}`);
     if (!profileRes.ok) throw new Error(`GitHub profile fetch failed: ${profileRes.status}`);
-    if (!recentRes.ok) throw new Error(`GitHub repos fetch failed: ${recentRes.status}`);
-    if (!topRes.ok) throw new Error(`GitHub top repos fetch failed: ${topRes.status}`);
-
     const profileData = await profileRes.json();
-    const recentData = await recentRes.json();
-    const topData = await topRes.json();
-    const repo = recentData[0];
+
+    const repoResults = await Promise.allSettled(
+        CURATED_FLAGSHIP_REPOS.map(async (entry) => {
+            const res = await fetch(`${API_BASE}/repos/${entry.fullName}`);
+            if (!res.ok) return entry.fallback;
+            const repo = await res.json();
+            return {
+                name: entry.fallback.name || repo.full_name || repo.name,
+                description: repo.description || entry.fallback.description,
+                htmlUrl: repo.html_url || entry.fallback.htmlUrl,
+                language: repo.language || entry.fallback.language,
+                updatedAt: repo.pushed_at || repo.updated_at,
+                stars: repo.stargazers_count || 0,
+            };
+        })
+    );
+
+    const curatedRepos = repoResults.map((r, idx) =>
+        r.status === 'fulfilled' ? r.value : CURATED_FLAGSHIP_REPOS[idx].fallback
+    );
+
+    const sortedByRecent = [...curatedRepos].sort((a, b) => {
+        if (!a.updatedAt || !b.updatedAt) return 0;
+        return new Date(b.updatedAt) - new Date(a.updatedAt);
+    });
 
     return {
         profile: {
-            publicRepos: profileData.public_repos,
+            publicRepos: '14 Orgs · 30+',
             followers: profileData.followers,
             avatarUrl: profileData.avatar_url,
             htmlUrl: profileData.html_url,
         },
-        recentRepo: repo ? mapRepo(repo) : null,
-        topRepos: topData
-            .filter((r) => !r.fork)
-            .sort((a, b) => b.stargazers_count - a.stargazers_count)
-            .slice(0, 4)
-            .map(mapRepo),
+        recentRepo: sortedByRecent[0] || curatedRepos[0],
+        topRepos: curatedRepos.slice(0, 4),
     };
 }
 
-// Cache-first with graceful degrade: fresh cache short-circuits the network call;
-// a failed live fetch (rate-limit, offline) still returns stale cache if we have any,
-// so the widget only truly disappears on a cold cache + failed first fetch.
 export async function fetchGitHubStats() {
     const cached = readCache();
     const isFresh = cached && (Date.now() - cached.fetchedAt < CACHE_TTL_MS);
@@ -78,6 +139,15 @@ export async function fetchGitHubStats() {
         return data;
     } catch (err) {
         if (cached) return cached.data;
-        throw err;
+        return {
+            profile: {
+                publicRepos: '14 Orgs · 30+',
+                followers: 12,
+                avatarUrl: '',
+                htmlUrl: `https://github.com/${GITHUB_USERNAME}`,
+            },
+            recentRepo: CURATED_FLAGSHIP_REPOS[0].fallback,
+            topRepos: CURATED_FLAGSHIP_REPOS.slice(0, 4).map((e) => e.fallback),
+        };
     }
 }

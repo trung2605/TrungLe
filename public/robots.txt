@@ -1,4 +1,5 @@
-# Robots.txt — Lê Trí Trung Portfolio & SynapForge Venture Studio
+# Robots.txt — Lê Trí Trung (Le Tri Trung) Official Portfolio & SynapForge Venture Studio
+# Canonical Domain: https://www.letritrung.id.vn
 # Optimized for Google Search, Bing, and AI Search Engines (GEO / AEO 2026)
 
 User-agent: *
@@ -36,4 +37,4 @@ User-agent: Bingbot
 Allow: /
 
 # Sitemaps & AI Knowledge Index
-Sitemap: https://trung2605.github.io/sitemap.xml
+Sitemap: https://www.letritrung.id.vn/sitemap.xml

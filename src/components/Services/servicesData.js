@@ -3,17 +3,17 @@
 
 export const SYNAPFORGE_STUDIO_INFO = {
   name: "SynapForge",
-  legalName: "SynapForge Venture & Engineering Studio",
-  slogan: "Forging Intelligence. Engineering Scale.",
-  sloganVi: "Tôi luyện Trí tuệ. Kiến tạo Quy mô.",
-  actionTagline: "ARCHITECT. CODE. FORGE. SCALE.",
+  legalName: "SynapForge Solutions",
+  slogan: "Clear Specs. Reliable Products.",
+  sloganVi: "Đặc tả rõ ràng. Sản phẩm vận hành thật.",
+  actionTagline: "ANALYZE. SPECIFY. BUILD. DELIVER.",
   logoUrl: "/branding/synapforge-logo-full.png",
   logoDarkUrl: "/branding/synapforge-logo-dark.png",
   iconUrl: "/branding/synapforge-icon.png",
   appIconUrl: "/branding/synapforge-app-icon.png",
   founder: "Lê Trí Trung",
-  leadRoleVi: "Founder, Head of Technology & Technical BA (System Architect)",
-  leadRoleEn: "Founder, Head of Technology & Technical BA (System Architect)",
+  leadRoleVi: "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm",
+  leadRoleEn: "IT Business Analyst & Product Team Lead",
   locationVi: "Hải Châu & Ngũ Hành Sơn, TP. Đà Nẵng, Việt Nam",
   locationEn: "Hai Chau & Ngu Hanh Son, Da Nang City, Vietnam",
   phone: "(+84) 912 158 715",
@@ -182,10 +182,10 @@ export const OTHER_TEAM_PROJECTS = [
 export const TEAM_MEMBERS = [
   {
     name: "Lê Trí Trung",
-    roleVi: "Founder & Head of Technology • SynapForge Studio",
-    roleEn: "Founder & Head of Technology • SynapForge Studio",
-    highlightVi: "Chủ nhiệm kỹ thuật SynapForge Studio & Trực tiếp làm việc 1-1 với khách hàng",
-    highlightEn: "SynapForge Tech Lead & Direct 1-on-1 Client Engagement",
+    roleVi: "IT Business Analyst & Trưởng nhóm Sản phẩm • SynapForge Solutions",
+    roleEn: "IT Business Analyst & Product Team Lead • SynapForge Solutions",
+    highlightVi: "Phân tích nghiệp vụ, chuẩn hóa SRS/BPMN & làm việc trực tiếp 1-1 cùng khách hàng",
+    highlightEn: "Business Analysis, SRS/BPMN Specifications & Direct 1-on-1 Client Delivery",
     eduVi: "Đại học FPT Đà Nẵng • Cựu Kỹ sư FPT Software",
     eduEn: "FPT University • Ex-FPT Software Engineer",
     achievementsVi: [

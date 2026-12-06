@@ -8,8 +8,6 @@ import { post07 } from './post07_brandhub_rabbitmq';
 import { post08 } from './post08_fpt_outsystems';
 import { post09 } from './post09_jobfinder_agile_jwt';
 import { post10 } from './post10_dreamers_social_impact';
-import { post11 } from './post11_servlets_to_springboot';
-import { post12 } from './post12_chest_xray_cnn';
 import { post13 } from './post13_ba_srs_wiegers';
 
 export const allPosts = [
@@ -24,6 +22,4 @@ export const allPosts = [
   post08,
   post09,
   post10,
-  post11,
-  post12,
 ];

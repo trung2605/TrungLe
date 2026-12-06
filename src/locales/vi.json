@@ -36,29 +36,29 @@
     "startOver": "Làm lại từ đầu",
     "close": "Đóng",
     "roles": {
+      "fullstack": {
+        "label": "IT Business Analyst (BRD / SRS / BPMN 2.0)",
+        "blurb": "Trực tiếp khảo sát nghiệp vụ (Elicitation), phân tích quy trình As-Is/To-Be, viết hơn 370 yêu cầu chức năng nguyên tử (Atomic FRs SRS theo chuẩn Karl Wiegers), vẽ sơ đồ BPMN 2.0 / 139 sơ đồ UML / máy trạng thái 4-state FSM và thiết kế Wireframe Figma trên Biensovip.com, BrandHub & The MC Hub."
+      },
       "backend": {
-        "label": "Backend & Kiến trúc Hệ thống",
-        "blurb": "Mình làm việc sâu với Clean Architecture và Microservices trên .NET 8 / ASP.NET Core và Java 21 Spring Boot 3: thiết kế 61 bảng PostgreSQL (<8ms GIN Index trên 1,1M+ bản ghi VPA), xử lý hàng đợi RabbitMQ DLQ 0% mất gói tin, khóa phân tán Redis và viết hơn 370 Atomic Functional Requirements."
+        "label": "Data & Fintech BA (SQL / ERD / Webhook)",
+        "blurb": "Thiết kế mô hình dữ liệu quan hệ 61 bảng PostgreSQL, viết truy vấn SQL phức tạp (JOIN, GROUP BY, CTE, Window Functions) đối soát 1,1M+ bản ghi đấu giá VPA và đặc tả luồng API/Webhook thanh toán VietQR & PayOS kèm cơ chế xử lý ngoại lệ."
       },
       "frontend": {
-        "label": "Frontend / Giao diện & 3D Realtime",
-        "blurb": "Mình xây dựng web app với React 19, Next.js, Vite, TypeScript và Three.js WebGL 3D (12 game TikTok Live 9:16 thời gian thực), tập trung vào giao diện gọn, chuyển động mượt bằng Framer Motion và điểm Core Web Vitals thực tế."
-      },
-      "fullstack": {
-        "label": "Full-Stack, Technical BA & Venture Lead",
-        "blurb": "Founder, Tech Lead và Technical BA phụ trách từ khâu viết đặc tả SRS chuẩn Karl Wiegers (370+ Atomic FRs), thiết kế kiến trúc, code backend/frontend cho đến vận hành Docker/VPS. Đã đưa Biensovip.com, BrandHub và The MC Hub vào chạy thực tế."
-      },
-      "ai-ml": {
-        "label": "AI Engineering & Acoustic DSP",
-        "blurb": "Quán quân Hackathon Computer Vision 2026, đồng tác giả bài báo khoa học ICTA 2026. Trực tiếp fine-tune LLM bằng QLoRA, viết bộ xử lý tín hiệu 10-Metric Acoustic DSP kèm Whisper AI voice engine, và dựng pipeline GraphRAG (ChromaDB + Neo4j)."
+        "label": "Product Analyst / PO (Figma / UAT / Agile)",
+        "blurb": "Quản lý Product Backlog trên Jira/Confluence, sắp xếp độ ưu tiên tính năng MVP 30 ngày, thiết kế Prototype tương tác Figma (79 màn hình di động BrandHub, 20 wireframe The MC Hub) và phối hợp trực tiếp với đội ngũ 5 thành viên theo Scrum."
       },
       "lowcode": {
-        "label": "Enterprise Delivery / FPT Software",
-        "blurb": "Hoàn thành kỳ thực tập OJT tại FPT Software Đà Nẵng, tham gia phát triển ứng dụng doanh nghiệp bằng OutSystems Reactive Web theo quy trình Agile/Scrum và 4-Layer Architecture."
+        "label": "QA / UAT & API Analyst (Postman / RTM)",
+        "blurb": "Xây dựng ma trận truy vết yêu cầu (RTM), biên soạn và điều phối hơn 2.500 kịch bản nghiệm thu UAT, kiểm thử hợp đồng RESTful API qua Postman và từng thực tập kiểm chứng dữ liệu doanh nghiệp tại FPT Software."
+      },
+      "ai-ml": {
+        "label": "AI Workflow & Research Analyst",
+        "blurb": "Quán quân Hackathon Computer Vision 2026 tại SIT Singapore và Đồng tác giả bài báo quốc tế ICTA 2026. Phân tích bài toán ứng dụng AI vào sản phẩm thực tế (chấm điểm 10 chỉ số giọng nói MC, gợi ý nội dung đa kênh, khớp CV-JD)."
       },
       "freelance": {
-        "label": "Kiến trúc sư Phần mềm & Startup",
-        "blurb": "Founder tại SynapForge Venture Studio. Mình làm việc trực tiếp 1-1 với khách hàng, không qua trung gian, bàn giao đầy đủ mã nguồn, tài liệu kỹ thuật rõ ràng và hỗ trợ vận hành dài hạn."
+        "label": "Tư vấn Nghiệp vụ BA & Triển khai SaaS",
+        "blurb": "IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions. Khảo sát yêu cầu 1-1 cùng doanh nghiệp, bàn giao tài liệu đặc tả SRS/BPMN rõ ràng và đồng hành xuyên suốt đến khi nghiệm thu vận hành thật."
       }
     }
   },
@@ -71,49 +71,49 @@
     "typeCertificate": "Chứng chỉ"
   },
   "home": {
-    "badge": "Sẵn sàng cho cơ hội mới",
+    "badge": "Sẵn sàng cho vị trí IT Business Analyst",
     "greeting": "Xin chào,",
     "roles": [
-      "Founder & Tech Lead @ SynapForge",
-      "Technical BA & Product Architect (370+ FRs)",
-      "Software Architect (.NET 8 & Java 21)",
-      "Quán quân Hackathon CV 2026"
+      "IT Business Analyst & Trưởng nhóm Sản phẩm",
+      "Đặc tả SRS (370+ Atomic FRs) & BPMN 2.0 / UML",
+      "Phân tích SQL / ERD (61 Bảng) & UAT (2.500+ Ca)",
+      "Quán quân Hackathon CV 2026 (SIT Singapore)"
     ],
     "iAm": "Tôi là",
-    "heroDesc": "Founder, Head of Technology & Technical BA tại SynapForge Venture Studio. Chuyên sâu phân tích nghiệp vụ chuẩn Karl Wiegers (370+ Atomic FRs), kiến trúc Clean Architecture (.NET 8 & Java 21), SaaS Automation và AI Engineering. Quán quân Hackathon Computer Vision 2026, đồng tác giả bài báo quốc tế ICTA 2026 và kiến trúc sư trưởng vận hành biensovip.com & BrandHub.",
-    "viewProjects": "Xem dự án",
-    "downloadCV": "Tải CV",
-    "statsByNumbers": "Những con số",
+    "heroDesc": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát yêu cầu (Elicitation), chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0 & UML, viết đặc tả SRS (370+ Atomic FRs), truy vấn SQL (61 bảng PostgreSQL) và điều phối 2.500+ kịch bản UAT. Tốt nghiệp ĐH FPT (12/2026, GPA 3.4/4.0), Quán quân Hackathon tại SIT Singapore.",
+    "viewProjects": "Xem Case Study BA",
+    "downloadCV": "Xem CV BA & SRS",
+    "statsByNumbers": "Những con số xác thực",
     "githubLabel": "Trực tiếp từ GitHub",
-    "githubRepos": "Repo công khai",
+    "githubRepos": "Repo sản phẩm chọn lọc",
     "githubFollowers": "Người theo dõi",
     "githubRecent": "Cập nhật gần nhất",
     "githubHeatmapAlt": "Biểu đồ đóng góp GitHub",
-    "githubTopRepos": "Repo nổi bật",
+    "githubTopRepos": "Repo tiêu biểu",
     "testimonialsLabel": "Lời nhận xét",
     "testimonialsTitle": "Mọi người nói gì",
     "stats": [
       {
-        "label": "Dự án đã xây dựng"
+        "label": "Case Study Hệ thống Thực tế"
       },
       {
-        "label": "Chứng chỉ quốc tế"
+        "label": "Chứng chỉ xác thực"
       },
       {
-        "label": "Giải thưởng & Chung kết"
+        "label": "Giải thưởng & Công bố"
       },
       {
-        "label": "Atomic FRs (SRS Karl Wiegers)"
+        "label": "Yêu cầu SRS Nguyên tử (FRs)"
       }
     ],
-    "skillsLabel": "Kỹ năng & Chuyên môn",
-    "skillsTitle": "Những gì tôi làm việc cùng",
+    "skillsLabel": "Năng lực cốt lõi Business Analyst",
+    "skillsTitle": "Phương pháp Phân tích Nghiệp vụ & Công cụ BA",
     "exploreLabel": "Tìm hiểu thêm",
-    "exploreTitle": "Khám phá hành trình của tôi",
-    "ctaLabel": "Hãy cùng tạo ra điều gì đó",
-    "ctaTitle": "Sẵn sàng cho vị trí Technical BA, Kỹ sư Phần mềm & dự án hợp tác",
+    "exploreTitle": "Khám phá hồ sơ BA của tôi",
+    "ctaLabel": "Kết nối tuyển dụng & hợp tác",
+    "ctaTitle": "Sẵn sàng cho vị trí IT Business Analyst, Product Analyst & dự án hợp tác",
     "getInTouch": "Liên hệ ngay",
-    "terminalRole": "Founder & Head of Technology @ SynapForge Venture Studio"
+    "terminalRole": "IT Business Analyst & Product Team Lead @ SynapForge Solutions"
   },
   "about": {
     "personalInfoLabel": "Thông tin cá nhân",
@@ -121,29 +121,29 @@
     "location": "Địa chỉ",
     "education": "Học vấn",
     "specialization": "Chuyên môn",
-    "educationValue": "Đại học FPT Đà Nẵng (Kỹ thuật Phần mềm, GPA 3.3/4.0)",
-    "specializationValue": "Founder, Tech Lead & Software Architect (SynapForge)",
+    "educationValue": "Đại học FPT (Kỹ thuật Phần mềm · Tốt nghiệp 12/2026 · GPA 3.4/4.0)",
+    "specializationValue": "IT Business Analyst & Trưởng nhóm Sản phẩm (SynapForge Solutions)",
     "atAGlance": "Tóm lược",
-    "experienceLabel": "Kinh nghiệm",
-    "experienceTitle": "Nơi tôi đã làm việc & dẫn dắt",
-    "highlightsLabel": "Điểm nổi bật",
-    "highlightsTitle": "Những gì làm nên con người tôi",
-    "skillsLabel": "Kỹ năng kỹ thuật",
-    "skillsTitle": "Công cụ & công nghệ tôi sử dụng",
+    "experienceLabel": "Kinh nghiệm Thực tiễn",
+    "experienceTitle": "Hành trình Phân tích Nghiệp vụ & Dẫn dắt Sản phẩm",
+    "highlightsLabel": "4 Trụ cột Năng lực BA",
+    "highlightsTitle": "Giá trị cốt lõi mang lại cho Dự án & Đội ngũ",
+    "skillsLabel": "Kỹ năng Nghiệp vụ BA",
+    "skillsTitle": "Phương pháp & Công cụ Phân tích Nghiệp vụ",
     "languagesLabel": "Ngôn ngữ",
-    "languagesTitle": "Cách tôi giao tiếp",
+    "languagesTitle": "Giao tiếp & Tài liệu Song ngữ",
     "funFactsLabel": "Ngoài CV",
     "funFactsTitle": "Những điều bạn sẽ không thấy trong CV",
     "galleryLabel": "Thư viện ảnh",
     "phoneLabel": "Điện thoại / Zalo",
     "ecosystemLabel": "Hệ sinh thái & Kết nối",
     "ecosystemTitle": "Khám phá các trang liên kết",
-    "ecosystemSubtitle": "Xem thêm dịch vụ phát triển phần mềm của SynapForge Venture Studio, các sản phẩm đang vận hành, bài viết kỹ thuật và hồ sơ giải thưởng."
+    "ecosystemSubtitle": "Xem thêm hồ sơ Case Study phân tích nghiệp vụ phần mềm, kho tài liệu SRS/BPMN mẫu và chứng chỉ chuyên môn."
   },
   "contact": {
     "label": "Liên hệ",
     "title": "Liên hệ với tôi",
-    "desc": "Mình sẵn sàng trao đổi về cơ hội việc làm (Technical BA, Software Engineer), dự án phát triển phần mềm hoặc hợp tác kỹ thuật.",
+    "desc": "Mình sẵn sàng trao đổi về cơ hội tuyển dụng IT Business Analyst / Product Analyst tại TP.HCM & Đà Nẵng hoặc hợp tác phân tích nghiệp vụ sản phẩm.",
     "freelanceTitle": "Cần xây dựng website hoặc hệ thống?",
     "freelanceDesc": "Mình nhận thiết kế và lập trình trọn gói từ đặc tả SRS, giao diện, backend cho tới triển khai server: landing page, website doanh nghiệp, sàn thương mại điện tử và công cụ nội bộ. Bạn có thể để lại lời nhắn bên dưới hoặc nhắn trực tiếp qua Zalo.",
     "freelanceZaloCta": "Nhắn Zalo",
@@ -175,14 +175,14 @@
   },
   "pageBanner": {
     "about": {
-      "eyebrow": "Về tôi",
-      "title": "Con người tôi",
-      "subtitle": "Một cái nhìn về nền tảng, kỹ năng và điều thúc đẩy tôi tiến về phía trước."
+      "eyebrow": "Hồ sơ Business Analyst",
+      "title": "Giới thiệu về tôi",
+      "subtitle": "Tư duy phân tích nghiệp vụ, nền tảng kỹ thuật phần mềm và kỹ năng kết nối các bên liên quan."
     },
     "projects": {
-      "eyebrow": "Danh mục dự án",
-      "title": "Dự án",
-      "subtitle": "Các phần mềm mình đã thiết kế, viết code và đưa vào vận hành thực tế."
+      "eyebrow": "10 Case Study Chọn Lọc",
+      "title": "Dự án & Hồ sơ Nghiệp vụ BA",
+      "subtitle": "Các hệ thống thực tế mình trực tiếp khảo sát yêu cầu, viết đặc tả SRS/BPMN/FSM, thiết kế dữ liệu và nghiệm thu UAT."
     },
     "education": {
       "eyebrow": "Hành trình học vấn",
@@ -215,14 +215,14 @@
       "subtitle": "Có câu hỏi hoặc muốn hợp tác? Hãy liên hệ nhé."
     },
     "blog": {
-      "eyebrow": "Bài viết",
-      "title": "Blog",
-      "subtitle": "Bài viết kỹ thuật và phân tích chuyên sâu từ các dự án tôi đã làm."
+      "eyebrow": "Ghi chép thực tế",
+      "title": "Góc nhìn BA & Hệ thống",
+      "subtitle": "Đúc kết thực tiễn về đặc tả SRS, mô hình hóa quy trình, thiết kế dữ liệu SQL và vận hành sản phẩm."
     },
     "resume": {
-      "eyebrow": "Resume",
-      "title": "Resume",
-      "subtitle": "Xem CV trực tuyến, hoặc tải file PDF."
+      "eyebrow": "Hồ sơ ứng tuyển BA",
+      "title": "CV IT Business Analyst & Kho SRS",
+      "subtitle": "Xem trực tuyến hoặc tải bản PDF CV Tiếng Việt / Tiếng Anh kèm kho tài liệu SRS, BPMN, UML & UAT thực tế."
     },
     "services": {
       "eyebrow": "Dịch vụ phát triển",
@@ -364,8 +364,8 @@
     "letsConnect": "Kết nối với tôi",
     "builtWith": "Xây dựng bằng React 19 & Robin Notebook System",
     "backToTop": "Về đầu trang",
-    "tagline": "Founder, Head of Technology & Technical BA tại SynapForge Venture Studio. Chuyên sâu phân tích SRS chuẩn Karl Wiegers (370+ Atomic FRs), Clean Architecture (.NET 8 & Java 21 Spring Boot 3), SaaS Automation và AI Engineering.",
-    "location": "Hải Châu & Ngũ Hành Sơn, Đà Nẵng, Việt Nam"
+    "tagline": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát nghiệp vụ, chuẩn hóa SRS (370+ Atomic FRs), BPMN 2.0/UML, SQL & 2.500+ ca UAT. Cử nhân Kỹ thuật Phần mềm ĐH FPT (GPA 3.4/4.0), Quán quân Hackathon tại SIT Singapore.",
+    "location": "TP. Hồ Chí Minh & TP. Đà Nẵng, Việt Nam"
   },
   "notFound": {
     "badge": "Lỗi 404",
@@ -387,217 +387,170 @@
   },
   "prizeItems": [
     {
-      "title": "Hackathon Computer Vision 2026",
+      "title": "Hackathon Computer Vision 2026 (SIT Singapore)",
       "position": "Quán quân (Giải Nhất)",
-      "description": "Đạt Giải Nhất tại cuộc thi Hackathon Computer Vision 2026 do FPT Education phối hợp cùng SIT Singapore tổ chức (06/08/2026). Xây dựng và tối ưu pipeline thị giác máy tính xử lý hình ảnh thời gian thực trong thời gian thi đấu giới hạn."
+      "description": "Đạt Giải Nhất cuộc thi quốc tế Hackathon Computer Vision 2026 do Viện Công nghệ Singapore (SIT) phối hợp cùng FPT Education tổ chức (06/08/2026), thiết kế pipeline tiền xử lý và suy luận thị giác máy tính tốc độ cao."
     },
     {
-      "title": "Đồng Tác Giả Bài Báo Khoa Học Quốc Tế (ICTA 2026)",
+      "title": "Bài Báo Khoa Học Quốc Tế (ICTA 2026)",
       "position": "Đồng Tác Giả & Nhà Nghiên Cứu",
-      "description": "Đồng tác giả bài báo khoa học quốc tế được chấp thuận tại hội nghị ICTA 2026. Nghiên cứu kết hợp fine-tune mô hình Qwen2.5-Coder-1.5B bằng QLoRA với BM25 AST RAG để phát hiện và sửa lỗi Race-Condition trong JavaScript, đạt độ chính xác 73.3% (vượt GPT-3.5-turbo 65.0%)."
+      "description": "Đồng tác giả bài báo khoa học quốc tế được chấp thuận tại ICTA 2026 về hệ thống ThreadLearn (Qwen2.5-Coder-1.5B QLoRA + Hybrid RAG BM25 & AST), đạt độ chính xác sửa lỗi bất đồng bộ JavaScript 73,3% (vượt GPT-3.5-turbo 65,0%)."
     },
     {
-      "title": "Innocode Camp SU25",
+      "title": "FPTU Innocode Camp SU25",
       "position": "Chung Kết Toàn Quốc (Team Leader)",
-      "description": "Vào Chung kết Toàn quốc (08/07/2025) cuộc thi Innocode Camp 2025 với vai trò Team Leader, phụ trách kiến trúc backend và điều phối nhóm phát triển sản phẩm bằng Java Spring Boot và MySQL."
+      "description": "Dẫn dắt nhóm 5 lập trình viên vào Vòng Chung kết Toàn quốc (08/07/2025) Innocode Camp SU25, phụ trách phân tích bài toán, thiết kế kiến trúc Java Spring Boot và điều phối sprint."
     },
     {
-      "title": "Hội Nghị Nghiên Cứu (ResFres 2024)",
-      "position": "Chung Kết Toàn Quốc",
-      "description": "Vào Chung kết Toàn quốc (20/06/2024) Hội nghị Nghiên cứu Khoa học Sinh viên FPT University: thực hiện nghiên cứu, viết báo cáo học thuật và bảo vệ trước hội đồng giám khảo."
+      "title": "Hội Nghị Nghiên Cứu Khoa Học (FPT ResFes 2024)",
+      "position": "Chung Kết Toàn Quốc 5 Cơ Sở (Team Leader)",
+      "description": "Đội trưởng nhóm nghiên cứu vào Vòng Chung kết Toàn quốc liên 5 cơ sở của FPT ResFes 2024 (20/06/2024), tổng hợp dữ liệu định lượng và bảo vệ kết quả trước hội đồng giám khảo."
     },
     {
-      "title": "FPT ResFes 2024 – Quy Mô 5 Cơ Sở",
-      "position": "Chung Kết Nghiên Cứu Toàn Quốc",
-      "description": "Đại diện thi đấu tại vòng chung kết liên cơ sở của FPT ResFes 2024 cùng các đội nghiên cứu từ 5 cơ sở Đại học FPT trên cả nước."
-    },
-    {
-      "title": "Cuộc Thi FPT Code Talent",
+      "title": "FPT Code Talent & Code Mosaic Contests",
       "position": "Vào Chung Kết",
-      "description": "Vào vòng chung kết FPT Code Talent, cuộc thi lập trình thường niên của FPT kiểm tra thuật toán, thiết kế hướng đối tượng (OOP) và giải quyết bài toán hệ thống."
+      "description": "Góp mặt tại vòng chung kết cả hai cuộc thi lập trình FPT Code Talent và Code Mosaic về cấu trúc dữ liệu, thiết kế OOP và tối ưu độ phức tạp thuật toán."
     },
     {
-      "title": "Cuộc Thi Thuật Toán Code Mosaic",
-      "position": "Vào Chung Kết",
-      "description": "Vào vòng chung kết cuộc thi thuật toán Code Mosaic do FPT Education tổ chức, thi đấu giải các bài toán cấu trúc dữ liệu và tối ưu độ phức tạp thuật toán dưới áp lực thời gian."
-    },
-    {
-      "title": "Cuộc Thi Tài Năng – Vòng Phỏng Vấn Chung Kết",
-      "position": "Giải Nhất",
-      "description": "Đạt Giải Nhất vòng chung kết Cuộc thi Tài năng cấp trường thời phổ thông qua phần thi trình diễn và trả lời phỏng vấn trực tiếp trên sân khấu."
-    },
-    {
-      "title": "Cuộc Thi Tài Năng & Sắc Đẹp (Mister)",
-      "position": "Á Quân 1",
-      "description": "Đạt giải Á quân 1 (Mister) trong Cuộc thi Tài năng và Sắc đẹp thường niên của trường THPT Chuyên Phan Châu Trinh."
+      "title": "Cuộc Thi Tài Năng THPT Phan Châu Trinh — Phần Thi Ứng Xử",
+      "position": "Giải Nhất Ứng Xử & Á Quân Chung Cuộc",
+      "description": "Đạt Giải Nhất phần thi Ứng xử sân khấu trực tiếp và Á quân Chung cuộc tại Cuộc thi Tài năng Thanh lịch thường niên của Trường THPT Phan Châu Trinh (04/2022)."
     }
   ],
   "personalInfo": {
-    "storyTitle": "Hành trình của tôi",
-    "storyContent": "Mình là **Lê Trí Trung** (sinh năm 2005), Founder, Head of Technology kiêm Technical Business Analyst tại **SynapForge Venture Studio** ở Đà Nẵng. Công việc hàng ngày của mình là phân tích đặc tả yêu cầu phần mềm theo chuẩn Karl Wiegers (3rd Ed.), thiết kế kiến trúc hệ thống và trực tiếp viết code cho các nền tảng web, SaaS Automation và ứng dụng AI.\n\nMình theo học chuyên ngành Kỹ thuật Phần mềm tại **[Đại học FPT Đà Nẵng](/achievements?tab=education)** (**GPA 3.3/4.0 - 8.2/10.0**), từng được chọn tham gia **[Chương trình Trao đổi Sinh viên Quốc tế](/achievements?tab=education)** tại **TAR UMT Kuala Lumpur, Malaysia** (12/2023), có chứng chỉ **IELTS 6.0** (IDP Education cấp 04/2026) và tốt nghiệp **THPT Chuyên Phan Châu Trinh** với **GPA 9.0/10.0**.\n\nTrong quá trình học và làm nghiên cứu, mình đạt **[Quán quân (Winner) Hackathon Computer Vision 2026](/achievements?tab=prizes)** (FPT Education × SIT Singapore), vào **[Chung kết Toàn quốc InnoCodeCamp 2025](/achievements?tab=prizes)** với vai trò Team Leader, **[Chung kết Toàn quốc ResFres 2024](/achievements?tab=prizes)**, và là **[Đồng tác giả bài báo khoa học quốc tế (ICTA 2026)](/achievements?tab=prizes)** về fine-tune mô hình ngôn ngữ nhỏ để phát hiện và sửa lỗi Race-Condition trong JavaScript.\n\nBốn dự án sản phẩm và phân tích nghiệp vụ (Technical BA) mình dành nhiều tâm huyết nhất:\n1. **[Biensovip.com](/projects/26) (Solo Software Architect & Lead BA):** Tự phân tích nghiệp vụ (57 Use Cases, 85 Business Rules) và lập trình từ đầu sàn giao dịch, định giá biển số đẹp trên .NET 8 Clean Architecture. Hệ thống gồm 61 bảng PostgreSQL (<8ms GIN Index), đồng bộ **1,1+ triệu bản ghi đấu giá VPA Quốc gia**, máy trạng thái **4-Tab FSM**, bộ công cụ **TikTok Live 9:16 Safe-Zone Assistant & F1-F6 Soundboard**, thanh toán cọc tự động qua VietQR Webhook (<0.5s) và DeepSeek AI Chatbot.\n2. **[BrandHub](/projects/14) (Tech Lead, Solutions Architect & Lead BA):** Chuẩn hóa 109 yêu cầu thô của agency thành **141 Atomic Functional Requirements** (Karl Wiegers Zero-Manage Rule), thiết kế cụm 7 microservices đa kênh (Spring Cloud Gateway, RabbitMQ DLQ 0% mất tin, Java 21, Python GraphRAG), ứng dụng di động **79 màn hình React Native**, cùng **2.500+ test cases & 320+ file Playwright E2E** (đang chạy tại `brandhub.id.vn`).\n3. **[The MC Hub](/projects/11) (CEO, Tech Lead & Lead BA):** Cùng đội ngũ 6 kỹ sư xây dựng nền tảng luyện giọng nói AI (React 19 + Spring Boot 3.3 + Python FastAPI & **10-Metric Acoustic DSP + Whisper Engine**), viết **116 Atomic FRs** kèm 139 sơ đồ Visual Paradigm, có 87 MC đăng ký sử dụng và tạo doanh thu ngay trong tháng đầu ra mắt.\n4. **[Live TikTok 3D Interactive Game Ecosystem](/projects/30) (`cungchuaonline`):** Thiết kế hệ thống 12 game 3D tương tác TikTok Live 9:16 thời gian thực (Cúng Chùa Online 3D, Cuộc Đua Kỳ Thú 3D, AdminTong 21 biểu đồ ApexCharts), vượt qua 193/193 bài test tự động.\n\nNgoài giờ làm việc với code, mình từng làm **MC cho hơn 50 sự kiện (600–1.000+ khán giả)**, làm Trọng tài trưởng giải đấu FPTU AI & Robotics 2025, và sáng lập **[Quỹ thiện nguyện The Dreamers](/activities)** (hơn 30 thành viên) để tổ chức các lớp học máy tính và hoạt động hỗ trợ trẻ em khó khăn tại miền Trung.",
-    "title": "Founder, Technical BA & Software Architect",
-    "intro": "Founder, Head of Technology & Technical BA tại SynapForge Venture Studio. Chuyên phân tích nghiệp vụ theo chuẩn Karl Wiegers (370+ Atomic FRs cho 4 hệ thống lớn), thiết kế Clean Architecture (.NET 8 & Java 21 Spring Boot 3), SaaS Automation và AI Engineering. Quán quân Hackathon Computer Vision 2026 (FPT Education), đồng tác giả bài báo quốc tế ICTA 2026, trực tiếp xây dựng và vận hành biensovip.com, BrandHub và The MC Hub."
+    "storyTitle": "Định hướng & Hành trình Business Analyst",
+    "storyContent": "Mình là **Lê Trí Trung** (sinh năm 2005), định hướng chuyên sâu ở vai trò **IT Business Analyst (Chuyên viên Phân tích Nghiệp vụ Phần mềm)**, hiện là **IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm** tại **SynapForge Solutions** (`synapforge.id.vn`). Thế mạnh của mình nằm ở việc đứng giữa bài toán kinh doanh và đội ngũ kỹ thuật: trực tiếp phỏng vấn các bên liên quan, bóc tách quy trình **As-Is / To-Be**, chuẩn hóa tài liệu **BRD / SRS (hơn 370 yêu cầu chức năng nguyên tử)**, vẽ sơ đồ **BPMN 2.0 / UML / ERD / 4-State FSM**, dựng **Figma Prototype** và kiểm soát nghiệm thu **UAT** đến khi sản phẩm vận hành ổn định.\n\nNền tảng Cử nhân Kỹ thuật Phần mềm tại **[Đại học FPT](/achievements#education)** (**Tốt nghiệp: 12/2026 · GPA 3.4/4.0**) cùng kỳ thực tập tại **FPT Software** giúp mình trao đổi cùng ngôn ngữ với Developer và QA: chủ động viết **SQL** kiểm chứng dữ liệu trên **61 bảng PostgreSQL**, đọc hiểu kiến trúc `.NET 8` / `Java Spring Boot`, đặc tả payload **RESTful API / Webhook** trên Postman và kiểm soát các ca biên (edge cases) ngay từ khâu phân tích.\n\nBên cạnh đó, trải nghiệm **Du học chuyển tiếp tại ĐH TAR UMT (Malaysia)**, chứng chỉ **IELTS Academic 6.0**, giải **[Quán quân Hackathon Computer Vision 2026](/achievements#prizes)** tại **SIT Singapore**, vai trò **[Đồng tác giả bài báo quốc tế ICTA 2026](/achievements#prizes)** và kinh nghiệm làm **MC cho hơn 50 sự kiện lớn (600–1.000+ người)** rèn cho mình sự tự tin khi điều phối workshop khảo sát yêu cầu, thuyết trình giải pháp và bảo vệ phạm vi sản phẩm.\n\nBốn hồ sơ dự án thực tế minh chứng rõ nhất năng lực phân tích nghiệp vụ của mình:\n1. **[Biensovip.com](/projects/26) (IT Business Analyst & Product Owner):** Phỏng vấn trực tiếp chủ doanh nghiệp để chốt phạm vi MVP 30 ngày; biên soạn **SRS 57 Use Cases & 51 Business Rules**, thiết kế **máy trạng thái giữ chỗ 4-state FSM**, mô hình hóa **61 bảng dữ liệu** (1,1+ triệu bản ghi đấu giá VPA), đặc tả luồng đối soát cọc **VietQR Webhook (`<0.5s`)** và nghiệm thu **2.772+ kịch bản kiểm thử**.\n2. **[BrandHub](/projects/14) (Lead Business Analyst & QA Lead):** Phân tích 109 yêu cầu thô từ phía agency thành **141 Atomic FRs SRS**, chuẩn hóa quy trình phê duyệt 3 cấp bằng **BPMN 2.0**, thiết kế luồng phân quyền đa không gian làm việc cho Web & **79 màn hình Mobile**, lập ma trận **RTM** và chủ trì **2.500+ ca UAT** tại `brandhub.id.vn`.\n3. **[The MC Hub](/projects/11) (Lead Business Analyst & Product Lead):** Khảo sát nhu cầu thực tế của học viên và giảng viên MC để chuẩn hóa **116 Atomic FRs**, dựng **20 Wireframe** và **139 sơ đồ UML (Visual Paradigm)**, định nghĩa tiêu chí chấm điểm giọng nói 10 chỉ số — thu hút **87 MC** đăng ký ngay tháng đầu ra mắt.\n4. **[Job Finder](/projects/1) (IT Business Analyst & Backend Analyst):** Phân tích luồng nghiệp vụ 3 vai trò (Ứng viên – Nhà tuyển dụng – Quản trị viên), viết **56 Atomic FRs**, đặc tả tiêu chí chấm điểm độ khớp CV–JD và luồng thanh toán gói VIP qua **PayOS Webhook**.",
+    "title": "IT Business Analyst & Product Team Lead",
+    "intro": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions. Chuyên khảo sát yêu cầu (Elicitation), chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0 & UML, viết đặc tả SRS (370+ Atomic FRs), truy vấn SQL (61 bảng PostgreSQL) và điều phối 2.500+ kịch bản UAT. Tốt nghiệp Kỹ thuật Phần mềm ĐH FPT (12/2026, GPA 3.4/4.0), cựu Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore và IELTS 6.0."
   },
   "highlights": [
     {
-      "title": "Technical BA & Clean Architecture",
-      "description": "Biên soạn đặc tả SRS chuẩn Karl Wiegers (370+ Atomic FRs) và thiết kế Clean Architecture (.NET 8) / Microservices (Java 21 Spring Boot 3): 61 bảng PostgreSQL, hàng đợi RabbitMQ DLQ, khóa phân tán Redis và truy vấn GIN Index dưới 8ms."
+      "title": "Khảo sát Nghiệp vụ & Đặc tả SRS / BPMN",
+      "description": "Phỏng vấn các bên liên quan, phân tích quy trình As-Is/To-Be, biên soạn hơn 370 yêu cầu chức năng nguyên tử (BRD/SRS, User Stories/AC) và mô hình hóa bằng BPMN 2.0, 139 sơ đồ UML & máy trạng thái 4-state FSM."
     },
     {
-      "title": "Xây Dựng & Vận Hành Sản Phẩm Thực Tế",
-      "description": "Founder tại SynapForge Venture Studio: Trực tiếp thiết kế và vận hành biensovip.com (1,1M+ bản ghi đấu giá VPA, VietQR Webhook <0.5s), BrandHub (141 FRs, 2.5K+ test cases) và The MC Hub (87 MCs tháng đầu, 10-Metric DSP)."
+      "title": "Phân tích Dữ liệu SQL, ERD & Đặc tả API",
+      "description": "Thiết kế ERD cho 61 bảng PostgreSQL, thành thạo truy vấn SQL phức tạp (JOIN, GROUP BY, CTE, Window Functions) đối soát 1,1M+ bản ghi đấu giá VPA và đặc tả hợp đồng RESTful API / Webhook VietQR trên Postman."
     },
     {
-      "title": "Nghiên Cứu Khoa Học & Giải Thưởng",
-      "description": "Quán quân Hackathon Computer Vision 2026 (FPT Education), Đồng tác giả Bài báo Khoa học Quốc tế (ICTA 2026), Chung kết Toàn quốc InnoCodeCamp 2025 (Team Leader) và ResFres 2024."
+      "title": "Nghiệm thu UAT, Truy vết RTM & Kiểm soát Chất lượng",
+      "description": "Xây dựng ma trận truy vết yêu cầu (RTM), trực tiếp biên soạn và điều phối hơn 2.500 kịch bản kiểm thử nghiệm thu (UAT) cùng kiểm thử tự động E2E cho các nền tảng thương mại đang vận hành thực tế."
     },
     {
-      "title": "Dẫn Dắt Đội Nhóm & Hoạt Động Cộng Đồng",
-      "description": "Điều phối nhóm 5–6 kỹ sư từ giai đoạn phân tích yêu cầu đến khi ra mắt sản phẩm. Sáng lập The Dreamers Organization (30+ thành viên), MC dẫn hơn 50 sự kiện lớn nhỏ (600–1.000+ người)."
+      "title": "Giao tiếp Stakeholder, Agile Delivery & Tư duy Quốc tế",
+      "description": "Điều phối nhóm sản phẩm 5 thành viên theo Scrum, dẫn dắt 50+ sự kiện quy mô đến 1.000 người, sở hữu IELTS 6.0, Quán quân Hackathon tại SIT Singapore 2026 và Đồng tác giả bài báo quốc tế ICTA 2026."
     }
   ],
   "funFacts": [
     {
-      "title": "Quán quân Hackathon CV 2026",
-      "description": "Đạt Giải Nhất cuộc thi Hackathon Computer Vision 2026 tại FPT University với bài toán nhận diện và xử lý hình ảnh thời gian thực."
+      "title": "Quán quân Hackathon tại SIT Singapore",
+      "description": "Đạt Giải Nhất cuộc thi Hackathon Computer Vision 2026 do Viện Công nghệ Singapore (SIT) và FPT Education tổ chức."
     },
     {
-      "title": "MC cho hơn 1.000 khán giả",
-      "description": "Cầm mic dẫn hơn 50 sự kiện trường và hội thảo công nghệ có quy mô lên đến 1.000 người, rèn cho mình phản xạ xử lý tình huống sân khấu và cách nói chuyện gãy gọn."
+      "title": "MC cho hơn 50 sự kiện (1.000+ khán giả)",
+      "description": "Dẫn dắt hơn 50 sự kiện trường và hội thảo công nghệ quy mô đến 1.000 người, rèn khả năng trình bày gãy gọn trước đám đông."
     },
     {
-      "title": "Sáng lập The Dreamers năm 19 tuổi",
-      "description": "Lập nhóm thiện nguyện The Dreamers từ năm nhất đại học, cùng hơn 30 bạn thành viên duy trì 6 dự án dạy tin học và gây quỹ hỗ trợ trẻ em mồ côi tại Đà Nẵng - Quảng Nam."
-    },
-    {
-      "title": "5 lần vào chung kết cuộc thi công nghệ",
-      "description": "Góp mặt ở vòng chung kết FPT Code Talent, Innocode Camp, ResFes toàn quốc (2 lần) và Code Mosaic, song song với việc giữ GPA 3.3/4.0 ở trường."
+      "title": "Sáng lập The Dreamers (30+ thành viên)",
+      "description": "Điều hành hơn 30 tình nguyện viên dạy Tin học, Toán và Tiếng Anh miễn phí cho trẻ em mồ côi tại Đà Nẵng."
     },
     {
       "title": "Chạy bộ & đá bóng lúc 5:30 sáng",
-      "description": "Mình giữ thói quen dậy sớm chạy bộ hoặc đá bóng trước khi ngồi vào bàn làm việc để đầu óc tỉnh táo cho những ngày làm việc dài."
-    },
-    {
-      "title": "Đọc tài liệu mới & học tiếng Nhật",
-      "description": "Thời gian rảnh mình thường đọc thêm về kiến trúc hệ thống, thử các công cụ AI mới và tự học bảng chữ cái cùng giao tiếp tiếng Nhật cơ bản."
+      "description": "Giữ thói quen chạy bộ buổi sáng và đá bóng cùng đồng đội để duy trì sự tỉnh táo trong các đợt chạy sprint."
     }
   ],
   "experience": [
     {
-      "role": "Founder, Head of Technology & Technical BA",
-      "company": "SynapForge Venture Studio",
-      "type": "Lãnh đạo / Kiến trúc & BA",
+      "role": "IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm",
+      "company": "SynapForge Solutions",
+      "type": "Phân tích Nghiệp vụ & Quản trị Sản phẩm",
       "duration": "01/2026 – Hiện tại",
       "status": "Hiện tại",
-      "description": "Sáng lập SynapForge Venture Studio (synapforge.id.vn), phụ trách kiến trúc hệ thống, viết đặc tả nghiệp vụ chuẩn Karl Wiegers (370+ Atomic FRs) và làm việc cùng nhóm 5–6 kỹ sư để đưa sản phẩm vào vận hành.\n• Công nghệ sử dụng: .NET 8 / ASP.NET Core, Java 21 Spring Boot 3, React 19, Python FastAPI, PostgreSQL, Redis, RabbitMQ DLQ, Three.js 3D\n• Sản phẩm chính: Biensovip.com (1,1M+ bản ghi đấu giá VPA), BrandHub (7 Microservices, 141 FRs, 2.5K+ test cases), The MC Hub (10-Metric Acoustic DSP), Hệ thống 12 Game TikTok Live 3D"
+      "description": "Chủ trì khảo sát yêu cầu với khách hàng doanh nghiệp, chuẩn hóa quy trình As-Is/To-Be bằng BPMN 2.0, biên soạn BRD/SRS (370+ Atomic FRs) và thiết kế Figma Prototype cho Biensovip.com, BrandHub & The MC Hub. Thiết kế ERD 61 bảng PostgreSQL, đặc tả hợp đồng REST API / Webhook VietQR và điều phối 2.500+ ca nghiệm thu UAT cùng nhóm 5 thành viên theo Scrum."
     },
     {
-      "role": "Solo Software Architect, Lead BA & Full-Stack Engineer",
-      "company": "Biensovip.com",
-      "type": "Sản phẩm Thực chiến",
-      "duration": "05/2026 – Hiện tại",
-      "status": "Hiện tại",
-      "description": "Độc lập phân tích nghiệp vụ (57 Use Cases, 85 Business Rules) và lập trình trọn gói sàn giao dịch & đấu giá biển số đẹp quốc gia từ con số 0: Backend .NET 8 Clean Architecture, 61 bảng PostgreSQL tối ưu GIN Index <8ms, đồng bộ 1,1+ triệu bản ghi đấu giá VPA, máy trạng thái 4-Tab FSM, công cụ TikTok Live 9:16 Safe-Zone Assistant & F1–F6 Soundboard, cổng cọc VietQR Webhook <0.5s và DeepSeek AI Chatbot."
-    },
-    {
-      "role": "CEO, Tech Lead & Lead BA (Team 6 Kỹ sư)",
-      "company": "The MC Hub",
-      "type": "Khởi nghiệp AI",
-      "duration": "01/2026 – 11/2026",
-      "status": "Hiện tại",
-      "description": "Dẫn dắt đội ngũ 6 kỹ sư đưa nền tảng luyện giọng nói AI ra thị trường, onboard 87 MC chuyên nghiệp và 20 gói đăng ký ngay tháng đầu. Xây dựng 10-Metric Acoustic DSP & Whisper AI Engine (F0, HNR, Jitter, Shimmer, Timbre, Pauses, WPM, Filler) chấm điểm 5 trụ cột có Baseline Calibration và biên soạn 116 Atomic FRs + 139 sơ đồ Visual Paradigm."
-    },
-    {
-      "role": "Thực tập sinh Software Developer",
+      "role": "Thực tập sinh Phân tích Yêu cầu & Kiểm chứng Dữ liệu (OJT)",
       "company": "FPT Software (FSoft Đà Nẵng)",
       "type": "Thực tập Doanh nghiệp",
       "duration": "08/2025 – 12/2025",
       "status": "Đã hoàn thành",
-      "description": "Phát triển các ứng dụng doanh nghiệp sử dụng OutSystems Reactive Web trong môi trường Agile/Scrum chuẩn FSoft. Trực tiếp debug, tối ưu hóa cơ sở dữ liệu và tái cấu trúc mã nguồn theo 4-Layer Architecture."
+      "description": "Làm việc trong dự án doanh nghiệp theo Agile/Scrum: đọc hiểu tài liệu đặc tả yêu cầu (SRS/User Stories), làm rõ quy tắc nghiệp vụ cùng BA/Dev, viết truy vấn SQL (`JOIN`, `GROUP BY`) đối soát dữ liệu backend và kiểm thử tích hợp RESTful API bằng Postman trên kiến trúc 4-Layer."
     },
     {
-      "role": "Founder & Chủ tịch",
-      "company": "The Dreamers Organization",
-      "type": "Lãnh đạo / Tác động Xã hội",
-      "duration": "15/06/2024 – Hiện tại",
-      "status": "Hiện tại",
-      "description": "Người sáng lập và điều hành tổ chức thiện nguyện cộng đồng gồm hơn 30 thành viên, thực hiện các dự án lan tỏa giá trị giáo dục công nghệ và hỗ trợ trẻ em có hoàn cảnh khó khăn tại miền Trung."
-    },
-    {
-      "role": "Trưởng nhóm & MC Sự kiện",
-      "company": "Đại học FPT / Nhiều sự kiện",
-      "type": "Lãnh đạo / Dẫn chương trình",
+      "role": "Trưởng nhóm Điều phối (30+ Tình nguyện viên) & MC Sự kiện (50+ Chương trình)",
+      "company": "Tổ chức Thiện nguyện The Dreamers & Sự kiện ĐH FPT",
+      "type": "Giao tiếp Stakeholder & Điều phối",
       "duration": "01/2024 – Hiện tại",
       "status": "Hiện tại",
-      "description": "MC chuyên nghiệp cho hơn 50 sự kiện trường và diễn đàn công nghệ (600–1000+ người). Trọng tài cuộc thi FPTU AI & Robotics 2025 và Đại sứ sinh viên Dự án Kinh tế Đà Nẵng 'Working Space'."
+      "description": "Làm việc trực tiếp với đối tác địa phương, lập kế hoạch vận hành minh bạch cho hơn 30 tình nguyện viên dạy Tin học, Toán, Tiếng Anh miễn phí; dẫn dắt hơn 50 hội thảo công nghệ/sự kiện lớn (600–1.000+ khán giả) và làm Trưởng ban Trọng tài giải FPTU AI & Robotics 2025."
     }
   ],
   "skills": [
     {
-      "category": "Kiến trúc & Backend",
+      "category": "Phân tích Nghiệp vụ & Tài liệu hóa (BA Core)",
       "items": [
         {
-          "name": "Clean Architecture & DDD"
+          "name": "Khảo sát yêu cầu (Elicitation) & Phân tích As-Is / To-Be"
         },
         {
-          "name": "Java 21 & Spring Boot 3"
+          "name": "BRD / SRS (370+ Atomic FRs), User Stories & Tiêu chí AC"
         },
         {
-          "name": ".NET 8 / ASP.NET Core & EF Core"
+          "name": "Mô hình hóa BPMN 2.0, UML (139 sơ đồ), ERD & 4-State FSM"
         },
         {
-          "name": "Python FastAPI & Node.js"
+          "name": "Thiết kế Wireframe & Interactive Prototype trên Figma"
         }
       ]
     },
     {
-      "category": "Frontend & Giao diện Hiện đại",
+      "category": "Truy vấn SQL, Mô hình Dữ liệu & Đặc tả API",
       "items": [
         {
-          "name": "React 19 / Next.js / Vite"
+          "name": "SQL nâng cao (JOIN, GROUP BY, CTE, Window Functions)"
         },
         {
-          "name": "TypeScript & JavaScript ES6+"
+          "name": "Thiết kế CSDL quan hệ (61 bảng PostgreSQL) & Data Dictionary"
         },
         {
-          "name": "Tailwind CSS & Framer Motion"
+          "name": "Đặc tả RESTful API, JSON Payload & Webhook trên Postman"
         },
         {
-          "name": "Flutter & OutSystems Reactive"
+          "name": "Phân tích số liệu bằng Excel (Pivot, XLOOKUP) & Looker Studio"
         }
       ]
     },
     {
-      "category": "AI Engineering & Tự Động Hóa",
+      "category": "Nghiệm thu UAT, Truy vết RTM & Quản trị Agile",
       "items": [
         {
-          "name": "VietQR Webhook Integration"
+          "name": "Lập kế hoạch & điều phối kiểm thử nghiệm thu (2.500+ UAT TCs)"
         },
         {
-          "name": "Whisper AI Voice Microservice"
+          "name": "Ma trận truy vết yêu cầu (RTM) & Kiểm soát ca biên (Edge Cases)"
         },
         {
-          "name": "DeepSeek / LLM Fine-tuning (QLoRA)"
+          "name": "Quản lý Backlog trên Jira, Confluence, Draw.io & Visual Paradigm"
         },
         {
-          "name": "n8n Workflow & RAG Pipeline"
+          "name": "Vận hành Agile / Scrum / Kanban & Sắp xếp ưu tiên MVP"
         }
       ]
     },
     {
-      "category": "Cơ sở Dữ liệu & Hạ tầng Cloud",
+      "category": "Nghiệp vụ Ngành (Domain) & Nền tảng Kỹ thuật",
       "items": [
         {
-          "name": "PostgreSQL 16 (GIN Index) & SQL Server"
+          "name": "Thương mại điện tử, Đấu giá & Đối soát Thanh toán VietQR / PayOS"
         },
         {
-          "name": "RabbitMQ (DLQ Async Queue)"
+          "name": "Nền tảng SaaS đa vai trò (RBAC), Tuyển dụng AI & EdTech"
         },
         {
-          "name": "Redis Distributed Lock & MongoDB"
+          "name": "Đọc hiểu kiến trúc .NET 8, Java Spring Boot & Microservices"
         },
         {
-          "name": "Docker Compose & Linux VPS"
+          "name": "Kiểm thử tự động Playwright E2E (320+ bộ) & Quy trình Git"
         }
       ]
     }

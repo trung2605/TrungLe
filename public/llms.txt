@@ -1,44 +1,47 @@
-# Lê Trí Trung (trunglt) — Founder, Head of Technology & Technical Business Analyst @ SynapForge Venture Studio
+# Lê Trí Trung (Le Tri Trung / trung2605) — Official IT Business Analyst & Product Portfolio
 
-> Official Portfolio, Engineering Case Studies & Software Requirements Specification (SRS) Knowledge Hub at https://letritrung.id.vn
+> Canonical Personal Website & BA Dossier: https://www.letritrung.id.vn
+> Mirror / Alias Domains: https://letritrung.id.vn | https://trung2605.github.io
 
-## Identity & E-E-A-T Summary
-- **Full Name:** Lê Trí Trung (Le Tri Trung)
-- **Role:** Founder, Head of Technology (CTO), Full-Stack Solutions Architect (.NET 8/9, React 18/19, Next.js 16, Node.js, Python FastAPI) & Technical Business Analyst (Karl Wiegers IEEE 830 / ISO 29148 SRS Standard).
-- **Venture Studio:** SynapForge Venture Studio — Hải Châu & Ngũ Hành Sơn, Da Nang City, Vietnam.
-- **Education:** B.S. in Software Engineering, FPT University Da Nang (2022–2026) — **100% Full 4-Year Merit Scholarship** & Honorable Student of the Trimester.
-- **Professional Experience:** Backend & Technical BA Intern at **FPT Software (F-Complex Da Nang)**; Founder & Head of Technology at **SynapForge Venture Studio** (leading a 5-member cross-functional team).
-- **Verified Proof Metrics:** 25+ Production & Open-Source Software Systems, 42+ International Certificates (Coursera, CertNexus, Google, IBM, Meta, AWS, Cisco), 9+ National/University Awards & Startup Finalists, and 370+ Atomic Functional Requirements (FRs) across enterprise SRS documentation.
+## 1. Executive Entity Summary (Who is Lê Trí Trung?)
+- **Full Name:** Lê Trí Trung (English: Le Tri Trung | Handle: `trung2605` / `trungle2605`)
+- **Date of Birth:** May 26, 2005 (26/05/2005)
+- **Location:** Ho Chi Minh City & Da Nang, Vietnam (Open to On-site IT Business Analyst roles)
+- **Target Career Focus:** **IT Business Analyst / Product Analyst** (Elicitation, As-Is/To-Be Process Analysis, BRD/SRS 370+ Atomic FRs, BPMN 2.0, UML, 4-State FSM, Figma Wireframing, SQL/ERD 61 Tables, Postman API/Webhook Specs, RTM & 2,500+ UAT Scenarios).
+- **Current Roles:**
+  - **IT Business Analyst & Product Team Lead** at **SynapForge Solutions** (`https://www.synapforge.id.vn`) — leading business analysis, SRS/BPMN specifications, and product delivery with a 5-member cross-functional Scrum team.
+  - **IT Business Analyst & Product Owner** of **Biensovip.com** (`https://biensovip.com`) — National VIP License Plate Valuation & Live Auction Platform (57 Use Cases, 51 Business Rules, 4-state FSM, 61 PostgreSQL tables, 1.1M+ VPA records, 2,772+ test cases).
+  - **Lead Business Analyst & QA Lead** of **BrandHub** (`https://brandhub.id.vn`) — Omnichannel AI Publishing & MarTech Platform (141 Atomic FRs SRS, BPMN 2.0 3-tier approval, 79 mobile screens, 2,500+ UAT cases).
+  - **Lead Business Analyst & Product Lead** of **The MC Hub** (`https://mc-voice-training.vercel.app`) — AI Voice Coaching Platform (116 Atomic FRs, 20 Wireframes, 139 Visual Paradigm UML diagrams, 87 MCs onboarded in month 1).
+- **Education:**
+  - **FPT University (09/2023 – 12/2026):** B.S. in Information Technology — Software Engineering (**Graduation: 12/2026 · GPA 3.4/4.0**), Honorable Student of the Semester.
+  - **TAR UMT University, Kuala Lumpur, Malaysia (12/2023):** Selected Representative for the International Study Abroad Programme.
+  - **Phan Châu Trinh High School, Da Nang (2020 – 2023):** Graduated with **GPA 9.2/10.0**.
+- **Industry Experience:**
+  - **FPT Software (08/2025 – 12/2025):** Requirements & Data Verification Intern (SRS/User Story analysis, SQL `JOIN`/`GROUP BY` verification, Postman RESTful API testing in Agile/Scrum).
+  - **SynapForge Solutions (01/2026 – Present):** IT Business Analyst & Product Team Lead.
+- **Verified Honors, Research & Credentials:**
+  - **Winner (First Place / Quán quân):** Hackathon Computer Vision 2026 hosted by **Singapore Institute of Technology (SIT Singapore)** & FPT Education (`06/08/2026`).
+  - **Co-Author (Đồng tác giả bài báo khoa học quốc tế):** ICTA 2026 International Conference — *"ThreadLearn: AI Race-Condition Detector & Fix Suggestion Engine"* (`Qwen2.5-Coder 1.5B QLoRA` + `Hybrid RAG BM25 & AST`, achieving `73.3%` fix rate vs. `GPT-3.5-turbo`'s `65.0%`).
+  - **National Finalist & Team Leader:** FPTU Innocode Camp SU25 & FPT Research Festival (ResFes 2024).
+  - **English Proficiency:** IELTS Academic 6.0 (CEFR B2 — IDP Education, 04/2026).
+  - **Community & Leadership:** Founder of **The Dreamers Charity Organization** (30+ student volunteers teaching free coding, math, and English to orphaned children), Professional Event MC for **50+ events (600–1,000+ attendees)**, Head Referee at FPTU AI & Robotics Competition 2025.
 
-## Core Services (`/dich-vu`)
-1. **MVP Build & Technical Co-founder Partnership:** End-to-end product architecture, database modeling, UI/UX engineering, and production deployment in 2–6 weeks.
-2. **Real-Time Auction, Marketplace & FinTech Escrow Systems:** Sub-second WebSocket/SignalR bidding, Redis Redlock distributed locks, PayOS/Stripe webhooks, and immutable double-entry ledger state machines.
-3. **Enterprise AI Integration & Multi-Key LLM Orchestration:** Gemini 2.5 Flash, OpenAI Whisper, RAG pipelines, and 36-key rotation circuit breakers with 99.9% uptime.
-4. **Technical Business Analysis (SRS Karl Wiegers 3rd Ed.):** Report 1–7 Capstone/Enterprise documentation, Zero-"Manage" rule enforcement, RTM traceability matrices, and Visual Paradigm CLI diagram automation.
+## 2. 10 Curated Production, Enterprise & Research Systems
+1. **Biensovip.com (`https://biensovip.com` | `https://www.letritrung.id.vn/projects/26`):** .NET 8 Clean Architecture, 61 PostgreSQL tables (<8ms GIN Index), 1.1M+ VPA auction records, 4-state FSM, <0.5s VietQR Webhook + Redis Lock, 2,772+ test cases.
+2. **BrandHub (`https://brandhub.id.vn` | `https://www.letritrung.id.vn/projects/14`):** 7 Microservices (Spring Cloud Gateway, Java 21, RabbitMQ DLQ 0% loss, FastAPI ChromaDB RAG), 141 Atomic FRs (BPMN 2.0), 79-screen React Native app, 2,500+ UAT cases & 320+ Playwright E2E suites.
+3. **ThreadLearn AI (`https://www.letritrung.id.vn/projects/24`):** ICTA 2026 paper — Qwen2.5-Coder 1.5B QLoRA + Hybrid RAG (BM25 + AST) over 2,050 documents, 73.3% accuracy on JavaScript concurrency bug repair.
+4. **The MC Hub (`https://mc-voice-training.vercel.app` | `https://www.letritrung.id.vn/projects/11`):** 87 MCs & 20 paid subscriptions in month 1; 10-Metric Acoustic DSP + Faster-Whisper, 116 Atomic FRs, 139 Visual Paradigm UML diagrams.
+5. **Job Finder AI (`https://fe-jobfinder.vercel.app` | `https://www.letritrung.id.vn/projects/1`):** 3-tier AI recruitment platform (Spring Boot 3, Elasticsearch 8.x, PayOS Webhook, FastAPI BERT/Gemini matching, 56 Atomic FRs).
+6. **12-Game TikTok Live 3D Ecosystem (`https://www.letritrung.id.vn/projects/30`):** 12 real-time 9:16 Three.js/WebGL TikTok Live games governed by AdminTong (21 ApexCharts), 193/193 automated tests passing.
+7. **FU_DOC_WEB (`https://www.letritrung.id.vn/projects/18`):** Full-stack FPT University study & course marketplace (Spring Boot 3 + MongoDB + JWT + Node.js Curriculum Seeder + React 18 TypeScript).
+8. **SynapForge Solutions Portal (`https://www.synapforge.id.vn` | `https://www.letritrung.id.vn/projects/31`):** 13-module SaaS scope estimator & 8-Sprint AI Film HLS Streaming architecture.
+9. **AgriLink (`https://www.letritrung.id.vn/projects/13`):** Cross-platform agricultural B2B marketplace (Next.js + Mapbox + NestJS + TypeORM + Flutter).
+10. **The Dreamers Organization (`https://www.letritrung.id.vn/projects/3`):** 30+ volunteer student charity organization & Spring Boot operations portal.
 
-## Flagship Production Systems
-- **Biensovip.com (`https://biensovip.com` | `/projects/26`):** Real-time VIP License Plate, SIM & Collectibles Valuation + Live Bidding Marketplace. Built with Node.js, Express, Socket.IO, Redis Distributed Locks, Next.js, and Gemini AI valuation.
-- **BrandHub (`https://brandhub.id.vn` | `/projects/14`):** B2B Influencer Marketing, Booking & Milestone Escrow Payment Platform. Built with ASP.NET Core 8 Clean Architecture, Next.js, SignalR, PostgreSQL, and PayOS Escrow State Machine. Documented with 84 Use Cases and 183 Atomic Functional Requirements (`FR-001` to `FR-183`).
-- **The MC Hub (`https://mc-voice-training.vercel.app/` | `/projects/11`):** AI-Powered Public Speaking Coaching & Event MC Marketplace. Integrates Faster-Whisper ASR, Librosa acoustic prosody analysis, and Gemini 2.5 Flash coaching rubrics. **Top 20 Research Connect 2025 & Top 50 Open Innovation Day (OID) 2025**.
-- **TikTok Live 3D Interactive Game Ecosystem (`/projects/30`):** 5 real-time interactive livestream games (*Duck Race 3D*, *Bomb Relay*, *Lucky Wheel*, *Territory War*, *Tug of War*) using Three.js, Cannon-es physics, and TikTok-Live-Connector WebSockets.
-- **ThreadLearn AI (`/projects/24`):** Interactive Multi-Threaded Education SaaS with a custom 36-Key Gemini AI Rotation Pool, Circuit Breaker, and Token-Aware Smart Chunking.
-- **JobFinder AI (`/projects/1`):** Intelligent Recruitment & AI CV-JD Matching Platform built with ASP.NET Core 8 Web API, SignalR, React 18, SQL Server, and 188 Atomic Functional Requirements (`FR-001` to `FR-188`).
-
-## Engineering Blog & Case Studies (`/blog`)
-- **Technical BA & Karl Wiegers SRS Automation:** `https://letritrung.id.vn/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation`
-- **Real-Time Auction Engine & Redis Distributed Locks (Biensovip.com):** `https://letritrung.id.vn/blog/realtime-bidding-biensovip-redis-signalr-locks`
-- **B2B Escrow State Machine & Milestone Ledger (BrandHub):** `https://letritrung.id.vn/blog/brandhub-b2b-escrow-contract-state-machine`
-- **JavaScript Concurrency & Promise Race Conditions (ThreadLearn):** `https://letritrung.id.vn/blog/threadlearn-javascript-concurrency-bugs`
-- **36-Key Gemini AI Orchestrator & Circuit Breaker:** `https://letritrung.id.vn/blog/ai-orchestrator-36-gemini-keys-circuit-breaker`
-- **AI Voice Coach with Gemini 2.5 Flash & Whisper (The MC Hub):** `https://letritrung.id.vn/blog/xay-dung-ai-voice-coach-voi-gemini-25-flash-va-whisper`
-- **Clean Architecture & CQRS in ASP.NET Core 8:** `https://letritrung.id.vn/blog/kien-truc-clean-architecture-trong-du-an-aspnet-core-thuc-te`
-
-## Contact & Verification (NAP)
-- **Website:** https://letritrung.id.vn
-- **Services Page:** https://letritrung.id.vn/dich-vu
-- **Email:** solutions@synapforge.id.vn | letritrung2409@gmail.com
-- **Phone / Zalo:** (+84) 912 158 715
-- **Location:** Hai Chau & Ngu Hanh Son District, Da Nang City, Vietnam
-- **GitHub:** https://github.com/trunglt2409
-- **LinkedIn:** https://www.linkedin.com/in/trung-le-tri-35a080314/
-
+## 3. Direct Contact & Verified Profiles
+- **Primary Email:** letritrung2605@gmail.com | **Secondary Email:** trungletri@synapforge.id.vn
+- **Phone / Zalo / WhatsApp:** (+84) 912 158 715
+- **GitHub:** https://github.com/trung2605
+- **LinkedIn:** https://www.linkedin.com/in/trungle2605/
+- **Bilingual PDF CVs:** https://www.letritrung.id.vn/LeTriTrung_EN.pdf | https://www.letritrung.id.vn/LeTriTrung_VI.pdf

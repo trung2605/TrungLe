@@ -6,10 +6,10 @@ const AppContext = createContext();
 const initialState = {
   user: {
     name: 'Lê Trí Trung',
-    title: 'Tech Lead & Full-Stack Engineer',
+    title: 'IT Business Analyst & Product Team Lead',
     email: 'letritrung2605@gmail.com',
     phone: '+84 912158715',
-    location: 'Ngũ Hành Sơn, TP. Đà Nẵng, Việt Nam',
+    location: 'TP. Hồ Chí Minh & TP. Đà Nẵng, Việt Nam',
     birthday: '26/05/2005',
     facebook: 'Trung Lê',
   },

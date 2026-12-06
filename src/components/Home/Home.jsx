@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 import {
   FaDownload, FaGithub, FaArrowRight,
-  FaRocket, FaLaptopCode, FaGraduationCap, FaUser, FaNewspaper, FaEnvelope,
+  FaRocket, FaLaptopCode,
   FaStore, FaUserCheck, FaExternalLinkAlt
 } from "react-icons/fa";
 import { personalInfo, allSkillsData } from "../../data";
@@ -20,12 +20,91 @@ import {
   WordReveal,
   MagneticWrap,
   KenBurnsSlides,
+  ScrollFlyIn,
+  Tilt3DCard,
+  ScrollHorizontalLane,
+  ScrollParallaxFloat,
 } from "../../animations/InteractiveEffects";
 
 const TECH_MARQUEE = [
-  "Java Spring Boot", ".NET 8 Clean Architecture", "PostgreSQL", "React 18", "Docker",
-  "RabbitMQ & DLQ", "Redis Distributed Lock", "Python FastAPI RAG", "TypeScript",
-  "Tailwind CSS", "Spring Security", "VietQR Webhook", "Microservices"
+  "BRD / SRS (370+ Atomic FRs)", "BPMN 2.0 & UML (139+)", "Figma Wireframing", "SQL & PostgreSQL (61 Tables)",
+  "UAT (2,500+ Test Cases)", "Jira & Confluence", "Postman API & VietQR Flows", "Java Spring Boot", ".NET 8 Clean Architecture",
+  "Playwright E2E", "User Stories & Acceptance Criteria"
+];
+
+const TECH_MARQUEE_REVERSE = [
+  "Stakeholder Elicitation", "Gap Analysis (As-Is / To-Be)", "Zero-Manage Rule (Karl Wiegers)",
+  "4-State Order FSM", "Requirements Traceability Matrix", "Agile / Scrum & Kanban",
+  "Excel Pivot & Looker Studio", "IELTS Academic 6.0", "Fintech & Multi-Role SaaS"
+];
+
+const HORIZONTAL_FILMSTRIP_ITEMS = [
+  {
+    code: "BA CASE // 01",
+    accent: "#F5C242",
+    badge: "57 UCS • 85 BRS • 4-STATE FSM",
+    titleVi: "Biensovip.com — Chuyển Đổi Số Sàn Biển Số Quốc Gia",
+    titleEn: "Biensovip.com — National Marketplace BA Case Study",
+    descVi: "Khảo sát As-Is/To-Be, ERD 61 bảng PostgreSQL, đối soát VietQR <0.5s & 2.772+ ca test (MVP 30 ngày).",
+    descEn: "As-Is/To-Be discovery, 61-table PostgreSQL ERD, <0.5s VietQR flow & 2,772+ test cases (30-day MVP).",
+    img: "/docs/images/biensovip_home_real.png",
+    to: "/projects/26",
+  },
+  {
+    code: "BA CASE // 02",
+    accent: "#A7E8BD",
+    badge: "141 ATOMIC FRS • BPMN 2.0 • 2.5K+ UAT",
+    titleVi: "BrandHub — Đặc Tả SRS & UAT Hệ Sinh Thái SaaS Đa Kênh",
+    titleEn: "BrandHub — 141-FR SRS & UAT for Omnichannel SaaS",
+    descVi: "Chuẩn hóa 109 yêu cầu thô thành 141 FRs, luồng duyệt 3 cấp BPMN, Figma 79 màn hình Mobile & 320+ E2E.",
+    descEn: "Refined 109 raw requests into 141 FRs, 3-step BPMN approvals, 79 Figma Mobile screens & 320+ E2E.",
+    img: "/docs/images/DA-D19-06.png",
+    to: "/projects/14",
+  },
+  {
+    code: "BA CASE // 03",
+    accent: "#FCE7F3",
+    badge: "116 ATOMIC FRS • 139 UML DIAGRAMS",
+    titleVi: "The MC Hub — Phân Tích Sản Phẩm EdTech Luyện Giọng AI",
+    titleEn: "The MC Hub — AI Voice EdTech Product Analysis",
+    descVi: "116 FRs, 139 sơ đồ Visual Paradigm, ma trận chấm 5 trụ cột giọng nói (87 MC & 20 gói trả phí tháng đầu).",
+    descEn: "116 FRs, 139 Visual Paradigm UMLs, 5-pillar scoring rubric (87 MCs & 20 paid plans in month 1).",
+    img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579575/my-website/assets/projects/screenshots/01-landing.png",
+    to: "/projects/11",
+  },
+  {
+    code: "BA CASE // 04",
+    accent: "#DBEAFE",
+    badge: "56 ATOMIC FRS • 33 MYSQL TABLES",
+    titleVi: "Job Finder — Đặc Tả Luồng Tuyển Dụng 3 Tác Nhân & PayOS",
+    titleEn: "Job Finder — 3-Actor Recruitment & PayOS Billing Spec",
+    descVi: "Đặc tả 56 FRs trên 11 phân hệ, ERD 33 bảng MySQL, luồng gói VIP PayOS & tiêu chí khớp CV – JD.",
+    descEn: "56 FRs across 11 modules, 33-table MySQL ERD, PayOS VIP billing flow & AI CV–JD matching criteria.",
+    img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579568/my-website/assets/projects/screenshots/yfy17yiopbaz9vlzvv1m.png",
+    to: "/projects/1",
+  },
+  {
+    code: "BA CASE // 05",
+    accent: "#FDE68A",
+    badge: "ICTA 2026 PAPER • ROOT CAUSE ANALYSIS",
+    titleVi: "ThreadLearn — Phân Tích Dữ Liệu Lỗi & Công Bố ICTA 2026",
+    titleEn: "ThreadLearn — Defect Root Cause & ICTA 2026 Paper",
+    descVi: "Chuẩn hóa kho 2.050 tài liệu kỹ thuật, đánh giá thực nghiệm 30 lỗi đạt 73,3% (vượt GPT-3.5 65,0%).",
+    descEn: "Curated 2,050 technical docs & benchmarked 30 concurrency defects to 73.3% accuracy (ICTA 2026).",
+    img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579605/my-website/assets/projects/screenshots/slide_07_pipeline.png",
+    to: "/projects/24",
+  },
+  {
+    code: "BA CASE // 06",
+    accent: "#A7E8BD",
+    badge: "WINNER SIT SINGAPORE • IELTS 6.0",
+    titleVi: "ĐH FPT (GPA 3.4/4.0) & Quán Quân SIT Singapore 2026",
+    titleEn: "FPT University (GPA 3.4/4.0) & SIT Singapore Winner",
+    descVi: "Tốt nghiệp 12/2026, thực tập FPT Software, IELTS 6.0 viết SRS song ngữ & Giải Nhất tại SIT Singapore.",
+    descEn: "Grad 12/2026, FPT Software Intern, IELTS 6.0 bilingual SRS author & 1st Place at SIT Singapore.",
+    img: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579587/my-website/assets/prizes/2026_1_HackathonCV_1.jpg",
+    to: "/achievements",
+  },
 ];
 
 const MALAYSIA_PHOTO =
@@ -41,10 +120,10 @@ const FLAGSHIP_FOLDERS = [
   {
     num: "01",
     id: 26,
-    date: "MAY 2026 – PRESENT • LIVE PRODUCTION",
+    date: "BA CASE STUDY #01 • FINTECH & MARKETPLACE",
     title: "Biensovip.com",
-    subtitleVi: "Sàn đấu giá & định giá biển số đẹp Quốc gia: đồng bộ 1,1M+ bản ghi VPA, lọc GIN Index <8ms, máy trạng thái 4-Tab FSM, TikTok Live 9:16 Studio và đối soát cọc VietQR <0.5s.",
-    subtitleEn: "National VIP license plate marketplace: 1.1M+ VPA auction records, sub-8ms GIN queries, 4-Tab FSM, TikTok Live 9:16 Studio, and <0.5s VietQR webhook settlement.",
+    subtitleVi: "Khảo sát As-Is / To-Be trực tiếp với chủ doanh nghiệp: biên soạn 57 Use Cases & 85 Business Rules, thiết kế ERD 61 bảng PostgreSQL, máy trạng thái 4-state FSM, đối soát cọc VietQR <0.5s và nghiệm thu 2.772+ ca kiểm thử đưa MVP chạy thật sau 30 ngày.",
+    subtitleEn: "Stakeholder As-Is / To-Be discovery to 30-day live MVP: 57 Use Cases & 85 Business Rules, 61-table PostgreSQL ERD, 4-state Order FSM, <0.5s VietQR deposit flow, and 2,772+ verified test cases.",
     tabBg: "#2563EB",
     tabColor: "#FFFFFF",
     folderBg: "#18181B",
@@ -60,15 +139,15 @@ const FLAGSHIP_FOLDERS = [
       "/docs/images/biensovip_real_fengshui.png",
     ],
     liveUrl: "https://biensovip.com",
-    metrics: ["1.1M+ VPA Records", "< 8ms GIN Query", "57 UCs & 85 BRs"],
+    metrics: ["57 UCs & 85 BRs", "4-State Order FSM", "2,772+ Test Cases"],
   },
   {
     num: "02",
     id: 14,
-    date: "MAY 2026 – PRESENT • 7 MICROSERVICES",
+    date: "BA CASE STUDY #02 • MULTI-ROLE SAAS & BPMN",
     title: "BrandHub Platform",
-    subtitleVi: "Hệ thống 7 Microservices xuất bản đa kênh (Spring Boot 3, RabbitMQ DLQ 0% loss, GraphRAG), chuẩn hóa 141 Atomic FRs, Mobile App 79 màn hình và 2.500+ Test Cases / 320+ Playwright E2E.",
-    subtitleEn: "Enterprise 7-Microservices multichannel platform (Spring Boot 3, RabbitMQ DLQ 0% loss, GraphRAG), 141 Atomic FRs, 79-screen React Native app, and 2,500+ test cases / 320+ E2E suites.",
+    subtitleVi: "Phân tích 6 điểm nghẽn vận hành agency để chuyển hóa 109 yêu cầu thô thành 141 Atomic FRs SRS (Karl Wiegers), vẽ BPMN 2.0 phê duyệt 3 cấp, wireframe Figma (Web & 79 màn hình Mobile) và chủ trì 2.500+ ca UAT.",
+    subtitleEn: "Resolved 6 agency workflow bottlenecks into a 141-FR Atomic SRS (Karl Wiegers), 3-step BPMN 2.0 approval workflows, Figma prototypes (Web & 79 Mobile screens), and 2,500+ UAT test cases.",
     tabBg: "#18181B",
     tabColor: "#FFFFFF",
     folderBg: "#2563EB",
@@ -84,15 +163,15 @@ const FLAGSHIP_FOLDERS = [
       "/docs/images/DA-D19-12.png",
     ],
     liveUrl: "https://brandhub.id.vn",
-    metrics: ["141 Atomic FRs", "2.5K+ Test Cases", "79 Mobile Screens"],
+    metrics: ["141 Atomic FRs", "BPMN 2.0 & Figma", "2,500+ UAT Cases"],
   },
   {
     num: "03",
     id: 11,
-    date: "JAN 2026 – NOV 2026 • AI VOICE SAAS",
+    date: "BA CASE STUDY #03 • EDTECH PRODUCT & UML",
     title: "The MC Hub",
-    subtitleVi: "Nền tảng luyện giọng nói AI thương mại hóa từ tháng đầu (87 MCs, 20 gói thuê bao): 10-Metric Acoustic DSP & Whisper Engine, 116 Atomic FRs, 69 màn hình và 139 sơ đồ UML.",
-    subtitleEn: "Commercial AI voice coaching SaaS (87 MCs onboarded in month 1): 10-Metric Acoustic DSP & Whisper Engine, 116 Atomic FRs, 69 React 19 screens, and 139 UML diagrams.",
+    subtitleVi: "Khảo sát chuyên gia đào tạo MC để biên soạn 116 Atomic FRs SRS kèm 139 sơ đồ UML trên Visual Paradigm, định nghĩa ma trận chấm điểm 5 trụ cột từ 10 chỉ số âm học — thu hút 87 MC và 20 gói trả phí ngay tháng đầu.",
+    subtitleEn: "Domain discovery with professional MCs into 116 Atomic FRs SRS, 139 Visual Paradigm UML diagrams, and a 5-pillar scoring rubric — onboarding 87 MCs with 20 paid plans in month 1.",
     tabBg: "#F5C242",
     tabColor: "#18181B",
     folderBg: "#F5C242",
@@ -104,65 +183,40 @@ const FLAGSHIP_FOLDERS = [
     slides: [
       "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579575/my-website/assets/projects/screenshots/01-landing.png",
       "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579578/my-website/assets/projects/screenshots/01-dashboard-full.png",
-      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579581/my-website/assets/projects/screenshots/02-voice-analyzer.png",
-      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579583/my-website/assets/projects/screenshots/05-ai-coach.png",
+      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579580/my-website/assets/projects/screenshots/04-voice-library.png",
     ],
     liveUrl: "https://mc-voice-training.vercel.app/",
-    metrics: ["10-Metric DSP", "87 MCs Onboarded", "116 Atomic FRs"],
+    metrics: ["116 Atomic FRs", "139 UML Diagrams", "87 MCs Month 1"],
   },
   {
     num: "04",
-    id: 24,
-    date: "2026 • ICTA 2026 PAPER & HACKATHON",
-    title: "ThreadLearn AI",
-    subtitleVi: "Đồng tác giả bài báo quốc tế ICTA 2026: Mô hình LLM 1.5B fine-tuned bằng QLoRA kết hợp BM25 + AST RAG phát hiện và sửa lỗi bất đồng bộ JavaScript đạt 73.3% (vượt GPT-3.5).",
-    subtitleEn: "ICTA 2026 Research Paper Co-Author: Fine-tuned 1.5B LLM with QLoRA + BM25 AST RAG pipeline outperforming GPT-3.5 on JavaScript concurrency bug repair (73.3% vs 65.0%).",
+    id: 1,
+    date: "BA CASE STUDY #04 • HR-TECH & PAYOS BILLING",
+    title: "Job Finder Platform",
+    subtitleVi: "Phân tích nghiệp vụ tuyển dụng 3 tác nhân (Ứng viên, Nhà tuyển dụng, Admin): biên soạn 56 Atomic FRs trên 11 phân hệ, thiết kế ERD 33 bảng MySQL, luồng thanh toán VIP PayOS Webhook và tiêu chí chấm khớp CV – JD.",
+    subtitleEn: "3-actor recruitment workflow analysis: authored 56 Atomic FRs across 11 modules, 33-table MySQL ERD, PayOS VIP webhook billing flows, and AI CV–JD matching criteria.",
     tabBg: "#18A96B",
     tabColor: "#FFFFFF",
     folderBg: "#18A96B",
     folderColor: "#FFFFFF",
     subColor: "#ECFDF5",
     metaColor: "#D1FAE5",
-    shot1: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579605/my-website/assets/projects/screenshots/slide_07_pipeline.png",
-    shot2: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579607/my-website/assets/projects/screenshots/slide_11_main_results.png",
+    shot1: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579568/my-website/assets/projects/screenshots/yfy17yiopbaz9vlzvv1m.png",
+    shot2: "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1783870959/my-website/assets/projects/screenshots/1-job-finder.png",
     slides: [
-      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579605/my-website/assets/projects/screenshots/slide_07_pipeline.png",
-      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579607/my-website/assets/projects/screenshots/slide_11_main_results.png",
-      HACKATHON_PHOTO,
+      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579568/my-website/assets/projects/screenshots/yfy17yiopbaz9vlzvv1m.png",
+      "https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1783870959/my-website/assets/projects/screenshots/1-job-finder.png",
     ],
-    liveUrl: "/blog/threadlearn-javascript-concurrency-bugs",
-    metrics: ["1.5B QLoRA", "73.3% Fix Rate", "ICTA 2026 Paper"],
-  },
-  {
-    num: "05",
-    id: 30,
-    date: "OCT – NOV 2026 • 12 TIKTOK 3D GAMES",
-    title: "TikTok Live 3D Ecosystem",
-    subtitleVi: "Hệ sinh thái 12 game 3D tương tác TikTok Live 9:16 thời gian thực (Cúng Chùa Online 3D, Cuộc Đua Kỳ Thú 3D, AdminTong 21 biểu đồ ApexCharts) đạt 193/193 automated tests.",
-    subtitleEn: "12-game real-time 9:16 3D TikTok Live interactive ecosystem (Cúng Chùa Online 3D, Cuộc Đua Kỳ Thú 3D, AdminTong with 21 ApexCharts) verified by 193/193 automated tests.",
-    tabBg: "#EA580C",
-    tabColor: "#FFFFFF",
-    folderBg: "#18181B",
-    folderColor: "#FFFFFF",
-    subColor: "#A1A1AA",
-    metaColor: "#D4D4D8",
-    shot1: "/docs/images/tiktok_live_3d.jpg",
-    shot2: "/docs/images/biensovip_real_fengshui.png",
-    slides: [
-      "/docs/images/tiktok_live_3d.jpg",
-      "/docs/images/biensovip_real_fengshui.png",
-      "/docs/images/DA-D19-06.png",
-    ],
-    liveUrl: null,
-    metrics: ["12 Live 3D Games", "21 ApexCharts", "193/193 Tests Pass"],
+    liveUrl: "https://fe-jobfinder.vercel.app/",
+    metrics: ["56 Atomic FRs", "33 MySQL Tables", "PayOS VIP Flow"],
   },
 ];
 
 const STAMP_SKILLS = [
-  { labelVi: "Kiến Trúc Hệ Thống & SaaS", labelEn: "System Architecture & SaaS", bg: "#F5C242", color: "#18181B", icon: "⚡" },
-  { labelVi: "Java Spring Boot & .NET 8", labelEn: "Java Spring Boot & .NET 8", bg: "#18A96B", color: "#FFFFFF", icon: "⚙️" },
-  { labelVi: "AI Agents & RAG Pipeline", labelEn: "AI Agents & RAG Pipeline", bg: "#EC4899", color: "#FFFFFF", icon: "🧠" },
-  { labelVi: "React / Next.js & UI/UX", labelEn: "React / Next.js & UI/UX", bg: "#2563EB", color: "#FFFFFF", icon: "👀" },
+  { labelVi: "Khảo Sát & Đặc Tả BRD / SRS", labelEn: "Elicitation & BRD / SRS", bg: "#F5C242", color: "#18181B", icon: "📋" },
+  { labelVi: "BPMN 2.0, UML & 4-State FSM", labelEn: "BPMN 2.0, UML & 4-State FSM", bg: "#18A96B", color: "#FFFFFF", icon: "🔀" },
+  { labelVi: "SQL, ERD & Phân Tích API", labelEn: "SQL, ERD & API Specs", bg: "#2563EB", color: "#FFFFFF", icon: "🗄️" },
+  { labelVi: "Figma Prototype & UAT 2.5K+", labelEn: "Figma Prototype & UAT 2.5K+", bg: "#EC4899", color: "#FFFFFF", icon: "✅" },
 ];
 
 const SkillBar = ({ skill }) => (
@@ -190,6 +244,8 @@ const Home = () => {
   const { skills } = useTranslatedData();
   const [activeFolderIndex, setActiveFolderIndex] = useState(0);
   const [heroParallax, setHeroParallax] = useState({ x: 0, y: 0 });
+  const [showMoreTech, setShowMoreTech] = useState(false);
+  const [showIdentityDossier, setShowIdentityDossier] = useState(false);
 
   const handleHeroPointerMove = (e) => {
     if (prefersReducedMotion) return;
@@ -206,7 +262,6 @@ const Home = () => {
   });
 
   const activeFolder = FLAGSHIP_FOLDERS[activeFolderIndex] || FLAGSHIP_FOLDERS[0];
-  const secondaryFolder = FLAGSHIP_FOLDERS[2]; // Mustard yellow folder stacked underneath like Robin's "Forge"
 
   return (
     <div>
@@ -214,11 +269,18 @@ const Home = () => {
           1. ROBIN CENTERPIECE HERO SECTION + MOUSE DEPTH PARALLAX
          ============================================================ */}
       <section
+        itemScope
+        itemType="https://schema.org/Person"
         onPointerMove={handleHeroPointerMove}
         onPointerLeave={() => setHeroParallax({ x: 0, y: 0 })}
         style={{ paddingTop: '36px', paddingBottom: '56px', position: 'relative' }}
       >
-        {/* Floating Spinning SVG Stamp Sticker (giaimamanhai.vercel.app Ul style) */}
+        <meta itemProp="name" content="Lê Trí Trung" />
+        <meta itemProp="alternateName" content="Le Tri Trung" />
+        <meta itemProp="birthDate" content="2005-05-26" />
+        <meta itemProp="jobTitle" content="IT Business Analyst & Product Team Lead" />
+        <link itemProp="url" href="https://www.letritrung.id.vn/" />
+        {/* Floating Spinning SVG Stamp Sticker */}
         <div
           className="hidden lg:block"
           style={{
@@ -231,8 +293,8 @@ const Home = () => {
           }}
         >
           <SpinningStickerBadge
-            text="SYNAPFORGE STUDIO • ĐÀ NẴNG • REAL PRODUCTS • "
-            centerText="25+"
+            text="IT BUSINESS ANALYST • BRD • SRS • BPMN 2.0 • "
+            centerText="370+"
             size={108}
             bg="#F5C242"
             color="#18181B"
@@ -284,7 +346,7 @@ const Home = () => {
                 transform: 'rotate(-2.5deg)',
               }}
             >
-              {isEn ? 'MADE THINGS' : 'XÂY HỆ THỐNG THẬT'}
+              {isEn ? 'BRD • SRS • BPMN 2.0' : 'KHẢO SÁT & ĐẶC TẢ SRS'}
             </span>
 
             {/* Center Handwritten "my name is" + hand-drawn underline */}
@@ -324,7 +386,7 @@ const Home = () => {
                 transform: 'rotate(2deg)',
               }}
             >
-              {isEn ? 'SWEAT THE DETAILS' : 'TỈ MỈ TỪNG DÒNG CODE'}
+              {isEn ? 'BRIDGING BIZ & TECH' : 'CẦU NỐI NGHIỆP VỤ & KỸ THUẬT'}
             </span>
           </motion.div>
 
@@ -358,20 +420,22 @@ const Home = () => {
             }}
           >
             {/* Left Mustard Sticky Note + Arrow */}
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', margin: '0 auto' }}>
-              <span
-                className="sticky-note-tag"
-                style={{
-                  backgroundColor: '#F5C242',
-                  transform: 'rotate(-2.5deg)',
-                }}
-              >
-                {isEn ? 'Software Architect & Lead' : 'Tech Lead & Kiến trúc sư'}
-              </span>
-              <svg width="24" height="22" viewBox="0 0 24 22" fill="none" className="hidden sm:block">
-                <path d="M2 18 Q 12 12, 20 3 M20 3 L13 4 M20 3 L19 10" stroke="var(--color-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
+            <ScrollParallaxFloat xRange={[0, -24]} yRange={[0, -10]} rotateRange={[-2.5, -6]}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', margin: '0 auto' }}>
+                <span
+                  className="sticky-note-tag"
+                  style={{
+                    backgroundColor: '#F5C242',
+                    transform: 'rotate(-2.5deg)',
+                  }}
+                >
+                  {isEn ? 'IT Business Analyst' : 'IT Business Analyst'}
+                </span>
+                <svg width="24" height="22" viewBox="0 0 24 22" fill="none" className="hidden sm:block">
+                  <path d="M2 18 Q 12 12, 20 3 M20 3 L13 4 M20 3 L19 10" stroke="var(--color-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+            </ScrollParallaxFloat>
 
             {/* Center Status Indicator */}
             <div
@@ -390,6 +454,7 @@ const Home = () => {
                 borderRadius: '999px',
                 backgroundColor: 'var(--color-card-bg)',
                 border: '1.5px solid var(--color-border-strong)',
+                boxShadow: '2px 2px 0px #18181B',
               }}
             >
               <span
@@ -404,26 +469,28 @@ const Home = () => {
               />
               <span>
                 {isEn
-                  ? 'OPEN TO NEW WORK AND GOOD PROBLEMS'
-                  : 'SẴN SÀNG CHO DỰ ÁN MỚI & BÀI TOÁN KHÓ'}
+                  ? 'OPEN TO BUSINESS ANALYST & PRODUCT ROLES'
+                  : 'SẴN SÀNG CHO VỊ TRÍ BUSINESS ANALYST (IT BA / PRODUCT)'}
               </span>
             </div>
 
             {/* Right Mint Sticky Note + Arrow */}
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', margin: '0 auto' }}>
-              <svg width="24" height="22" viewBox="0 0 24 22" fill="none" className="hidden sm:block">
-                <path d="M22 18 Q 12 12, 4 3 M4 3 L11 4 M4 3 L5 10" stroke="var(--color-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-              <span
-                className="sticky-note-tag"
-                style={{
-                  backgroundColor: '#A7E8BD',
-                  transform: 'rotate(2.2deg)',
-                }}
-              >
-                Đà Nẵng, VN
-              </span>
-            </div>
+            <ScrollParallaxFloat xRange={[0, 24]} yRange={[0, -10]} rotateRange={[2.2, 6]}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', margin: '0 auto' }}>
+                <svg width="24" height="22" viewBox="0 0 24 22" fill="none" className="hidden sm:block">
+                  <path d="M22 18 Q 12 12, 4 3 M4 3 L11 4 M4 3 L5 10" stroke="var(--color-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                <span
+                  className="sticky-note-tag"
+                  style={{
+                    backgroundColor: '#A7E8BD',
+                    transform: 'rotate(2.2deg)',
+                  }}
+                >
+                  {isEn ? 'HCMC & Da Nang' : 'TP.HCM & Đà Nẵng'}
+                </span>
+              </div>
+            </ScrollParallaxFloat>
           </motion.div>
 
           {/* Headline Row Flanked by Two Circular Portrait Photo Stickers */}
@@ -440,29 +507,30 @@ const Home = () => {
             }}
           >
             {/* Left Floating Circular Photo Sticker */}
-            <motion.div
-              whileHover={{ scale: 1.1, rotate: -6 }}
-              className="hidden md:block"
-              data-cursor={isEn ? 'Tech Lead' : 'Chân dung'}
-              style={{
-                width: '74px',
-                height: '74px',
-                borderRadius: '9999px',
-                border: '3px solid #EA580C',
-                boxShadow: '3px 3px 0px #18181B',
-                overflow: 'hidden',
-                flexShrink: 0,
-                backgroundColor: '#FFFFFF',
-                transform: `rotate(-4deg) translate3d(${heroParallax.x * -16}px, ${-10 + heroParallax.y * -12}px, 0)`,
-                transition: 'transform 0.22s ease-out',
-              }}
-            >
-              <img
-                src={NewAvatar}
-                alt="Lê Trí Trung"
-                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              />
-            </motion.div>
+            <ScrollParallaxFloat xRange={[0, -32]} yRange={[0, -24]} rotateRange={[-4, -14]} className="hidden md:block">
+              <motion.div
+                whileHover={{ scale: 1.1, rotate: -6 }}
+                data-cursor={isEn ? 'Tech Lead' : 'Chân dung'}
+                style={{
+                  width: '78px',
+                  height: '78px',
+                  borderRadius: '9999px',
+                  border: '3px solid #EA580C',
+                  boxShadow: '4px 4px 0px #18181B',
+                  overflow: 'hidden',
+                  flexShrink: 0,
+                  backgroundColor: '#FFFFFF',
+                  transform: `rotate(-4deg) translate3d(${heroParallax.x * -16}px, ${-10 + heroParallax.y * -12}px, 0)`,
+                  transition: 'transform 0.22s ease-out',
+                }}
+              >
+                <img
+                  src={NewAvatar}
+                  alt="Lê Trí Trung"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                />
+              </motion.div>
+            </ScrollParallaxFloat>
 
             {/* Bold 2-Line Geometric Value Statement with Inline Target & Flower Badges */}
             <h1
@@ -479,7 +547,7 @@ const Home = () => {
             >
               {isEn ? (
                 <>
-                  I engineer software that{' '}
+                  Turning business problems{' '}
                   <span
                     style={{
                       display: 'inline-flex',
@@ -500,7 +568,7 @@ const Home = () => {
                     ◎
                   </span>
                   <br />
-                  scales your business fast.{' '}
+                  into clear specs & real systems.{' '}
                   <span
                     style={{
                       display: 'inline-flex',
@@ -517,7 +585,7 @@ const Home = () => {
                 </>
               ) : (
                 <>
-                  Mình kiến tạo phần mềm{' '}
+                  Chuyển hóa bài toán nghiệp vụ{' '}
                   <span
                     style={{
                       display: 'inline-flex',
@@ -538,7 +606,7 @@ const Home = () => {
                     ◎
                   </span>
                   <br />
-                  vận hành mượt & ra đơn thật.{' '}
+                  thành đặc tả rõ & sản phẩm thật.{' '}
                   <span
                     style={{
                       display: 'inline-flex',
@@ -557,29 +625,30 @@ const Home = () => {
             </h1>
 
             {/* Right Floating Circular Photo Sticker */}
-            <motion.div
-              whileHover={{ scale: 1.1, rotate: 6 }}
-              className="hidden md:block"
-              data-cursor={isEn ? 'TAR UMT Malaysia' : 'Trao đổi Quốc tế'}
-              style={{
-                width: '74px',
-                height: '74px',
-                borderRadius: '9999px',
-                border: '3px solid #EA580C',
-                boxShadow: '3px 3px 0px #18181B',
-                overflow: 'hidden',
-                flexShrink: 0,
-                backgroundColor: '#FFFFFF',
-                transform: `rotate(5deg) translate3d(${heroParallax.x * 16}px, ${8 + heroParallax.y * 12}px, 0)`,
-                transition: 'transform 0.22s ease-out',
-              }}
-            >
-              <img
-                src={MALAYSIA_PHOTO}
-                alt="Lê Trí Trung Activity"
-                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              />
-            </motion.div>
+            <ScrollParallaxFloat xRange={[0, 32]} yRange={[0, 24]} rotateRange={[5, 14]} className="hidden md:block">
+              <motion.div
+                whileHover={{ scale: 1.1, rotate: 6 }}
+                data-cursor={isEn ? 'TAR UMT Malaysia' : 'Trao đổi Quốc tế'}
+                style={{
+                  width: '78px',
+                  height: '78px',
+                  borderRadius: '9999px',
+                  border: '3px solid #EA580C',
+                  boxShadow: '4px 4px 0px #18181B',
+                  overflow: 'hidden',
+                  flexShrink: 0,
+                  backgroundColor: '#FFFFFF',
+                  transform: `rotate(5deg) translate3d(${heroParallax.x * 16}px, ${8 + heroParallax.y * 12}px, 0)`,
+                  transition: 'transform 0.22s ease-out',
+                }}
+              >
+                <img
+                  src={MALAYSIA_PHOTO}
+                  alt="Lê Trí Trung Activity"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                />
+              </motion.div>
+            </ScrollParallaxFloat>
           </motion.div>
 
           {/* Primary 3D Tactile Button Row (Magnetic Pull + Rounded Pill Geometry) */}
@@ -596,19 +665,19 @@ const Home = () => {
           >
             <MagneticWrap>
               <Link
-                to="/contact"
+                to="/resume"
                 className="btn-robin-dark"
-                data-cursor={isEn ? "Let's Talk" : 'Kết nối ngay'}
+                data-cursor={isEn ? 'CV & BA Drive' : 'CV & Kho SRS'}
               >
-                <span className="plus-box">+</span>
-                <span>{isEn ? 'CONTACT ME' : 'LIÊN HỆ TRỰC TIẾP'}</span>
+                <span className="plus-box">★</span>
+                <span>{isEn ? 'BA DOSSIER & CV' : 'HỒ SƠ BA & KHO SRS'}</span>
               </Link>
             </MagneticWrap>
 
             <MagneticWrap>
               <Link
-                to="/dich-vu"
-                data-cursor={isEn ? '3 Packages' : 'Xem 3 gói giá'}
+                to="/contact"
+                data-cursor={isEn ? "Let's Talk" : 'Kết nối ngay'}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -628,14 +697,14 @@ const Home = () => {
                 }}
               >
                 <FaRocket size={12} />
-                <span>{isEn ? 'WEB SERVICES & PRICING' : 'BÁO GIÁ WEBSITE & SAAS'}</span>
+                <span>{isEn ? 'CONTACT FOR BA ROLES' : 'LIÊN HỆ TUYỂN DỤNG BA'}</span>
               </Link>
             </MagneticWrap>
 
             <MagneticWrap>
               <a
                 href={personalInfo.cv}
-                download="Le_Tri_Trung_CV.pdf"
+                download="CV_LeTriTrung_BusinessAnalyst.pdf"
                 data-cursor="PDF CV"
                 style={{
                   display: 'inline-flex',
@@ -661,87 +730,106 @@ const Home = () => {
             </MagneticWrap>
           </motion.div>
 
-          {/* Quick Audience Ticket Stubs (Sculpted Rounded 20px Cards) */}
-          <motion.div
-            {...fadeUp(0.36)}
+          {/* Quick Audience Perforated Ticket Stubs (BA Recruiter-First) */}
+          <div
             style={{
               width: '100%',
               maxWidth: '100%',
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
-              gap: '14px',
+              gap: '18px',
               textAlign: 'left',
             }}
           >
             {[
               {
-                to: '/dich-vu',
-                tag: isEn ? 'FOR BUSINESS OWNERS' : 'CHỦ SHOP & DOANH NGHIỆP',
-                title: isEn ? 'Turnkey Website & VietQR 0đ' : 'Làm Web Bán Hàng & Cọc VietQR',
-                bg: '#FDE68A',
-                icon: <FaStore size={13} />,
-              },
-              {
-                to: '/achievements?tab=education&milestone=1',
+                to: '/resume',
                 tag: isEn ? 'FOR RECRUITERS & HR' : 'NHÀ TUYỂN DỤNG & HR',
-                title: isEn ? 'Technical BA & 42+ Certs' : 'Hồ Sơ Technical BA & 42+ Chứng Chỉ',
+                title: isEn ? 'IT BA CV · 370+ FRs & Google Drive SRS' : 'CV IT BA · Kho SRS 370+ FRs & BPMN',
                 bg: '#A7E8BD',
+                accent: '#18A96B',
+                fly: 'fan-left',
                 icon: <FaUserCheck size={13} />,
               },
               {
+                to: '/projects/26',
+                tag: isEn ? 'FLAGSHIP BA CASE STUDY' : 'CASE STUDY BA THỰC TẾ',
+                title: isEn ? 'Biensovip: 57 UCs, 4-State FSM & 2.7K TCs' : 'Biensovip: 57 UCs, 4-State FSM & MVP 30 Ngày',
+                bg: '#FDE68A',
+                accent: '#F5C242',
+                fly: 'scale-pop',
+                icon: <FaStore size={13} />,
+              },
+              {
                 to: '/projects/14',
-                tag: isEn ? 'FOR ENGINEERS' : 'KỸ SƯ & ĐỐI TÁC',
-                title: isEn ? 'BrandHub Microservices & AI' : 'Kiến Trúc Microservices & AI',
+                tag: isEn ? 'ENTERPRISE SRS & UAT' : 'ĐẶC TẢ SRS & UAT SAAS',
+                title: isEn ? 'BrandHub: 141 Atomic FRs, Figma & 2.5K UAT' : 'BrandHub: 141 FRs, Figma & 2.500+ Ca UAT',
                 bg: '#DBEAFE',
+                accent: '#2563EB',
+                fly: 'fan-right',
                 icon: <FaLaptopCode size={13} />,
               },
             ].map((item, idx) => (
-              <Link
-                key={idx}
-                to={item.to}
-                data-cursor={isEn ? 'Open ↗' : 'Mở xem ↗'}
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  gap: '10px',
-                  padding: '12px 16px',
-                  backgroundColor: 'var(--color-card-bg)',
-                  border: '1.5px solid var(--color-border-strong)',
-                  borderRadius: '20px',
-                  boxShadow: '3px 3px 0px #18181B',
-                  textDecoration: 'none',
-                  color: 'var(--color-ink)',
-                  transition: 'transform 0.18s ease',
-                }}
-                onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-3px)'}
-                onMouseLeave={e => e.currentTarget.style.transform = 'none'}
-              >
-                <div>
-                  <div style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '5px',
-                    padding: '3px 10px',
-                    borderRadius: '999px',
-                    backgroundColor: item.bg,
-                    color: '#18181B',
-                    border: '1px solid #18181B',
-                    fontFamily: 'var(--font-mono)',
-                    fontSize: '9.5px',
-                    fontWeight: 700,
-                    marginBottom: '5px',
-                  }}>
-                    {item.icon} {item.tag}
-                  </div>
-                  <div style={{ fontSize: '13.5px', fontWeight: 700, color: 'var(--color-ink)' }}>
-                    {item.title}
-                  </div>
-                </div>
-                <FaArrowRight size={11} style={{ flexShrink: 0 }} />
-              </Link>
+              <ScrollFlyIn key={idx} direction={item.fly} distance={58} delay={0.18 + idx * 0.08}>
+                <Tilt3DCard maxTilt={5}>
+                  <Link
+                    to={item.to}
+                    className="card-ticket-cutout"
+                    data-cursor={isEn ? 'Open ↗' : 'Mở xem ↗'}
+                    style={{
+                      '--ticket-bg': 'var(--color-card-bg)',
+                      '--ticket-accent': item.bg,
+                      '--ticket-notch-top': '52%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '10px',
+                      padding: '15px 22px',
+                      textDecoration: 'none',
+                      color: 'var(--color-ink)',
+                    }}
+                  >
+                    <div>
+                      <div style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '5px',
+                        padding: '3px 10px',
+                        borderRadius: '999px',
+                        backgroundColor: item.bg,
+                        color: '#18181B',
+                        border: '1.5px solid #18181B',
+                        fontFamily: 'var(--font-mono)',
+                        fontSize: '9.5px',
+                        fontWeight: 800,
+                        marginBottom: '6px',
+                      }}>
+                        {item.icon} {item.tag}
+                      </div>
+                      <div style={{ fontSize: '14px', fontWeight: 800, color: 'var(--color-ink)' }}>
+                        {item.title}
+                      </div>
+                    </div>
+                    <span
+                      style={{
+                        width: '30px',
+                        height: '30px',
+                        borderRadius: '999px',
+                        backgroundColor: '#18181B',
+                        color: '#FAF8F3',
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexShrink: 0,
+                      }}
+                    >
+                      <FaArrowRight size={11} />
+                    </span>
+                  </Link>
+                </Tilt3DCard>
+              </ScrollFlyIn>
             ))}
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -782,13 +870,15 @@ const Home = () => {
         </div>
 
         {/* Centered Boxed "what's up" Header */}
-        <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-          <span className="notebook-boxed-label">
-            {isEn ? "what's up" : 'câu chuyện của mình'}
-          </span>
-        </div>
+        <ScrollFlyIn direction="scale-pop" distance={42}>
+          <div style={{ textAlign: 'center', marginBottom: '32px' }}>
+            <span className="notebook-boxed-label" style={{ boxShadow: '3px 3px 0px #F5C242' }}>
+              ✦ {isEn ? "what's up" : 'câu chuyện của mình'}
+            </span>
+          </div>
+        </ScrollFlyIn>
 
-        {/* 3-Column Scrapbook Spread: Left Arch Dome Slideshow + Center Bio + Right Arch Dome Slideshow */}
+        {/* 3-Column Scrapbook Spread: Left Arch Dome Slideshow + Center Die-Cut Dossier + Right Arch Dome Slideshow */}
         <div
           className="grid-3col"
           style={{
@@ -801,121 +891,325 @@ const Home = () => {
             margin: '0 auto 30px',
           }}
         >
-          {/* Left Sculpted Arch Dome Frame with Real Portrait & Stage Photos */}
-          <div style={{ display: 'flex', justifyContent: 'center' }}>
-            <div
-              className="arch-photo-frame"
-              style={{
-                width: '245px',
-                transform: 'rotate(-2deg)',
-              }}
-            >
-              <div className="washi-tape-tl" />
-              <div className="washi-tape-tr" />
-              <div className="arch-photo-inner" style={{ aspectRatio: '4/4.6' }}>
-                <KenBurnsSlides
-                  images={[NewAvatar, HACKATHON_PHOTO, MC_STAGE_PHOTO]}
-                  alt="Lê Trí Trung Real Moments"
-                  aspectRatio="4/4.6"
-                  borderRadius="999px 999px 18px 18px"
-                  intervalMs={3600}
-                  cursorLabel={isEn ? 'Real Photo' : 'Ảnh thật'}
-                />
-              </div>
-              <div className="polaroid-caption">2026 • Đà Nẵng & Hackathon</div>
-            </div>
-          </div>
-
-          {/* Center Handwritten Notebook Bio Paragraph + Stamp Tags */}
-          <div style={{ textAlign: 'center', padding: '0 8px' }}>
-            <p
-              style={{
-                fontFamily: 'var(--font-hand)',
-                fontSize: 'clamp(22px, 2.5vw, 27px)',
-                fontWeight: 600,
-                lineHeight: 1.48,
-                color: 'var(--color-ink)',
-                margin: '0 0 24px 0',
-              }}
-            >
-              {isEn ? (
-                <>
-                  I'm a Tech Lead & Technical BA running a 5-engineer studio in Da Nang. I love turning messy business workflows into clear specs and fast software. ✨ I care about sub-8ms database queries, edge cases everyone forgets, and shipping products that bring in real revenue. 🎨
-                </>
-              ) : (
-                <>
-                  Mình là Tech Lead & Technical BA dẫn dắt đội ngũ 5 anh em kỹ sư FPT tại Đà Nẵng. Mình thích việc gỡ rối những quy trình nghiệp vụ phức tạp thành hệ thống gọn gàng, dễ dùng. ✨ Mình chăm chút từng truy vấn dưới 8ms, xử lý kỹ các tình huống biên (edge-case) và bàn giao những sản phẩm thực sự mang lại doanh thu. 🎨
-                </>
-              )}
-            </p>
-
-            {/* Perforated Postage-Stamp / Pill Skill Badges */}
-            <div
-              style={{
-                display: 'flex',
-                flexWrap: 'wrap',
-                justifyContent: 'center',
-                gap: '12px',
-              }}
-            >
-              {STAMP_SKILLS.map((st, idx) => (
-                <div
-                  key={idx}
-                  className="postage-stamp-tag"
-                  style={{
-                    backgroundColor: st.bg,
-                    color: st.color,
-                  }}
-                >
-                  <span className="postage-stamp-label">
-                    {isEn ? st.labelEn : st.labelVi}
-                  </span>
-                  <span className="postage-stamp-stub" aria-hidden="true">
-                    {st.icon}
-                  </span>
+          {/* Left Sculpted Arch Dome Frame flying out from Left with Scroll Parallax */}
+          <ScrollFlyIn direction="fan-left" distance={88}>
+            <ScrollParallaxFloat yRange={[22, -22]} rotateRange={[-4, 1.5]}>
+              <Tilt3DCard maxTilt={6}>
+                <div style={{ display: 'flex', justifyContent: 'center' }}>
+                  <div
+                    className="arch-photo-frame"
+                    style={{
+                      width: '245px',
+                      transform: 'rotate(-2deg)',
+                    }}
+                  >
+                    <div className="washi-tape-tl" />
+                    <div className="washi-tape-tr" />
+                    <div className="arch-photo-inner" style={{ aspectRatio: '4/4.6' }}>
+                      <KenBurnsSlides
+                        images={[NewAvatar, HACKATHON_PHOTO, MC_STAGE_PHOTO]}
+                        alt="Lê Trí Trung Real Moments"
+                        aspectRatio="4/4.6"
+                        borderRadius="999px 999px 18px 18px"
+                        intervalMs={3600}
+                        cursorLabel={isEn ? 'Real Photo' : 'Ảnh thật'}
+                      />
+                    </div>
+                    <div className="polaroid-caption">2026 • Đà Nẵng & Hackathon</div>
+                  </div>
                 </div>
-              ))}
-            </div>
-          </div>
+              </Tilt3DCard>
+            </ScrollParallaxFloat>
+          </ScrollFlyIn>
 
-          {/* Right Sculpted Arch Dome Frame with Malaysia & FPT Photos */}
-          <div style={{ display: 'flex', justifyContent: 'center' }}>
+          {/* Center Sculpted Perforated Ticket Dossier Card + Stamp Tags */}
+          <ScrollFlyIn direction="scale-pop" distance={54} delay={0.08}>
             <div
-              className="arch-photo-frame"
+              className="card-ticket-cutout"
               style={{
-                width: '245px',
-                transform: 'rotate(2deg)',
+                '--ticket-bg': 'var(--color-card-bg)',
+                '--ticket-accent': '#F5C242',
+                '--ticket-notch-top': '62%',
+                textAlign: 'center',
+                padding: '28px 26px 24px',
               }}
             >
-              <div className="washi-tape-tl" />
-              <div className="washi-tape-tr" />
-              <div className="arch-photo-inner" style={{ aspectRatio: '4/4.6' }}>
-                <KenBurnsSlides
-                  images={[FPT_PHOTO, MALAYSIA_PHOTO, "/docs/images/biensovip_home_real.png"]}
-                  alt="FPT University & Global Exchange"
-                  aspectRatio="4/4.6"
-                  borderRadius="999px 999px 18px 18px"
-                  intervalMs={4100}
-                  cursorLabel={isEn ? 'Next Memory' : 'Đổi ảnh'}
-                />
-              </div>
-              <div className="polaroid-caption">
-                {isEn ? 'FPT Uni & Malaysia Exchange' : 'FPT Uni & Giao lưu Malaysia'}
+              <span
+                className="washi-tape"
+                style={{
+                  top: '-10px',
+                  left: '50%',
+                  transform: 'translateX(-50%) rotate(-1.5deg)',
+                  backgroundColor: '#A7E8BD',
+                }}
+              />
+              <p
+                style={{
+                  fontFamily: 'var(--font-hand)',
+                  fontSize: 'clamp(22px, 2.4vw, 26px)',
+                  fontWeight: 600,
+                  lineHeight: 1.48,
+                  color: 'var(--color-ink)',
+                  margin: '0 0 18px 0',
+                }}
+              >
+                {isEn ? (
+                  <>
+                    I'm an IT Business Analyst with a Software Engineering degree (FPT University, GPA 3.4/4.0). ✨ I interview stakeholders, model BPMN 2.0 & 4-state FSM workflows, author atomic BRD/SRS specs, query SQL databases, and lead UAT so dev teams ship the right product on time.
+                  </>
+                ) : (
+                  <>
+                    Mình là IT Business Analyst xuất thân từ chuyên ngành Kỹ thuật Phần mềm (ĐH FPT, GPA 3.4/4.0). ✨ Mình trực tiếp khảo sát stakeholder, vẽ luồng BPMN 2.0 & 4-state FSM, viết đặc tả BRD/SRS nguyên tử, truy vấn SQL và chủ trì UAT để đội ngũ phát triển bàn giao đúng sản phẩm khách hàng cần.
+                  </>
+                )}
+              </p>
+
+              <div className="ticket-tear-divider" />
+
+              {/* Perforated Postage-Stamp / Pill Skill Badges */}
+              <div
+                style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  justifyContent: 'center',
+                  gap: '12px',
+                  marginTop: '14px',
+                }}
+              >
+                {STAMP_SKILLS.map((st, idx) => (
+                  <div
+                    key={idx}
+                    className="postage-stamp-tag"
+                    style={{
+                      backgroundColor: st.bg,
+                      color: st.color,
+                    }}
+                  >
+                    <span className="postage-stamp-label">
+                      {isEn ? st.labelEn : st.labelVi}
+                    </span>
+                    <span className="postage-stamp-stub" aria-hidden="true">
+                      {st.icon}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
-          </div>
+          </ScrollFlyIn>
+
+          {/* Right Sculpted Arch Dome Frame flying out from Right with Scroll Parallax */}
+          <ScrollFlyIn direction="fan-right" distance={88} delay={0.14}>
+            <ScrollParallaxFloat yRange={[-18, 24]} rotateRange={[4, -1.5]}>
+              <Tilt3DCard maxTilt={6}>
+                <div style={{ display: 'flex', justifyContent: 'center' }}>
+                  <div
+                    className="arch-photo-frame"
+                    style={{
+                      width: '245px',
+                      transform: 'rotate(2deg)',
+                    }}
+                  >
+                    <div className="washi-tape-tl" />
+                    <div className="washi-tape-tr" />
+                    <div className="arch-photo-inner" style={{ aspectRatio: '4/4.6' }}>
+                      <KenBurnsSlides
+                        images={[FPT_PHOTO, MALAYSIA_PHOTO, "/docs/images/biensovip_home_real.png"]}
+                        alt="FPT University & Global Exchange"
+                        aspectRatio="4/4.6"
+                        borderRadius="999px 999px 18px 18px"
+                        intervalMs={4100}
+                        cursorLabel={isEn ? 'Next Memory' : 'Đổi ảnh'}
+                      />
+                    </div>
+                    <div className="polaroid-caption">
+                      {isEn ? 'FPT Uni & Malaysia Exchange' : 'FPT Uni & Giao lưu Malaysia'}
+                    </div>
+                  </div>
+                </div>
+              </Tilt3DCard>
+            </ScrollParallaxFloat>
+          </ScrollFlyIn>
         </div>
 
         {/* Asymmetric Rounded Pill Callout Bar (giaimamanhai .decode-callout inspired) */}
-        <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto' }}>
-          <div className="pill-callout-right">
-            <span style={{ fontSize: '14px', fontWeight: 600, lineHeight: 1.5 }}>
-              {isEn
-                ? '💡 Every system on this site is backed by live production URLs, Karl Wiegers atomic SRS specs, and automated E2E test suites.'
-                : '💡 Mọi dự án trên trang đều đi kèm link vận hành thực tế, tài liệu đặc tả SRS chuẩn Karl Wiegers và bộ kiểm thử E2E tự động.'}
+        <ScrollFlyIn direction="right" distance={64}>
+          <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto' }}>
+            <div className="pill-callout-right">
+              <span style={{ fontSize: '14px', fontWeight: 600, lineHeight: 1.5 }}>
+                {isEn
+                  ? '💡 Every case study includes verified Karl Wiegers SRS documents, BPMN/UML/FSM models, SQL schemas, and UAT test suites.'
+                  : '💡 Mỗi dự án đều đi kèm hồ sơ đặc tả SRS chuẩn Karl Wiegers, sơ đồ quy trình BPMN/UML/FSM, thiết kế CSDL SQL và bộ kịch bản kiểm thử UAT.'}
+              </span>
+            </div>
+          </div>
+        </ScrollFlyIn>
+      </section>
+
+      {/* ============================================================
+          2B. SCROLL-SCRUBBED HORIZONTAL PRODUCTION FILMSTRIP
+          (Glides horizontally left/right as the user scrolls vertically down!)
+         ============================================================ */}
+      <section style={{ paddingBottom: '68px' }}>
+        <ScrollFlyIn direction="left" distance={56}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'flex-end',
+              justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: '12px',
+              marginBottom: '22px',
+            }}
+          >
+            <div>
+              <span className="notebook-boxed-label" style={{ marginBottom: '10px', boxShadow: '2px 2px 0px #A7E8BD' }}>
+                🎞 {isEn ? 'SCROLL-DRIVEN BA CASE REEL' : 'CUỘN PHIM CASE STUDY NGHIỆP VỤ BA'}
+              </span>
+              <h2
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: 'clamp(24px, 3.3vw, 36px)',
+                  fontWeight: 800,
+                  lineHeight: 1.15,
+                  color: 'var(--color-ink)',
+                  margin: '6px 0 0 0',
+                  letterSpacing: '-0.02em',
+                }}
+              >
+                {isEn
+                  ? 'Scroll Down to Glide Across 6 Business Analysis Case Studies'
+                  : 'Lướt Xuống Để Xem Nhanh 6 Hồ Sơ Phân Tích Nghiệp Vụ Thực Chiến'}
+              </h2>
+            </div>
+            <span className="badge-keycap-3d" style={{ '--keycap-bg': '#F5C242' }}>
+              ⇄ {isEn ? 'LINKED TO MOUSE SCROLL' : 'CHUYỂN ĐỘNG NGANG THEO CUỘN CHUỘT'}
             </span>
           </div>
-        </div>
+        </ScrollFlyIn>
+
+        <ScrollHorizontalLane
+          fromX="2%"
+          toX="-30%"
+          style={{ padding: '12px 4px 20px' }}
+          trackStyle={{
+            display: 'flex',
+            gap: '22px',
+            width: 'max-content',
+          }}
+        >
+          {HORIZONTAL_FILMSTRIP_ITEMS.map((reel, idx) => (
+            <Link
+              key={reel.code}
+              to={reel.to}
+              className="filmstrip-showcase-card"
+              data-cursor={isEn ? 'Inspect Reel ↗' : 'Xem dự án ↗'}
+              style={{
+                '--film-accent': reel.accent,
+                textDecoration: 'none',
+                color: '#18181B',
+              }}
+            >
+              {/* Top Filmstrip Sprocket Header */}
+              <div className="filmstrip-sprocket-bar">
+                <span>{reel.code}</span>
+                <div className="filmstrip-sprocket-holes" aria-hidden="true">
+                  <span />
+                  <span />
+                  <span />
+                  <span />
+                </div>
+                <span style={{ color: reel.accent }}>● LIVE</span>
+              </div>
+
+              {/* Screenshot Preview */}
+              <div
+                style={{
+                  position: 'relative',
+                  aspectRatio: '16/9.5',
+                  overflow: 'hidden',
+                  borderBottom: '2px solid #18181B',
+                  backgroundColor: '#18181B',
+                }}
+              >
+                <img
+                  src={reel.img}
+                  alt={isEn ? reel.titleEn : reel.titleVi}
+                  loading="lazy"
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    display: 'block',
+                  }}
+                />
+                <span
+                  style={{
+                    position: 'absolute',
+                    bottom: '10px',
+                    left: '10px',
+                    padding: '3px 10px',
+                    borderRadius: '999px',
+                    backgroundColor: reel.accent,
+                    color: '#18181B',
+                    border: '1.5px solid #18181B',
+                    boxShadow: '2px 2px 0px #18181B',
+                    fontFamily: 'var(--font-mono)',
+                    fontSize: '10px',
+                    fontWeight: 800,
+                  }}
+                >
+                  {reel.badge}
+                </span>
+              </div>
+
+              {/* Card Body */}
+              <div style={{ padding: '18px 20px 20px', display: 'flex', flexDirection: 'column', gap: '6px', flex: 1 }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                  <h3
+                    style={{
+                      fontFamily: 'var(--font-heading)',
+                      fontSize: '17px',
+                      fontWeight: 800,
+                      color: '#18181B',
+                      margin: 0,
+                      lineHeight: 1.3,
+                    }}
+                  >
+                    {isEn ? reel.titleEn : reel.titleVi}
+                  </h3>
+                  <span
+                    style={{
+                      width: '26px',
+                      height: '26px',
+                      borderRadius: '8px',
+                      backgroundColor: '#18181B',
+                      color: '#FAF8F3',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      fontFamily: 'var(--font-mono)',
+                      fontSize: '11px',
+                      fontWeight: 800,
+                      flexShrink: 0,
+                    }}
+                  >
+                    0{idx + 1}
+                  </span>
+                </div>
+                <p
+                  style={{
+                    fontSize: '13px',
+                    lineHeight: 1.5,
+                    color: '#3F3F46',
+                    margin: 0,
+                  }}
+                >
+                  {isEn ? reel.descEn : reel.descVi}
+                </p>
+              </div>
+            </Link>
+          ))}
+        </ScrollHorizontalLane>
       </section>
 
       {/* ============================================================
@@ -924,223 +1218,55 @@ const Home = () => {
       <section style={{ paddingBottom: '68px' }}>
         <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto' }}>
           {/* Folder Top Tabs Row (• PROJECT 01 | • PROJECT 02 | • PROJECT 03 | • PROJECT 04) */}
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'flex-end',
-              gap: '4px',
-              flexWrap: 'wrap',
-              paddingLeft: '4px',
-            }}
-          >
-            {FLAGSHIP_FOLDERS.map((folder, idx) => {
-              const isSelected = idx === activeFolderIndex;
-              return (
-                <button
-                  key={folder.num}
-                  onClick={() => setActiveFolderIndex(idx)}
-                  className="folder-tab-trigger"
-                  data-cursor={`Project ${folder.num}`}
-                  style={{
-                    backgroundColor: isSelected ? '#2563EB' : '#18181B',
-                    color: '#FFFFFF',
-                    height: isSelected ? '42px' : '38px',
-                    zIndex: isSelected ? 5 : 2,
-                  }}
-                >
-                  <span style={{ opacity: 0.8 }}>•</span>
-                  <span>PROJECT {folder.num}</span>
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Primary Dark Charcoal Folder Body */}
-          <motion.div
-            key={activeFolder.id}
-            initial={{ opacity: 0.9, y: 6 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.28 }}
-            style={{
-              backgroundColor: '#18181B',
-              color: '#FFFFFF',
-              borderRadius: '0 28px 28px 28px',
-              border: '2px solid #18181B',
-              padding: 'clamp(28px, 4vw, 48px) clamp(20px, 4vw, 44px) clamp(56px, 6vw, 76px)',
-              position: 'relative',
-              zIndex: 3,
-              boxShadow: '0 14px 36px rgba(0, 0, 0, 0.24)',
-            }}
-          >
+          <ScrollFlyIn direction="left" distance={64}>
             <div
               style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
-                gap: '32px',
-                alignItems: 'center',
+                display: 'flex',
+                alignItems: 'flex-end',
+                gap: '4px',
+                flexWrap: 'wrap',
+                paddingLeft: '4px',
               }}
             >
-              {/* Left Column: Date, Title, Description, KPIs, View Project Link */}
-              <div>
-                <div
-                  style={{
-                    fontFamily: 'var(--font-mono)',
-                    fontSize: '11.5px',
-                    fontWeight: 700,
-                    letterSpacing: '0.08em',
-                    color: '#D4D4D8',
-                    marginBottom: '12px',
-                  }}
-                >
-                  • {activeFolder.date}
-                </div>
-
-                <h2
-                  style={{
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: 'clamp(30px, 4.2vw, 46px)',
-                    fontWeight: 800,
-                    color: '#FFFFFF',
-                    margin: '0 0 12px 0',
-                    letterSpacing: '-0.02em',
-                  }}
-                >
-                  {activeFolder.title}
-                </h2>
-
-                <p
-                  style={{
-                    fontSize: '15px',
-                    lineHeight: 1.6,
-                    color: '#A1A1AA',
-                    margin: '0 0 20px 0',
-                    maxWidth: '580px',
-                  }}
-                >
-                  {isEn ? activeFolder.subtitleEn : activeFolder.subtitleVi}
-                </p>
-
-                {/* Mini Metric Pills */}
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '24px' }}>
-                  {activeFolder.metrics.map((m, i) => (
-                    <span
-                      key={i}
-                      style={{
-                        padding: '4px 12px',
-                        borderRadius: '999px',
-                        backgroundColor: 'rgba(255,255,255,0.1)',
-                        border: '1px solid rgba(255,255,255,0.22)',
-                        fontFamily: 'var(--font-mono)',
-                        fontSize: '11px',
-                        fontWeight: 600,
-                        color: '#F5C242',
-                      }}
-                    >
-                      {m}
-                    </span>
-                  ))}
-                </div>
-
-                <div style={{ display: 'flex', alignItems: 'center', gap: '20px', flexWrap: 'wrap' }}>
-                  <Link
-                    to={`/projects/${activeFolder.id}`}
-                    data-cursor={isEn ? 'Case Study' : 'Xem hồ sơ'}
+              {FLAGSHIP_FOLDERS.map((folder, idx) => {
+                const isSelected = idx === activeFolderIndex;
+                return (
+                  <button
+                    key={folder.num}
+                    onClick={() => setActiveFolderIndex(idx)}
+                    className="folder-tab-trigger"
+                    data-cursor={`Project ${folder.num}`}
                     style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '8px',
-                      fontFamily: 'var(--font-mono)',
-                      fontSize: '12px',
-                      fontWeight: 700,
-                      letterSpacing: '0.08em',
-                      textTransform: 'uppercase',
+                      backgroundColor: isSelected ? '#2563EB' : '#18181B',
                       color: '#FFFFFF',
-                      textDecoration: 'none',
-                      paddingBottom: '4px',
-                      borderBottom: '2px solid #FFFFFF',
+                      height: isSelected ? '42px' : '38px',
+                      zIndex: isSelected ? 5 : 2,
                     }}
                   >
-                    <span>{isEn ? 'VIEW PROJECT' : 'XEM CHI TIẾT DỰ ÁN'}</span>
-                    <span>↗</span>
-                  </Link>
-
-                  {activeFolder.liveUrl && (
-                    <a
-                      href={activeFolder.liveUrl}
-                      target={activeFolder.liveUrl.startsWith('http') ? '_blank' : undefined}
-                      rel="noopener noreferrer"
-                      data-cursor="Live Production"
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: '6px',
-                        fontFamily: 'var(--font-mono)',
-                        fontSize: '11.5px',
-                        fontWeight: 700,
-                        color: '#F5C242',
-                        textDecoration: 'none',
-                      }}
-                    >
-                      <span>{isEn ? 'LIVE DEMO' : 'TRẢI NGHIỆM THẬT'}</span>
-                      <FaExternalLinkAlt size={10} />
-                    </a>
-                  )}
-                </div>
-              </div>
-
-              {/* Right Column: Multi-Image Ken-Burns Slideshow of Real Production Screenshots */}
-              <div style={{ position: 'relative', padding: '6px' }}>
-                <div
-                  style={{
-                    backgroundColor: '#1F2937',
-                    border: '3px solid #FFFFFF',
-                    borderRadius: '20px',
-                    overflow: 'hidden',
-                    position: 'relative',
-                    boxShadow: '0 14px 30px rgba(0, 0, 0, 0.45)',
-                  }}
-                >
-                  <div className="washi-tape-grey-tl" />
-                  <div className="washi-tape-grey-tr" />
-                  <KenBurnsSlides
-                    images={activeFolder.slides || [activeFolder.shot1, activeFolder.shot2]}
-                    alt={activeFolder.title}
-                    aspectRatio="16/10"
-                    borderRadius="17px"
-                    intervalMs={3500}
-                    cursorLabel={isEn ? 'Next Screen' : 'Xem màn hình'}
-                  />
-                </div>
-              </div>
+                    <span style={{ opacity: 0.8 }}>•</span>
+                    <span>PROJECT {folder.num}</span>
+                  </button>
+                );
+              })}
             </div>
-          </motion.div>
+          </ScrollFlyIn>
 
-          {/* Overlapping Second Mustard Yellow Folder Underneath (Robin "• PROJECT 03 / Forge" style) */}
-          <div style={{ position: 'relative', marginTop: '-34px', zIndex: 4 }}>
-            {/* Centered Mustard Folder Tab */}
-            <div style={{ display: 'flex', justifyContent: 'center' }}>
-              <div
-                className="folder-tab-trigger folder-tab-center"
-                style={{
-                  backgroundColor: '#F5C242',
-                  color: '#18181B',
-                  height: '38px',
-                }}
-              >
-                <span>•</span>
-                <span>{isEn ? 'FEATURED SAAS • THE MC HUB' : 'DỰ ÁN TIÊU BIỂU • THE MC HUB'}</span>
-              </div>
-            </div>
-
-            {/* Mustard Folder Body */}
-            <div
+          {/* Primary Dark Charcoal Folder Body */}
+          <ScrollFlyIn direction="left" distance={74} delay={0.05}>
+            <motion.div
+              key={activeFolder.id}
+              initial={{ opacity: 0.9, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.28 }}
               style={{
-                backgroundColor: '#F5C242',
-                color: '#18181B',
-                borderRadius: '28px',
+                backgroundColor: '#18181B',
+                color: '#FFFFFF',
+                borderRadius: '0 28px 28px 28px',
                 border: '2px solid #18181B',
-                padding: 'clamp(28px, 4vw, 44px)',
-                boxShadow: '0 14px 34px rgba(24, 24, 27, 0.18)',
+                padding: 'clamp(28px, 4vw, 48px) clamp(20px, 4vw, 44px) clamp(56px, 6vw, 76px)',
+                position: 'relative',
+                zIndex: 3,
+                boxShadow: '8px 8px 0px #2563EB, 0 14px 36px rgba(0, 0, 0, 0.24)',
               }}
             >
               <div
@@ -1151,6 +1277,7 @@ const Home = () => {
                   alignItems: 'center',
                 }}
               >
+                {/* Left Column: Date, Title, Description, KPIs, View Project Link */}
                 <div>
                   <div
                     style={{
@@ -1158,42 +1285,63 @@ const Home = () => {
                       fontSize: '11.5px',
                       fontWeight: 700,
                       letterSpacing: '0.08em',
-                      color: '#18181B',
-                      marginBottom: '10px',
+                      color: '#D4D4D8',
+                      marginBottom: '12px',
                     }}
                   >
-                    • {secondaryFolder.date}
+                    • {activeFolder.date}
                   </div>
 
-                  <h3
+                  <h2
                     style={{
                       fontFamily: 'var(--font-heading)',
-                      fontSize: 'clamp(28px, 3.8vw, 42px)',
+                      fontSize: 'clamp(30px, 4.2vw, 46px)',
                       fontWeight: 800,
-                      color: '#18181B',
+                      color: '#FFFFFF',
                       margin: '0 0 12px 0',
                       letterSpacing: '-0.02em',
                     }}
                   >
-                    {secondaryFolder.title}
-                  </h3>
+                    {activeFolder.title}
+                  </h2>
 
                   <p
                     style={{
                       fontSize: '15px',
                       lineHeight: 1.6,
-                      color: '#27272A',
-                      margin: '0 0 22px 0',
+                      color: '#A1A1AA',
+                      margin: '0 0 20px 0',
                       maxWidth: '580px',
                     }}
                   >
-                    {isEn ? secondaryFolder.subtitleEn : secondaryFolder.subtitleVi}
+                    {isEn ? activeFolder.subtitleEn : activeFolder.subtitleVi}
                   </p>
+
+                  {/* Mini Metric Pills */}
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '24px' }}>
+                    {activeFolder.metrics.map((m, i) => (
+                      <span
+                        key={i}
+                        style={{
+                          padding: '4px 12px',
+                          borderRadius: '999px',
+                          backgroundColor: 'rgba(255,255,255,0.1)',
+                          border: '1px solid rgba(255,255,255,0.22)',
+                          fontFamily: 'var(--font-mono)',
+                          fontSize: '11px',
+                          fontWeight: 600,
+                          color: '#F5C242',
+                        }}
+                      >
+                        {m}
+                      </span>
+                    ))}
+                  </div>
 
                   <div style={{ display: 'flex', alignItems: 'center', gap: '20px', flexWrap: 'wrap' }}>
                     <Link
-                      to={`/projects/${secondaryFolder.id}`}
-                      data-cursor="The MC Hub"
+                      to={`/projects/${activeFolder.id}`}
+                      data-cursor={isEn ? 'Case Study' : 'Xem hồ sơ'}
                       style={{
                         display: 'inline-flex',
                         alignItems: 'center',
@@ -1203,98 +1351,142 @@ const Home = () => {
                         fontWeight: 700,
                         letterSpacing: '0.08em',
                         textTransform: 'uppercase',
-                        color: '#18181B',
+                        color: '#FFFFFF',
                         textDecoration: 'none',
                         paddingBottom: '4px',
-                        borderBottom: '2px solid #18181B',
+                        borderBottom: '2px solid #FFFFFF',
                       }}
                     >
                       <span>{isEn ? 'VIEW PROJECT' : 'XEM CHI TIẾT DỰ ÁN'}</span>
                       <span>↗</span>
                     </Link>
 
+                    {activeFolder.liveUrl && (
+                      <a
+                        href={activeFolder.liveUrl}
+                        target={activeFolder.liveUrl.startsWith('http') ? '_blank' : undefined}
+                        rel="noopener noreferrer"
+                        data-cursor="Live Production"
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '6px',
+                          fontFamily: 'var(--font-mono)',
+                          fontSize: '11.5px',
+                          fontWeight: 700,
+                          color: '#F5C242',
+                          textDecoration: 'none',
+                        }}
+                      >
+                        <span>{isEn ? 'LIVE DEMO' : 'TRẢI NGHIỆM THẬT'}</span>
+                        <FaExternalLinkAlt size={10} />
+                      </a>
+                    )}
+
                     <Link
                       to="/projects"
-                      data-cursor={isEn ? 'All 25+ Projects' : 'Tất cả dự án'}
+                      data-cursor={isEn ? 'All 10 Systems' : 'Tất cả 10 hệ thống'}
                       style={{
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: '6px',
                         padding: '8px 16px',
                         borderRadius: '999px',
-                        backgroundColor: '#18181B',
-                        color: '#FFFFFF',
+                        backgroundColor: '#F5C242',
+                        color: '#18181B',
                         fontFamily: 'var(--font-mono)',
                         fontSize: '11px',
-                        fontWeight: 700,
+                        fontWeight: 800,
                         textDecoration: 'none',
                       }}
                     >
-                      <span>{isEn ? 'ALL 25+ PROJECTS →' : 'XEM TẤT CẢ 25+ DỰ ÁN →'}</span>
+                      <span>{isEn ? 'ALL 10 CURATED SYSTEMS →' : 'XEM TẤT CẢ 10 HỆ THỐNG →'}</span>
                     </Link>
                   </div>
                 </div>
 
-                {/* Taped Ken-Burns Slideshow on Mustard Folder */}
+                {/* Right Column: Multi-Image Ken-Burns Slideshow of Real Production Screenshots */}
                 <div style={{ position: 'relative', padding: '6px' }}>
                   <div
                     style={{
-                      backgroundColor: '#FFFFFF',
+                      backgroundColor: '#1F2937',
                       border: '3px solid #FFFFFF',
                       borderRadius: '20px',
                       overflow: 'hidden',
                       position: 'relative',
-                      boxShadow: '0 12px 26px rgba(0, 0, 0, 0.2)',
+                      boxShadow: '0 14px 30px rgba(0, 0, 0, 0.45)',
                     }}
                   >
                     <div className="washi-tape-grey-tl" />
                     <div className="washi-tape-grey-tr" />
                     <KenBurnsSlides
-                      images={secondaryFolder.slides || [secondaryFolder.shot1, secondaryFolder.shot2]}
-                      alt={secondaryFolder.title}
+                      images={activeFolder.slides || [activeFolder.shot1, activeFolder.shot2]}
+                      alt={activeFolder.title}
                       aspectRatio="16/10"
                       borderRadius="17px"
-                      intervalMs={3900}
-                      cursorLabel={isEn ? 'Slide Photo' : 'Đổi màn hình'}
+                      intervalMs={3500}
+                      cursorLabel={isEn ? 'Next Screen' : 'Xem màn hình'}
                     />
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
+            </motion.div>
+          </ScrollFlyIn>
         </div>
       </section>
 
       {/* ============================================================
-          4. TECH MARQUEE TAPE STRIP (PILL ROUNDED)
+          4. CROSSED DUAL-DIRECTION KINETIC TECH RIBBONS (SCROLL + MARQUEE)
          ============================================================ */}
-      <div
-        className="marquee-strip"
-        style={{
-          width: '100%',
-          backgroundColor: '#18181B',
-          border: '2px solid #18181B',
-          borderRadius: '999px',
-          color: '#FFFFFF',
-          height: '44px',
-          overflow: 'hidden',
-          display: 'flex',
-          alignItems: 'center',
-          marginBottom: '68px',
-          boxShadow: '4px 4px 0px #F5C242',
-        }}
-      >
-        <div
-          className="marquee-track"
-          style={{
+      <div className="kinetic-ribbons-stage" style={{ marginBottom: '68px' }}>
+        {/* Ribbon 1: Charcoal Band Tilted -1.1deg */}
+        <div className="kinetic-ribbon-band is-primary" style={{ borderRadius: '14px' }}>
+          <div
+            className="marquee-track"
+            style={{
+              display: 'flex',
+              gap: '32px',
+              width: 'max-content',
+              whiteSpace: 'nowrap',
+              animation: 'marqueeContinuous 24s linear infinite',
+            }}
+          >
+            {[...TECH_MARQUEE, ...TECH_MARQUEE].map((tech, i) => (
+              <span
+                key={i}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  fontFamily: 'var(--font-mono)',
+                  fontSize: '12px',
+                  fontWeight: 800,
+                  letterSpacing: '0.06em',
+                  textTransform: 'uppercase',
+                  color: '#FFFFFF',
+                }}
+              >
+                <span style={{ color: '#F5C242' }}>★</span>
+                {tech}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* Ribbon 2: Mustard Yellow Band Tilted +1.1deg Moving in Opposite Scroll Lane */}
+        <ScrollHorizontalLane
+          fromX="-16%"
+          toX="4%"
+          className="kinetic-ribbon-band is-secondary"
+          style={{ borderRadius: '14px' }}
+          trackStyle={{
             display: 'flex',
-            gap: '32px',
+            gap: '28px',
             width: 'max-content',
             whiteSpace: 'nowrap',
-            animation: 'marqueeContinuous 26s linear infinite',
           }}
         >
-          {[...TECH_MARQUEE, ...TECH_MARQUEE].map((tech, i) => (
+          {[...TECH_MARQUEE_REVERSE, ...TECH_MARQUEE_REVERSE].map((item, i) => (
             <span
               key={i}
               style={{
@@ -1302,18 +1494,26 @@ const Home = () => {
                 alignItems: 'center',
                 gap: '8px',
                 fontFamily: 'var(--font-mono)',
-                fontSize: '12px',
-                fontWeight: 700,
+                fontSize: '11.5px',
+                fontWeight: 800,
                 letterSpacing: '0.06em',
                 textTransform: 'uppercase',
-                color: '#FFFFFF',
+                color: '#18181B',
               }}
             >
-              <span style={{ color: '#F5C242' }}>★</span>
-              {tech}
+              <span
+                style={{
+                  display: 'inline-block',
+                  width: '7px',
+                  height: '7px',
+                  borderRadius: '999px',
+                  backgroundColor: '#18181B',
+                }}
+              />
+              {item}
             </span>
           ))}
-        </div>
+        </ScrollHorizontalLane>
       </div>
 
       {/* ============================================================
@@ -1323,27 +1523,29 @@ const Home = () => {
       <InteractiveDecodeShowcase isEn={isEn} />
 
       {/* ============================================================
-          5. VERIFIED NUMBERS — POSTAGE STAMP COUNTER CARDS
+          5. VERIFIED NUMBERS — DIE-CUT PERFORATED TICKET COUNTER CARDS
          ============================================================ */}
-      <section style={{ paddingBottom: '64px' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px', flexWrap: 'wrap', gap: '8px' }}>
-          <span className="notebook-boxed-label">
-            ★ {t('home.statsByNumbers')}
-          </span>
-          <span style={{ fontFamily: 'var(--font-hand)', fontSize: '20px', fontWeight: 700, color: 'var(--color-ink-soft)' }}>
-            {isEn ? 'click any stamp to inspect proof ↗' : 'bấm vào từng tem để xem minh chứng ↗'}
-          </span>
-        </div>
+      <section style={{ paddingBottom: '68px' }}>
+        <ScrollFlyIn direction="left" distance={56}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '22px', flexWrap: 'wrap', gap: '8px' }}>
+            <span className="notebook-boxed-label" style={{ boxShadow: '2px 2px 0px #F5C242' }}>
+              ★ {t('home.statsByNumbers')}
+            </span>
+            <span style={{ fontFamily: 'var(--font-hand)', fontSize: '20px', fontWeight: 700, color: 'var(--color-ink-soft)' }}>
+              {isEn ? 'click any ticket to inspect proof ↗' : 'bấm vào từng vé để xem minh chứng ↗'}
+            </span>
+          </div>
+        </ScrollFlyIn>
 
         <div
           className="stats-grid"
-          style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '16px' }}
+          style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '20px' }}
         >
           {[
-            { value: 25, suffix: '+', labelKey: 'home.stats.0.label', link: '/projects', hintVi: 'Xem Dự Án', hintEn: 'View Projects', bg: '#F5C242', text: '#18181B' },
-            { value: 42, suffix: '+', labelKey: 'home.stats.1.label', link: '/achievements#certificates', hintVi: 'Xem Chứng Chỉ', hintEn: 'View Certificates', bg: '#A7E8BD', text: '#18181B' },
-            { value: 9,  suffix: '+', labelKey: 'home.stats.2.label', link: '/achievements#prizes', hintVi: 'Xem Giải Thưởng', hintEn: 'View Prizes', bg: '#FCE7F3', text: '#18181B' },
-            { value: 370, suffix: '+', labelKey: 'home.stats.3.label', link: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', hintVi: 'Xem Hồ Sơ BA', hintEn: 'View BA SRS', bg: '#DBEAFE', text: '#18181B' },
+            { value: 10, suffix: '', labelKey: 'home.stats.0.label', link: '/projects', hintVi: 'Xem Dự Án', hintEn: 'View Projects', bg: '#FEF3C7', accent: '#F5C242', text: '#18181B', serial: 'PROOF // 01', fly: 'fan-left' },
+            { value: 19, suffix: '+', labelKey: 'home.stats.1.label', link: '/achievements#certificates', hintVi: 'Xem Chứng Chỉ', hintEn: 'View Certificates', bg: '#ECFDF5', accent: '#A7E8BD', text: '#18181B', serial: 'PROOF // 02', fly: 'left' },
+            { value: 6,  suffix: '', labelKey: 'home.stats.2.label', link: '/achievements#prizes', hintVi: 'Xem Giải Thưởng', hintEn: 'View Prizes', bg: '#FDF2F8', accent: '#FCE7F3', text: '#18181B', serial: 'PROOF // 03', fly: 'right' },
+            { value: 370, suffix: '+', labelKey: 'home.stats.3.label', link: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', hintVi: 'Xem Hồ Sơ BA', hintEn: 'View BA SRS', bg: '#EFF6FF', accent: '#DBEAFE', text: '#18181B', serial: 'PROOF // 04', fly: 'fan-right' },
           ].map((stat, i) => {
             const handleStatClick = (e) => {
               if (stat.isScroll) {
@@ -1352,393 +1554,463 @@ const Home = () => {
               }
             };
             return (
-              <Link
-                key={i}
-                to={stat.link}
-                onClick={handleStatClick}
-                data-cursor={isEn ? stat.hintEn : stat.hintVi}
-                style={{
-                  display: 'block',
-                  textDecoration: 'none',
-                  color: stat.text,
-                  padding: '22px',
-                  borderRadius: '22px',
-                  backgroundColor: stat.bg,
-                  border: '2px solid #18181B',
-                  boxShadow: '4px 4px 0px #18181B',
-                  transition: 'transform 0.18s ease',
-                }}
-                onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-4px) rotate(-0.8deg)'}
-                onMouseLeave={e => e.currentTarget.style.transform = 'none'}
-              >
-                <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
-                  <div style={{ fontFamily: 'var(--font-pixel)', fontSize: 'clamp(34px, 4vw, 48px)', fontWeight: 700, lineHeight: 1 }}>
-                    <CountUp to={stat.value} from={0} duration={1.8} delay={i * 0.08} suffix={stat.suffix} />
-                  </div>
-                  <span style={{ fontSize: '10.5px', fontFamily: 'var(--font-mono)', fontWeight: 700, textTransform: 'uppercase' }}>
-                    {isEn ? stat.hintEn : stat.hintVi} ↗
-                  </span>
-                </div>
-                <div style={{ fontSize: '14px', fontWeight: 700, marginTop: '10px', lineHeight: 1.35 }}>
-                  {t(stat.labelKey)}
-                </div>
-              </Link>
+              <ScrollFlyIn key={i} direction={stat.fly} distance={64} delay={i * 0.08}>
+                <Tilt3DCard maxTilt={6}>
+                  <Link
+                    to={stat.link}
+                    onClick={handleStatClick}
+                    className="card-ticket-cutout"
+                    data-cursor={isEn ? stat.hintEn : stat.hintVi}
+                    style={{
+                      '--ticket-bg': stat.bg,
+                      '--ticket-accent': stat.accent,
+                      '--ticket-notch-top': '58%',
+                      display: 'block',
+                      textDecoration: 'none',
+                      color: stat.text,
+                      padding: '20px 22px 18px',
+                    }}
+                  >
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                      <span
+                        style={{
+                          fontFamily: 'var(--font-mono)',
+                          fontSize: '9.5px',
+                          fontWeight: 800,
+                          letterSpacing: '0.08em',
+                          padding: '2px 8px',
+                          borderRadius: '999px',
+                          backgroundColor: '#18181B',
+                          color: '#FAF8F3',
+                        }}
+                      >
+                        {stat.serial}
+                      </span>
+                      <span style={{ fontSize: '10.5px', fontFamily: 'var(--font-mono)', fontWeight: 800, textTransform: 'uppercase' }}>
+                        {isEn ? stat.hintEn : stat.hintVi} ↗
+                      </span>
+                    </div>
+
+                    <div style={{ fontFamily: 'var(--font-pixel)', fontSize: 'clamp(36px, 4.2vw, 50px)', fontWeight: 700, lineHeight: 1, marginTop: '4px' }}>
+                      <CountUp to={stat.value} from={0} duration={1.8} delay={i * 0.08} suffix={stat.suffix} />
+                    </div>
+
+                    <div className="ticket-tear-divider" />
+
+                    <div style={{ fontSize: '14px', fontWeight: 800, lineHeight: 1.35 }}>
+                      {t(stat.labelKey)}
+                    </div>
+                  </Link>
+                </Tilt3DCard>
+              </ScrollFlyIn>
             );
           })}
         </div>
       </section>
 
-      <GitHubStats />
-
       {/* ============================================================
-          6. ENGINEERING SKILLS & TECH STACK NOTEBOOK DOSSIER
+          6. ENGINEERING SKILLS & TECH STACK — 4 DIE-CUT CARTRIDGE MODULES
          ============================================================ */}
-      <section id="skills-section" style={{ paddingBottom: '64px', scrollMarginTop: '90px' }}>
+      <section id="skills-section" style={{ paddingBottom: '68px', scrollMarginTop: '90px' }}>
         <div
-          className="notebook-card"
+          className="block-raised-3d"
           style={{
-            backgroundColor: 'var(--color-card-bg)',
-            padding: 'clamp(24px, 3.5vw, 36px)',
-            borderRadius: '28px',
+            '--block-bg': 'var(--color-card-bg)',
+            '--block-accent': '#F5C242',
+            '--block-radius': '28px',
+            padding: 'clamp(24px, 3.5vw, 38px)',
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px', marginBottom: '24px' }}>
-            <div>
-              <span className="sticky-note-tag" style={{ backgroundColor: '#A7E8BD', transform: 'rotate(-1.5deg)', marginBottom: '8px' }}>
-                {t('home.skillsLabel')}
+          <ScrollFlyIn direction="left" distance={54}>
+            <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px', marginBottom: '32px' }}>
+              <div>
+                <span className="sticky-note-tag" style={{ backgroundColor: '#A7E8BD', transform: 'rotate(-1.5deg)', marginBottom: '8px' }}>
+                  {t('home.skillsLabel')}
+                </span>
+                <h2 style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: 'clamp(24px, 3.5vw, 38px)', fontWeight: 800,
+                  lineHeight: 1.15, letterSpacing: '-0.02em',
+                  color: 'var(--color-ink)', margin: '6px 0 0 0',
+                }}>
+                  <WordReveal text={t('home.skillsTitle')} />
+                </h2>
+              </div>
+              <span className="badge-keycap-3d" style={{ '--keycap-bg': '#FEF3C7' }}>
+                4 CORE ARCHITECTURE MODULES
               </span>
-              <h2 style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(24px, 3.5vw, 38px)', fontWeight: 800,
-                lineHeight: 1.15, letterSpacing: '-0.02em',
-                color: 'var(--color-ink)', margin: '6px 0 0 0',
-              }}>
-                <WordReveal text={t('home.skillsTitle')} />
-              </h2>
             </div>
-          </div>
+          </ScrollFlyIn>
 
           <div
             className="skills-grid"
-            style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}
+            style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '28px' }}
           >
-            {skills.map((category, ci) => (
-              <div
-                key={ci}
-                style={{
-                  backgroundColor: 'var(--color-canvas)',
-                  borderRadius: '22px',
-                  padding: '22px',
-                  border: '1.5px solid var(--color-border-strong)',
-                  boxShadow: '3px 3px 0px #18181B',
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px', paddingBottom: '10px', borderBottom: '1.5px dashed var(--color-hairline)' }}>
-                  <span style={{ fontSize: '18px' }}>{category.icon}</span>
-                  <h3 style={{ fontSize: '16px', fontWeight: 800, color: 'var(--color-ink)', margin: 0 }}>{category.category}</h3>
-                </div>
-                {category.items.map((skill, si) => (
-                  <SkillBar key={si} skill={skill} />
-                ))}
-              </div>
-            ))}
+            {skills.map((category, ci) => {
+              const moduleAccents = ['#F5C242', '#A7E8BD', '#FCE7F3', '#DBEAFE'];
+              const moduleLabels = [
+                'MODULE 01 // BUSINESS ANALYSIS & DOCS',
+                'MODULE 02 // SQL, DATA MODELING & API',
+                'MODULE 03 // UAT, RTM & AGILE DELIVERY',
+                'MODULE 04 // DOMAIN & TECH LITERACY',
+              ];
+              const accent = moduleAccents[ci % moduleAccents.length];
+              return (
+                <ScrollFlyIn
+                  key={ci}
+                  direction={ci % 2 === 0 ? 'left' : 'right'}
+                  distance={68}
+                  delay={ci * 0.08}
+                >
+                  <Tilt3DCard maxTilt={4}>
+                    <div
+                      className="card-cartridge-module"
+                      style={{
+                        '--module-bg': 'var(--color-canvas)',
+                        '--module-accent': accent,
+                        padding: '24px 24px 20px',
+                      }}
+                    >
+                      <div className="cartridge-diecut-tab">
+                        <span>●</span>
+                        <span>{moduleLabels[ci % moduleLabels.length]}</span>
+                      </div>
+
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', marginBottom: '16px', paddingBottom: '10px', borderBottom: '1.5px dashed var(--color-hairline)' }}>
+                        <h3 style={{ fontSize: '16.5px', fontWeight: 800, color: 'var(--color-ink)', margin: 0 }}>
+                          {category.category}
+                        </h3>
+                        <span style={{ fontFamily: 'var(--font-mono)', fontSize: '10.5px', fontWeight: 800, color: 'var(--color-ink-soft)' }}>
+                          0{ci + 1} / 0{skills.length}
+                        </span>
+                      </div>
+
+                      {category.items.map((skill, si) => (
+                        <SkillBar key={si} skill={skill} />
+                      ))}
+                    </div>
+                  </Tilt3DCard>
+                </ScrollFlyIn>
+              );
+            })}
           </div>
 
-          {/* Perforated Pill Tech Tags */}
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '24px' }}>
-            {allSkillsData.map((tech, i) => (
-              <span
-                key={i}
+          {/* Primary Top 10 Extruded 3D Keycap Tech Tags + Expand Toggle for Remaining Stack & GitHub Live */}
+          <ScrollFlyIn direction="up" distance={44} delay={0.15}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '9px', marginTop: '28px', paddingTop: '22px', borderTop: '2px dashed var(--color-hairline)' }}>
+              {(showMoreTech ? allSkillsData : allSkillsData.slice(0, 10)).map((tech, i) => (
+                <span
+                  key={i}
+                  className="badge-keycap-3d"
+                  style={{
+                    '--keycap-bg': i % 4 === 0 ? '#FEF3C7' : i % 4 === 1 ? '#ECFDF5' : i % 4 === 2 ? '#EFF6FF' : '#FAF8F3',
+                  }}
+                >
+                  <TechIcon tech={tech.name} size={13} />
+                  {tech.name}
+                </span>
+              ))}
+
+              <button
+                type="button"
+                onClick={() => setShowMoreTech((v) => !v)}
+                className="badge-keycap-3d"
                 style={{
-                  display: 'inline-flex', alignItems: 'center', gap: '6px',
-                  padding: '5px 13px', borderRadius: '999px',
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '12px', fontWeight: 600, color: 'var(--color-ink)',
-                  backgroundColor: 'var(--color-surface-soft)',
-                  border: '1.5px solid var(--color-border-strong)',
-                  boxShadow: '1.5px 1.5px 0px #18181B',
+                  '--keycap-bg': showMoreTech ? '#18181B' : '#F5C242',
+                  '--keycap-ink': showMoreTech ? '#FAF8F3' : '#18181B',
+                  cursor: 'pointer',
                 }}
               >
-                <TechIcon tech={tech.name} size={13} />
-                {tech.name}
-              </span>
-            ))}
-          </div>
+                {showMoreTech
+                  ? (isEn ? 'Collapse Extra Stack & GitHub ▴' : 'Thu gọn Tech Stack & GitHub ▴')
+                  : (isEn ? `+${allSkillsData.length - 10} More Tools & Live GitHub ▾` : `Xem thêm +${allSkillsData.length - 10} Công nghệ & GitHub Live ▾`)}
+              </button>
+            </div>
+          </ScrollFlyIn>
+
+          {showMoreTech && (
+            <div style={{ marginTop: '28px' }}>
+              <GitHubStats />
+            </div>
+          )}
         </div>
       </section>
 
       <Testimonials />
 
       {/* ============================================================
-          7. EXPLORE 6 NOTEBOOK DOSSIERS (BENTO GRID)
+          7B. COLLAPSIBLE PERSONAL KNOWLEDGE GRAPH DOSSIER (100% SEO DOM)
          ============================================================ */}
-      <section style={{ paddingBottom: '64px' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '24px', flexWrap: 'wrap', gap: '12px' }}>
-          <div>
-            <span className="notebook-boxed-label" style={{ marginBottom: '10px' }}>
-              ❖ {t('home.exploreLabel')}
-            </span>
-            <h2 style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(24px, 3.4vw, 38px)', fontWeight: 800,
-              lineHeight: 1.15, letterSpacing: '-0.02em',
-              color: 'var(--color-ink)', margin: '8px 0 0 0',
-            }}>
-              <WordReveal text={t('home.exploreTitle')} />
-            </h2>
-          </div>
-          <span style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 700, color: 'var(--color-ink-soft)' }}>
-            {isEn ? '6 NOTEBOOK SECTIONS' : '6 HỒ SƠ CHUYÊN BIỆT'}
-          </span>
-        </div>
-
-        <div
-          className="explore-bento-grid"
-          style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px' }}
+      <section aria-labelledby="entity-dossier-heading" style={{ paddingBottom: '56px' }}>
+        <article
+          className="block-raised-3d"
+          style={{
+            '--block-bg': 'var(--color-card-bg)',
+            '--block-accent': '#A7E8BD',
+            '--block-radius': '28px',
+            padding: 'clamp(20px, 2.8vw, 32px)',
+          }}
         >
-          {[
-            {
-              title: isEn ? "Web Services & Pricing" : "Dịch Vụ & Báo Giá Website",
-              badge: isEn ? "HOT • 5-ENGINEER TEAM" : "HOT • ĐỘI 5 KỸ SƯ",
-              badgeBg: "#F5C242",
-              desc: isEn
-                ? "Transparent 3-tier pricing, 5-step delivery process, live Biensovip.com case study, and lean SaaS automation."
-                : "Báo giá minh bạch 3 gói, quy trình 5 bước, dự án thực tế Biensovip.com và giải pháp tự động hóa SaaS.",
-              icon: <FaRocket />,
-              path: "/dich-vu",
-              cta: isEn ? "View Pricing & SLAs" : "Xem Báo Giá & Quy Trình"
-            },
-            {
-              title: isEn ? "Production Projects" : "Dự Án Thực Chiến",
-              badge: isEn ? "25+ DELIVERABLES" : "25+ SẢN PHẨM",
-              badgeBg: "#A7E8BD",
-              desc: isEn
-                ? "Real deliverables including Biensovip.com (1.1M+ VPA records), BrandHub (7 Microservices), and 12 TikTok Live 3D Games."
-                : "Khám phá hơn 25 sản phẩm thực tế: Biensovip.com (1,1M+ bản ghi VPA), BrandHub (7 Microservices), 12 Game TikTok Live 3D...",
-              icon: <FaLaptopCode />,
-              path: "/projects",
-              cta: isEn ? "Explore Projects" : "Khám Phá Dự Án"
-            },
-            {
-              title: isEn ? "Achievements & Credentials" : "Hồ Sơ & Thành Tích",
-              badge: isEn ? "42+ CERTIFICATES" : "42+ CHỨNG CHỈ & GIẢI",
-              badgeBg: "#FDE68A",
-              desc: isEn
-                ? "Hackathon CV 2026 Champion, ICTA 2026 Co-Author, FPT Software OJT, IELTS 6.0, and 42+ international credentials."
-                : "Quán quân Hackathon CV 2026, đồng tác giả ICTA 2026, thực tập FPT Software, IELTS 6.0 và hơn 42 chứng chỉ quốc tế.",
-              icon: <FaGraduationCap />,
-              path: "/achievements",
-              cta: isEn ? "View Achievements" : "Xem Thành Tích"
-            },
-            {
-              title: isEn ? "About & Philosophy" : "Giới Thiệu & Triết Lý",
-              badge: isEn ? "TECH LEAD" : "TECH LEAD FPT",
-              badgeBg: "#FCE7F3",
-              desc: isEn
-                ? "Journey from FPT Software to Tech Lead: Direct 1-on-1 collaboration, zero middlemen, guaranteed quality."
-                : "Hành trình từ FPT Software đến Tech Lead: Làm việc trực tiếp 1-1 không qua trung gian.",
-              icon: <FaUser />,
-              path: "/about",
-              cta: isEn ? "Read Story" : "Xem Hành Trình"
-            },
-            {
-              title: isEn ? "Technical Blog" : "Blog Kỹ Thuật Chuyên Sâu",
-              badge: isEn ? "ARCHITECTURE" : "KIẾN TRÚC HỆ THỐNG",
-              badgeBg: "#DBEAFE",
-              desc: isEn
-                ? "In-depth case studies: Sub-8ms PostgreSQL queries, RabbitMQ DLQ retry resilience architecture."
-                : "Bài viết chuyên sâu: Tối ưu CSDL PostgreSQL dưới 8ms, kiến trúc hàng đợi RabbitMQ DLQ...",
-              icon: <FaNewspaper />,
-              path: "/blog",
-              cta: isEn ? "Read Articles" : "Đọc Bài Viết"
-            },
-            {
-              title: isEn ? "Contact & Consultation" : "Liên Hệ & Tư Vấn Kỹ Thuật",
-              badge: isEn ? "24/7 DIRECT" : "HỖ TRỢ TRỰC TIẾP",
-              badgeBg: "#A7E8BD",
-              desc: isEn
-                ? "Connect directly via Zalo/Hotline +84 912158715 or submit a free project quotation inquiry."
-                : "Kết nối trực tiếp qua Zalo/Hotline +84 912158715 hoặc gửi form yêu cầu tư vấn báo giá miễn phí.",
-              icon: <FaEnvelope />,
-              path: "/contact",
-              cta: isEn ? "Get In Touch" : "Liên Hệ Ngay"
-            },
-          ].map((item, i) => (
-            <Link
-              key={i}
-              to={item.path}
-              className="notebook-card"
-              data-cursor={item.cta}
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
+            <div style={{ maxWidth: '720px' }}>
+              <span className="notebook-boxed-label" style={{ marginBottom: '6px', boxShadow: '2px 2px 0px #F5C242' }}>
+                ★ {isEn ? 'OFFICIAL IDENTITY DOSSIER' : 'HỒ SƠ ĐỊNH DANH CHÍNH THỨC'}
+              </span>
+              <h2
+                id="entity-dossier-heading"
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: 'clamp(19px, 2.5vw, 26px)',
+                  fontWeight: 800,
+                  color: 'var(--color-ink)',
+                  margin: '6px 0 6px 0',
+                  letterSpacing: '-0.02em',
+                }}
+              >
+                {isEn
+                  ? 'Lê Trí Trung (Le Tri Trung) — IT Business Analyst & Product Analyst Profile'
+                  : 'Lê Trí Trung là ai? — Hồ Sơ IT Business Analyst, Học Vấn & Case Study Thực Tế'}
+              </h2>
+              <p style={{ fontSize: '14px', color: 'var(--color-ink-soft)', margin: 0, lineHeight: 1.55 }}>
+                {isEn
+                  ? 'B.S. Software Engineering @ FPT University (Grad 12/2026, GPA 3.4/4.0) · IELTS 6.0 · 370+ Atomic FRs SRS · 2,500+ UAT Cases · SIT Singapore Hackathon #1.'
+                  : 'Cử nhân Kỹ thuật Phần mềm ĐH FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0) · IELTS 6.0 · Biên soạn 370+ Atomic FRs SRS & 2.500+ ca UAT · Quán quân tại SIT Singapore.'}
+              </p>
+            </div>
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+              <button
+                type="button"
+                onClick={() => setShowIdentityDossier((v) => !v)}
+                className="badge-keycap-3d"
+                style={{
+                  '--keycap-bg': '#F5C242',
+                  cursor: 'pointer',
+                }}
+                aria-expanded={showIdentityDossier}
+              >
+                {showIdentityDossier
+                  ? (isEn ? 'Hide Dossier ▴' : 'Thu gọn hồ sơ ▴')
+                  : (isEn ? 'Read Full Dossier ▾' : 'Xem chi tiết hồ sơ ▾')}
+              </button>
+
+              <Link
+                to="/about"
+                className="badge-keycap-3d"
+                style={{
+                  '--keycap-bg': '#FAF8F3',
+                  textDecoration: 'none',
+                }}
+              >
+                <span>{isEn ? 'About Page →' : 'Trang Giới Thiệu →'}</span>
+              </Link>
+            </div>
+          </div>
+
+          {/* Mounted in DOM at all times for 100% Search Engine & AI Crawler Indexing */}
+          <div
+            style={{
+              maxHeight: showIdentityDossier ? '1400px' : '0px',
+              opacity: showIdentityDossier ? 1 : 0,
+              overflow: 'hidden',
+              marginTop: showIdentityDossier ? '24px' : '0px',
+              transition: 'max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease, margin-top 0.3s ease',
+            }}
+          >
+            <div
+              className="grid-3col"
               style={{
-                display: 'flex', flexDirection: 'column',
-                justifyContent: 'space-between',
-                height: '100%', minHeight: '190px', padding: '24px',
-                borderRadius: '24px',
-                textDecoration: 'none', color: 'var(--color-ink)',
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+                gap: '22px',
               }}
             >
-              <div>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
-                  <div style={{
-                    width: '40px', height: '40px', borderRadius: '14px',
-                    backgroundColor: item.badgeBg, color: '#18181B',
-                    border: '1.5px solid #18181B',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontSize: '16px',
-                  }}>
-                    {item.icon}
-                  </div>
-                  <span style={{
-                    fontSize: '10px',
-                    fontFamily: 'var(--font-mono)',
-                    fontWeight: 700,
-                    color: '#18181B',
-                    backgroundColor: item.badgeBg,
-                    border: '1px solid #18181B',
-                    padding: '3px 10px',
-                    borderRadius: '999px',
-                    letterSpacing: '0.05em',
-                  }}>
-                    {item.badge}
-                  </span>
-                </div>
-
-                <h3 style={{
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '17px', fontWeight: 800,
-                  color: 'var(--color-ink)', margin: '0 0 6px 0',
-                }}>
-                  {item.title}
+              <div
+                className="card-cartridge-module"
+                style={{
+                  '--module-bg': 'var(--color-canvas)',
+                  '--module-accent': '#F5C242',
+                  padding: '20px',
+                  height: '100%',
+                }}
+              >
+                <div className="cartridge-diecut-tab">DOSSIER 01 // BIO & EDU</div>
+                <h3 style={{ fontSize: '15.5px', fontWeight: 800, color: 'var(--color-ink)', margin: '0 0 8px 0' }}>
+                  {isEn ? '1. Background & Education' : '1. Tiểu Sử & Học Vấn'}
                 </h3>
-                <p style={{
-                  fontSize: '13.5px', fontWeight: 400,
-                  color: 'var(--color-ink-soft)',
-                  margin: '0 0 16px 0', lineHeight: 1.5,
-                }}>{item.desc}</p>
+                <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: 0 }}>
+                  {isEn ? (
+                    <>
+                      <strong>Lê Trí Trung</strong> (born May 26, 2005) is an <strong>IT Business Analyst & Product Team Lead</strong> at <strong>SynapForge Solutions</strong>. Holding a B.S. in Software Engineering from <strong>FPT University</strong> (12/2026, <strong>GPA 3.4/4.0</strong>) and graduating from <strong>Phan Châu Trinh High School</strong> (<strong>GPA 9.2/10.0</strong>), he completed an internship at <strong>FPT Software</strong>, studied abroad at <strong>TAR UMT Malaysia</strong>, and holds <strong>IELTS Academic 6.0</strong>.
+                    </>
+                  ) : (
+                    <>
+                      <strong>Lê Trí Trung</strong> (sinh ngày 26/05/2005) là <strong>IT Business Analyst kiêm Trưởng nhóm Phát triển Sản phẩm</strong> tại <strong>SynapForge Solutions</strong>. Tốt nghiệp Kỹ thuật Phần mềm <strong>Đại học FPT</strong> (12/2026, <strong>GPA 3.4/4.0</strong>) và cựu học sinh <strong>THPT Phan Châu Trinh</strong> (<strong>GPA 9.2/10.0</strong>), anh từng thực tập tại <strong>FPT Software</strong>, du học chuyển tiếp tại <strong>TAR UMT Malaysia</strong> và sở hữu <strong>IELTS Academic 6.0</strong>.
+                    </>
+                  )}
+                </p>
               </div>
 
-              <div style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '6px',
-                fontFamily: 'var(--font-mono)',
-                fontSize: '11.5px',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                color: 'var(--color-ink)',
-                paddingTop: '10px',
-                borderTop: '1.5px dashed var(--color-hairline)',
-              }}>
-                <span>{item.cta}</span>
-                <FaArrowRight size={10} />
+              <div
+                className="card-cartridge-module"
+                style={{
+                  '--module-bg': 'var(--color-canvas)',
+                  '--module-accent': '#A7E8BD',
+                  padding: '20px',
+                  height: '100%',
+                }}
+              >
+                <div className="cartridge-diecut-tab">DOSSIER 02 // BA & SQL</div>
+                <h3 style={{ fontSize: '15.5px', fontWeight: 800, color: 'var(--color-ink)', margin: '0 0 8px 0' }}>
+                  {isEn ? '2. Core Business Analysis & Data Skills' : '2. Năng Lực Phân Tích Nghiệp Vụ & Dữ Liệu'}
+                </h3>
+                <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: 0 }}>
+                  {isEn ? (
+                    <>
+                      Specializing in As-Is / To-Be gap analysis and requirements engineering, <strong>Lê Trí Trung</strong> has authored over <strong>370 Atomic Functional Requirements</strong> (Karl Wiegers 3rd Ed.), <strong>BPMN 2.0</strong> workflows, <strong>139+ UML diagrams</strong>, and <strong>4-state FSMs</strong>, backed by strong <strong>SQL</strong> (61 PostgreSQL tables), <strong>Figma</strong> wireframing, and <strong>Postman API</strong> analysis.
+                    </>
+                  ) : (
+                    <>
+                      Chuyên sâu khảo sát As-Is / To-Be và đặc tả yêu cầu phần mềm, <strong>Lê Trí Trung</strong> đã biên soạn hơn <strong>370 Atomic Functional Requirements</strong> chuẩn Karl Wiegers, mô hình hóa <strong>BPMN 2.0</strong>, <strong>139+ sơ đồ UML</strong> và <strong>máy trạng thái 4-state FSM</strong>, kết hợp thành thạo <strong>SQL</strong> (61 bảng PostgreSQL), <strong>Figma</strong> wireframe và kiểm thử <strong>Postman API</strong>.
+                    </>
+                  )}
+                </p>
               </div>
-            </Link>
-          ))}
-        </div>
+
+              <div
+                className="card-cartridge-module"
+                style={{
+                  '--module-bg': 'var(--color-canvas)',
+                  '--module-accent': '#DBEAFE',
+                  padding: '20px',
+                  height: '100%',
+                }}
+              >
+                <div className="cartridge-diecut-tab">DOSSIER 03 // CASE STUDIES</div>
+                <h3 style={{ fontSize: '15.5px', fontWeight: 800, color: 'var(--color-ink)', margin: '0 0 8px 0' }}>
+                  {isEn ? '3. Flagship BA Deliveries & Honors' : '3. Dự Án BA Tiêu Biểu & Giải Thưởng'}
+                </h3>
+                <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: 0 }}>
+                  {isEn ? (
+                    <>
+                      Key BA deliverables include <strong>Biensovip.com</strong> (30-day MVP, 57 UCs, 85 BRs, 2,772+ test cases), <strong>BrandHub</strong> (141-FR SRS, 79 Mobile screens, 2,500+ UAT cases), and <strong>The MC Hub</strong> (116 FRs, 87 MCs in month 1). Academic honors include <strong>1st Place at SIT Singapore Hackathon 2026</strong> and <strong>ICTA 2026 Co-Author</strong>.
+                    </>
+                  ) : (
+                    <>
+                      Các sản phẩm BA chủ lực gồm <strong>Biensovip.com</strong> (MVP 30 ngày, 57 UCs, 85 BRs, 2.772+ ca kiểm thử), <strong>BrandHub</strong> (SRS 141 FRs, 79 màn hình Mobile, 2.500+ ca UAT) và <strong>The MC Hub</strong> (116 FRs, 87 MC tháng đầu). Thành tích nổi bật: <strong>Quán quân Hackathon CV 2026 tại SIT Singapore</strong> và <strong>Đồng tác giả ICTA 2026</strong>.
+                    </>
+                  )}
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
       </section>
 
       {/* ============================================================
           8. BOTTOM CONTACT CTA — CHARCOAL ROUNDED FOLDER BLOCK
          ============================================================ */}
       <section style={{ paddingBottom: '48px' }}>
-        <div
-          className="cta-navy"
-          style={{
-            backgroundColor: '#18181B',
-            border: '2px solid #18181B',
-            borderRadius: '28px',
-            padding: '44px 40px',
-            display: 'flex', alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '28px', flexWrap: 'wrap',
-            boxShadow: '6px 6px 0px #F5C242',
-          }}
-        >
-          <div>
-            <span
-              className="sticky-note-tag"
-              style={{
-                backgroundColor: '#F5C242',
-                transform: 'rotate(-1.5deg)',
-                marginBottom: '12px',
-              }}
-            >
-              ★ {t('home.ctaLabel')}
-            </span>
-            <h2 style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(22px, 3.4vw, 38px)', fontWeight: 800,
-              lineHeight: 1.15, letterSpacing: '-0.02em',
-              color: '#FFFFFF', margin: '8px 0 0 0',
-            }}>
-              {t('home.ctaTitle')}
-            </h2>
+        <ScrollFlyIn direction="flip-up" distance={64}>
+          <div
+            className="cta-navy"
+            style={{
+              backgroundColor: '#18181B',
+              border: '2px solid #18181B',
+              borderRadius: '28px',
+              padding: '44px 40px',
+              display: 'flex', alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '28px', flexWrap: 'wrap',
+              boxShadow: '8px 8px 0px #F5C242',
+            }}
+          >
+            <div>
+              <span
+                className="sticky-note-tag"
+                style={{
+                  backgroundColor: '#F5C242',
+                  transform: 'rotate(-1.5deg)',
+                  marginBottom: '12px',
+                }}
+              >
+                ★ {t('home.ctaLabel')}
+              </span>
+              <h2 style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: 'clamp(22px, 3.4vw, 38px)', fontWeight: 800,
+                lineHeight: 1.15, letterSpacing: '-0.02em',
+                color: '#FFFFFF', margin: '8px 0 0 0',
+              }}>
+                {t('home.ctaTitle')}
+              </h2>
+            </div>
+
+            <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', alignItems: 'center' }}>
+              <MagneticWrap>
+                <Link
+                  to="/contact"
+                  data-cursor={isEn ? 'Contact Now' : 'Liên hệ ngay'}
+                  style={{
+                    display: 'inline-flex', alignItems: 'center', gap: '8px',
+                    padding: '12px 24px', borderRadius: '999px',
+                    fontFamily: 'var(--font-mono)',
+                    fontSize: '12px', fontWeight: 700,
+                    textTransform: 'uppercase',
+                    color: '#18181B', backgroundColor: '#F5C242',
+                    border: '1.5px solid #18181B',
+                    boxShadow: '3px 3px 0px #FFFFFF',
+                    textDecoration: 'none',
+                  }}
+                >
+                  {t('home.getInTouch')} <FaArrowRight size={12} />
+                </Link>
+              </MagneticWrap>
+
+              <MagneticWrap>
+                <Link
+                  to="/resume"
+                  data-cursor={isEn ? 'BA CV & SRS' : 'CV & Kho SRS'}
+                  style={{
+                    display: 'inline-flex', alignItems: 'center', gap: '8px',
+                    padding: '12px 22px', borderRadius: '999px',
+                    fontFamily: 'var(--font-mono)',
+                    fontSize: '12px', fontWeight: 700,
+                    textTransform: 'uppercase',
+                    color: '#FFFFFF',
+                    backgroundColor: '#2563EB',
+                    border: '1.5px solid #FFFFFF',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <FaRocket size={12} />
+                  <span>{isEn ? "View BA CV & SRS Drive" : "Xem CV BA & Kho Tài Liệu SRS"}</span>
+                </Link>
+              </MagneticWrap>
+
+              <MagneticWrap>
+                <a
+                  href={personalInfo.contact?.github || 'https://github.com/trung2605'}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cursor="GitHub"
+                  style={{
+                    display: 'inline-flex', alignItems: 'center', gap: '8px',
+                    padding: '12px 20px', borderRadius: '999px',
+                    fontFamily: 'var(--font-mono)',
+                    fontSize: '12px', fontWeight: 700,
+                    color: '#FFFFFF',
+                    backgroundColor: 'transparent',
+                    border: '1.5px solid rgba(255,255,255,0.35)',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <FaGithub size={14} /> GITHUB
+                </a>
+              </MagneticWrap>
+            </div>
           </div>
-
-          <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', alignItems: 'center' }}>
-            <MagneticWrap>
-              <Link
-                to="/contact"
-                data-cursor={isEn ? 'Contact Now' : 'Liên hệ ngay'}
-                style={{
-                  display: 'inline-flex', alignItems: 'center', gap: '8px',
-                  padding: '12px 24px', borderRadius: '999px',
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '12px', fontWeight: 700,
-                  textTransform: 'uppercase',
-                  color: '#18181B', backgroundColor: '#F5C242',
-                  border: '1.5px solid #18181B',
-                  boxShadow: '3px 3px 0px #FFFFFF',
-                  textDecoration: 'none',
-                }}
-              >
-                {t('home.getInTouch')} <FaArrowRight size={12} />
-              </Link>
-            </MagneticWrap>
-
-            <MagneticWrap>
-              <Link
-                to="/dich-vu#pricing-section"
-                data-cursor={isEn ? 'Pricing' : 'Bảng giá'}
-                style={{
-                  display: 'inline-flex', alignItems: 'center', gap: '8px',
-                  padding: '12px 22px', borderRadius: '999px',
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '12px', fontWeight: 700,
-                  textTransform: 'uppercase',
-                  color: '#FFFFFF',
-                  backgroundColor: '#2563EB',
-                  border: '1.5px solid #FFFFFF',
-                  textDecoration: 'none',
-                }}
-              >
-                <FaRocket size={12} />
-                <span>{isEn ? "View 3 Service Packages" : "Xem Báo Giá 3 Gói Dịch Vụ"}</span>
-              </Link>
-            </MagneticWrap>
-
-            <MagneticWrap>
-              <a
-                href={personalInfo.contact?.github || 'https://github.com/trung2605'}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-cursor="GitHub"
-                style={{
-                  display: 'inline-flex', alignItems: 'center', gap: '8px',
-                  padding: '12px 20px', borderRadius: '999px',
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '12px', fontWeight: 700,
-                  color: '#FFFFFF',
-                  backgroundColor: 'transparent',
-                  border: '1.5px solid rgba(255,255,255,0.35)',
-                  textDecoration: 'none',
-                }}
-              >
-                <FaGithub size={14} /> GITHUB
-              </a>
-            </MagneticWrap>
-          </div>
-        </div>
+        </ScrollFlyIn>
       </section>
     </div>
   );

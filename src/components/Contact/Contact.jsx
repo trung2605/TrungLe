@@ -19,7 +19,8 @@ import {
   FaBolt,
   FaShieldAlt,
   FaCode,
-  FaRobot,
+  FaBriefcase,
+  FaFileAlt,
   FaQrcode
 } from 'react-icons/fa';
 import ZaloIcon from '../ui/icons/ZaloIcon';
@@ -28,47 +29,47 @@ import { useTranslation } from 'react-i18next';
 import emailService, { generateMailtoLink } from '../../services/emailService';
 import { Button } from '../ui/Button';
 
-// TOPIC CHIPS GỢI Ý NHANH
+// TOPIC CHIPS GỢI Ý NHANH (ƯU TIÊN TUYỂN DỤNG BUSINESS ANALYST & HỢP TÁC NGHIỆP VỤ)
 const TOPIC_CHIPS = [
   {
-    id: 'web-saas',
-    icon: FaCode,
-    labelVi: 'Website & SaaS',
-    labelEn: 'Web & SaaS',
-    subjectVi: 'Tư vấn phát triển Website / Nền tảng SaaS',
-    subjectEn: 'Inquiry for Web / SaaS Development',
-    messageVi: 'Chào Trung, tôi đang có nhu cầu xây dựng một hệ thống website/SaaS cho doanh nghiệp. Mong muốn được tư vấn kiến trúc kỹ thuật và báo giá thực hiện.',
-    messageEn: 'Hi Trung, I would like to develop a web/SaaS platform for my business. Looking forward to discussing technical architecture and estimation.'
+    id: 'ba-hiring',
+    icon: FaBriefcase,
+    labelVi: 'Tuyển dụng Business Analyst (IT BA / Product)',
+    labelEn: 'Hiring: Business Analyst Role',
+    subjectVi: 'Mời phỏng vấn vị trí IT Business Analyst / Product Analyst',
+    subjectEn: 'Interview Opportunity — IT Business Analyst / Product Analyst',
+    messageVi: 'Chào Trung, bên mình đã xem qua hồ sơ BA và các tài liệu SRS/BPMN/UAT trên portfolio của bạn. Mời bạn trao đổi thêm về vị trí IT Business Analyst tại công ty chúng tôi.',
+    messageEn: 'Hi Trung, we reviewed your BA portfolio and SRS/BPMN/UAT deliverables. We would love to schedule an interview for an IT Business Analyst role on our team.'
   },
   {
-    id: 'ai-automation',
-    icon: FaRobot,
-    labelVi: 'AI Agent & Automation',
-    labelEn: 'AI & Automation',
-    subjectVi: 'Tích hợp AI Agent & Tự động hóa quy trình',
-    subjectEn: 'AI Agent & Workflow Automation Integration',
-    messageVi: 'Chào Trung, tôi muốn tích hợp giải pháp AI Agent (DeepSeek/n8n) để tự động hóa khâu tư vấn và xử lý dữ liệu cho hệ thống hiện tại.',
-    messageEn: 'Hi Trung, I want to integrate AI Agents and workflow automation into my current business system to save operational overhead.'
+    id: 'ba-srs',
+    icon: FaFileAlt,
+    labelVi: 'Phân tích Nghiệp vụ & Đặc tả BRD/SRS/BPMN',
+    labelEn: 'Business Analysis & SRS / BPMN Specs',
+    subjectVi: 'Tư vấn khảo sát nghiệp vụ, mô hình hóa BPMN & viết SRS',
+    subjectEn: 'Business Requirements Elicitation, BPMN & SRS Documentation',
+    messageVi: 'Chào Trung, chúng tôi cần chuẩn hóa quy trình nghiệp vụ As-Is/To-Be, thiết kế Wireframe Figma, viết đặc tả SRS và xây dựng kịch bản nghiệm thu UAT cho hệ thống phần mềm mới.',
+    messageEn: 'Hi Trung, we need business process modeling (As-Is/To-Be BPMN), Figma wireframes, atomic SRS specifications, and UAT test scenarios for our upcoming software platform.'
   },
   {
     id: 'vietqr',
     icon: FaQrcode,
-    labelVi: 'Tự động hóa VietQR',
-    labelEn: 'VietQR Webhook',
-    subjectVi: 'Tích hợp cổng VietQR Webhook đối soát tự động',
-    subjectEn: 'VietQR Webhook & Auto-Reconciliation Integration',
-    messageVi: 'Chào Trung, tôi muốn tích hợp giải pháp thanh toán tự động VietQR (khớp lệnh <0.5s, 0đ phí) tương tự giải pháp bạn đã vận hành trên biensovip.com.',
-    messageEn: 'Hi Trung, I am looking to integrate an automated VietQR payment matching webhook (<0.5s response, 0 cost per transaction) similar to biensovip.com.'
+    labelVi: 'Quy trình Thanh toán & VietQR',
+    labelEn: 'Payment Flow & VietQR Specs',
+    subjectVi: 'Tư vấn luồng nghiệp vụ thanh toán tự động VietQR / PayOS',
+    subjectEn: 'VietQR / PayOS Payment Reconciliation Workflow',
+    messageVi: 'Chào Trung, tôi muốn tham khảo quy trình trạng thái đơn hàng (FSM) và đối soát thanh toán tự động VietQR (<0.5s, 0đ phí) tương tự giải pháp trên biensovip.com.',
+    messageEn: 'Hi Trung, I would like to discuss an automated VietQR payment reconciliation workflow and order state machine (FSM) similar to biensovip.com.'
   },
   {
-    id: 'consulting',
-    icon: FaShieldAlt,
-    labelVi: 'Tư vấn 1-1 với Tech Lead',
-    labelEn: 'Tech Lead Consulting',
-    subjectVi: 'Đặt lịch tư vấn kiến trúc hệ thống 1-1',
-    subjectEn: '1-on-1 Technical Architecture Consultation',
-    messageVi: 'Chào Trung, tôi cần tư vấn chuyên sâu về giải pháp Clean Architecture, tối ưu hóa CSDL PostgreSQL hoặc kiểm toán bảo mật cho dự án.',
-    messageEn: 'Hi Trung, I need specialized consultation on Clean Architecture, PostgreSQL optimization, or security audit for our production system.'
+    id: 'web-saas',
+    icon: FaCode,
+    labelVi: 'Hợp tác Phát triển Website / SaaS',
+    labelEn: 'Web & SaaS Product Collaboration',
+    subjectVi: 'Hợp tác phát triển Website / Nền tảng SaaS cùng SynapForge',
+    subjectEn: 'Web / SaaS Product Delivery Inquiry',
+    messageVi: 'Chào Trung, tôi đang có nhu cầu xây dựng hệ thống website/SaaS cho doanh nghiệp và mong muốn trao đổi phạm vi tính năng (Scope) cùng lộ trình triển khai.',
+    messageEn: 'Hi Trung, I am looking to build a web/SaaS platform and would like to discuss functional scope, timeline, and delivery milestones.'
   }
 ];
 
@@ -183,7 +184,7 @@ const Contact = () => {
             <span style={{ position: 'relative', display: 'inline-block', width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#16a34a' }} />
           </span>
           <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: '11.5px', fontWeight: 600, color: '#15803d', letterSpacing: '0.4px', textTransform: 'uppercase' }}>
-            {isEn ? 'Available for New Projects & Systems Consulting' : 'Sẵn sàng nhận dự án mới & Tư vấn kỹ thuật'}
+            {isEn ? 'Open to IT Business Analyst Roles (HCMC & Da Nang)' : 'Sẵn sàng cho vị trí IT Business Analyst (TP.HCM & Đà Nẵng)'}
           </span>
         </div>
 
@@ -195,7 +196,7 @@ const Contact = () => {
           margin: '0 0 12px',
           fontFamily: 'Plus Jakarta Sans, system-ui, sans-serif'
         }}>
-          {isEn ? "Let's Build Something Exceptional" : 'Kết nối trực tiếp với Tech Lead'}
+          {isEn ? "Connect for Business Analyst Roles & Projects" : 'Trao đổi Cơ hội Business Analyst & Dự án'}
         </h1>
 
         <p style={{
@@ -207,8 +208,8 @@ const Contact = () => {
           margin: '0 auto'
         }}>
           {isEn 
-            ? "Direct 1-on-1 collaboration with no middlemen. Share your ideas, business requirements, or architectural challenges for an instant engineering assessment."
-            : "Làm việc 1-1 trực tiếp với Tech Lead — không qua trung gian. Nhận tư vấn giải pháp, phân tích kỹ thuật và ước lượng chi phí rõ ràng trong 15-30 phút."}
+            ? "Available for Full-time / Fresher / Junior IT Business Analyst interviews in Ho Chi Minh City & Da Nang, as well as business requirements & SaaS product collaboration."
+            : "Sẵn sàng trao đổi trực tiếp về cơ hội tuyển dụng IT Business Analyst / Product Analyst tại TP.HCM & Đà Nẵng, hoặc tư vấn phân tích nghiệp vụ & phát triển sản phẩm."}
         </p>
       </motion.div>
 
@@ -253,7 +254,7 @@ const Contact = () => {
               {isEn ? 'Zalo Instant Chat' : 'Nhắn tin qua Zalo'}
             </h3>
             <p style={{ fontSize: '13px', color: 'var(--color-ink-soft)', margin: '0 0 16px', lineHeight: 1.5 }}>
-              {isEn ? 'Direct chat with Tech Lead for immediate response.' : 'Trao đổi trực tiếp, nhận phản hồi ngay lập tức.'}
+              {isEn ? 'Direct message with Le Tri Trung for fast scheduling.' : 'Nhắn trực tiếp cho Lê Trí Trung để hẹn lịch phỏng vấn / trao đổi nhanh.'}
             </p>
           </div>
           <a
@@ -462,7 +463,7 @@ const Contact = () => {
                 <FaMapMarkerAlt size={16} />
               </div>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '10.5px', fontWeight: 700, color: '#18181B', backgroundColor: '#F7E49A', border: '1.5px solid #18181B', padding: '3px 8px', borderRadius: '4px' }}>
-                Đà Nẵng
+                TP.HCM & Đà Nẵng
               </span>
             </div>
             <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '16px', fontWeight: 700, margin: '0 0 4px', color: 'var(--color-ink)' }}>
@@ -587,7 +588,7 @@ const Contact = () => {
               })}
             </div>
 
-            {/* TECH LEAD ASSURANCES */}
+            {/* BA & PRODUCT COMMITMENTS */}
             <div style={{
               backgroundColor: 'rgba(255,255,255,0.65)',
               borderRadius: '14px',
@@ -597,13 +598,13 @@ const Contact = () => {
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
                 <FaShieldAlt size={14} style={{ color: '#059669' }} />
                 <span style={{ fontSize: '13px', fontWeight: 600, color: '#111827' }}>
-                  {isEn ? 'Engineering Standards & Guarantees' : 'Cam kết từ Tech Lead'}
+                  {isEn ? 'BA Documentation & Work Readiness' : 'Điểm mạnh Hồ sơ BA & Sẵn sàng nhận việc'}
                 </span>
               </div>
               <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '12.5px', color: '#4b5563', lineHeight: 1.65 }}>
-                <li>{isEn ? 'Direct source code ownership, clean git history.' : 'Bàn giao 100% mã nguồn sạch, kiến trúc chuẩn Clean Architecture.'}</li>
-                <li>{isEn ? 'Sub-second payment reconciliation & SLA guarantees.' : 'Bảo hành kỹ thuật dài hạn, hỗ trợ trực tiếp không qua trung gian.'}</li>
-                <li>{isEn ? 'Response within 15-30 minutes during business hours.' : 'Phản hồi nhanh trong 15-30 phút suốt khung giờ làm việc.'}</li>
+                <li>{isEn ? 'Public SRS, BPMN 2.0, ERD & UAT samples ready for review.' : 'Có sẵn kho tài liệu mẫu SRS (370+ FRs), BPMN 2.0, ERD & UAT đối chiếu thực tế.'}</li>
+                <li>{isEn ? 'Flexible relocation & on-site work in HCMC or Da Nang.' : 'Sẵn sàng làm việc trực tiếp (On-site) tại TP. Hồ Chí Minh hoặc TP. Đà Nẵng.'}</li>
+                <li>{isEn ? 'Fast response within 15-30 minutes via Email, Phone, or Zalo.' : 'Phản hồi nhanh trong 15-30 phút qua Email, Điện thoại hoặc Zalo.'}</li>
               </ul>
             </div>
           </div>
@@ -617,7 +618,7 @@ const Contact = () => {
             boxShadow: '0 8px 30px rgba(0,0,0,0.04)'
           }}>
             <h3 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--color-ink)', margin: '0 0 6px' }}>
-              {isEn ? 'Send an Engineering Inquiry' : 'Gửi Yêu Cầu Tư Vấn Kỹ Thuật'}
+              {isEn ? 'Send an Interview Invite or Inquiry' : 'Gửi Lời Mời Phỏng Vấn / Trao Đổi'}
             </h3>
             <p style={{ fontSize: '13px', color: 'var(--color-ink-soft)', margin: '0 0 20px' }}>
               {isEn
@@ -858,7 +859,7 @@ const Contact = () => {
                 ) : (
                   <>
                     <FaPaperPlane size={13} />
-                    <span>{isEn ? 'Send Message to Tech Lead' : 'Gửi Tin Nhắn Trực Tiếp'}</span>
+                    <span>{isEn ? 'Send Message Directly' : 'Gửi Tin Nhắn Trực Tiếp'}</span>
                   </>
                 )}
               </Button>
@@ -897,7 +898,7 @@ const Contact = () => {
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
           {[
             { icon: FaGithub, label: 'GitHub', href: personalInfo.contact?.github || 'https://github.com/trung2605', color: '#181717' },
-            { icon: FaLinkedin, label: 'LinkedIn', href: personalInfo.contact?.linkedin || 'https://www.linkedin.com/in/trung-l%C3%AA-7ba564283/', color: '#0A66C2' },
+            { icon: FaLinkedin, label: 'LinkedIn', href: personalInfo.contact?.linkedin || 'https://www.linkedin.com/in/trungle2605/', color: '#0A66C2' },
             { icon: FaFacebook, label: 'Facebook', href: personalInfo.contact?.facebook || 'https://www.facebook.com/trung.le.2605', color: '#1877F2' },
             { icon: FaInstagram, label: 'Instagram', href: personalInfo.contact?.instagram || 'https://www.instagram.com/trung.le.2605/?hl=en', color: '#E4405F' },
           ].map((soc, i) => {

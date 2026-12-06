@@ -30,7 +30,6 @@ const CATEGORY_COLORS = {
 const STATUS_KEY = { 'Active': 'active', 'In Development': 'inDevelopment', 'Completed': 'completed' };
 
 const ProjectCard = ({ project, onClick, index, t, featured = false }) => {
-  const navigate = useNavigate();
   const status = STATUS_COLORS[project.status] || { bg: '#FAF8F3', color: '#18181B' };
   const spotlight = useSpotlight();
   const folderCode = `PROJECT ${String(index + 1).padStart(2, '0')}`;
@@ -249,175 +248,99 @@ const ProjectCard = ({ project, onClick, index, t, featured = false }) => {
         <div style={{
           fontSize: '14px',
           fontWeight: 400,
-          lineHeight: '1.6',
+          lineHeight: '1.55',
           color: featured ? '#D4D4D8' : 'var(--color-ink-soft)',
-          marginBottom: '20px',
+          marginBottom: '18px',
           flex: 1,
-          maxHeight: '4.65em',
+          maxHeight: featured ? '4.65em' : '3.15em',
           overflow: 'hidden',
           position: 'relative',
         }}>
           <ReactMarkdown components={{ p: ({ children }) => <span style={{ display: 'block' }}>{children}</span> }}>{project.description}</ReactMarkdown>
         </div>
 
-        {/* Action Buttons: Chi Tiết + Dịch Vụ + Liên Hệ + Source / Live */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: 'auto' }}>
-          {/* Main Action Bar */}
-          <div style={{ display: 'flex', gap: '8px' }}>
-            <button
-              onClick={(e) => {
-                e.stopPropagation();
-                onClick(project);
-              }}
+        {/* Clean Action Row: View Details + GitHub + Live */}
+        <div style={{ display: 'flex', gap: '8px', marginTop: 'auto' }}>
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              onClick(project);
+            }}
+            style={{
+              flex: 1,
+              padding: '9px 16px',
+              borderRadius: '999px',
+              fontSize: '12px',
+              fontFamily: 'var(--font-mono)',
+              fontWeight: 700,
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              color: featured ? '#18181B' : 'var(--color-canvas)',
+              backgroundColor: featured ? '#F5C242' : '#18181B',
+              border: '1.5px solid #18181B',
+              cursor: 'pointer',
+              boxShadow: '2px 2px 0px #18181B',
+              transition: 'all 0.15s ease',
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '6px'
+            }}
+            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-1px)'; }}
+            onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; }}
+          >
+            <span>{t('projects.viewDetails')}</span>
+            <FaArrowRight size={10} />
+          </button>
+
+          {project.githubUrl && project.githubUrl !== '#' && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub Repository"
               style={{
-                flex: 1,
-                padding: '9px 16px',
+                width: '36px', height: '36px',
+                display: 'flex', alignItems: 'center', justifyContent: 'center',
                 borderRadius: '999px',
-                fontSize: '12px',
-                fontFamily: 'var(--font-mono)',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                letterSpacing: '0.04em',
-                color: featured ? '#18181B' : 'var(--color-canvas)',
-                backgroundColor: featured ? '#F5C242' : '#18181B',
+                backgroundColor: '#FFFFFF',
+                color: '#18181B',
                 border: '1.5px solid #18181B',
-                cursor: 'pointer',
                 boxShadow: '2px 2px 0px #18181B',
                 transition: 'all 0.15s ease',
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '6px'
+                textDecoration: 'none',
+              }}
+              onMouseEnter={e => { e.currentTarget.style.backgroundColor = '#F5C242'; e.currentTarget.style.transform = 'translateY(-1px)'; }}
+              onMouseLeave={e => { e.currentTarget.style.backgroundColor = '#FFFFFF'; e.currentTarget.style.transform = 'translateY(0)'; }}
+              onClick={e => e.stopPropagation()}
+            >
+              <FaGithub size={14} />
+            </a>
+          )}
+          {project.liveUrl && project.liveUrl !== '#' && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Live Project Website"
+              style={{
+                width: '36px', height: '36px',
+                display: 'flex', alignItems: 'center', justifyContent: 'center',
+                borderRadius: '999px',
+                backgroundColor: '#22C55E',
+                color: '#FFFFFF',
+                border: '1.5px solid #18181B',
+                boxShadow: '2px 2px 0px #18181B',
+                transition: 'all 0.15s ease',
+                textDecoration: 'none',
               }}
               onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-1px)'; }}
               onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; }}
+              onClick={e => e.stopPropagation()}
             >
-              <span>{t('projects.viewDetails')}</span>
-              <FaArrowRight size={10} />
-            </button>
-
-            {project.githubUrl && project.githubUrl !== '#' && (
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub Repository"
-                style={{
-                  width: '36px', height: '36px',
-                  display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  borderRadius: '999px',
-                  backgroundColor: '#FFFFFF',
-                  color: '#18181B',
-                  border: '1.5px solid #18181B',
-                  boxShadow: '2px 2px 0px #18181B',
-                  transition: 'all 0.15s ease',
-                  textDecoration: 'none',
-                }}
-                onMouseEnter={e => { e.currentTarget.style.backgroundColor = '#F5C242'; e.currentTarget.style.transform = 'translateY(-1px)'; }}
-                onMouseLeave={e => { e.currentTarget.style.backgroundColor = '#FFFFFF'; e.currentTarget.style.transform = 'translateY(0)'; }}
-                onClick={e => e.stopPropagation()}
-              >
-                <FaGithub size={14} />
-              </a>
-            )}
-            {project.liveUrl && project.liveUrl !== '#' && (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Live Project Website"
-                style={{
-                  width: '36px', height: '36px',
-                  display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  borderRadius: '999px',
-                  backgroundColor: '#22C55E',
-                  color: '#FFFFFF',
-                  border: '1.5px solid #18181B',
-                  boxShadow: '2px 2px 0px #18181B',
-                  transition: 'all 0.15s ease',
-                  textDecoration: 'none',
-                }}
-                onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-1px)'; }}
-                onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; }}
-                onClick={e => e.stopPropagation()}
-              >
-                <FaExternalLinkAlt size={12} />
-              </a>
-            )}
-          </div>
-
-          {/* Quick Connect Row: Dịch Vụ & Liên Hệ */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', paddingTop: '4px' }}>
-            <button
-              onClick={(e) => {
-                e.stopPropagation();
-                navigate('/dich-vu');
-              }}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '6px',
-                padding: '6px 12px',
-                borderRadius: '999px',
-                fontSize: '11px',
-                fontFamily: 'var(--font-mono)',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                color: featured ? '#FFFFFF' : 'var(--color-ink)',
-                backgroundColor: featured ? 'rgba(255,255,255,0.1)' : 'var(--color-surface-soft)',
-                border: featured ? '1px solid rgba(255,255,255,0.25)' : '1.5px solid var(--color-border-strong)',
-                cursor: 'pointer',
-                transition: 'all 0.15s ease'
-              }}
-              onMouseEnter={e => { 
-                e.currentTarget.style.backgroundColor = '#F5C242'; 
-                e.currentTarget.style.color = '#18181B';
-              }}
-              onMouseLeave={e => { 
-                e.currentTarget.style.backgroundColor = featured ? 'rgba(255,255,255,0.1)' : 'var(--color-surface-soft)'; 
-                e.currentTarget.style.color = featured ? '#FFFFFF' : 'var(--color-ink)';
-              }}
-            >
-              <FaRocket size={10} style={{ color: '#EF4444' }} />
-              <span>Dịch Vụ</span>
-            </button>
-
-            <button
-              onClick={(e) => {
-                e.stopPropagation();
-                navigate('/contact');
-              }}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '6px',
-                padding: '6px 12px',
-                borderRadius: '999px',
-                fontSize: '11px',
-                fontFamily: 'var(--font-mono)',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                color: featured ? '#FFFFFF' : 'var(--color-ink)',
-                backgroundColor: featured ? 'rgba(255,255,255,0.1)' : 'var(--color-surface-soft)',
-                border: featured ? '1px solid rgba(255,255,255,0.25)' : '1.5px solid var(--color-border-strong)',
-                cursor: 'pointer',
-                transition: 'all 0.15s ease'
-              }}
-              onMouseEnter={e => { 
-                e.currentTarget.style.backgroundColor = '#B8E8D0'; 
-                e.currentTarget.style.color = '#18181B';
-              }}
-              onMouseLeave={e => { 
-                e.currentTarget.style.backgroundColor = featured ? 'rgba(255,255,255,0.1)' : 'var(--color-surface-soft)'; 
-                e.currentTarget.style.color = featured ? '#FFFFFF' : 'var(--color-ink)';
-              }}
-            >
-              <FaUser size={10} style={{ color: '#2563EB' }} />
-              <span>Liên Hệ</span>
-            </button>
-          </div>
+              <FaExternalLinkAlt size={12} />
+            </a>
+          )}
         </div>
       </div>
     </motion.div>
@@ -428,14 +351,15 @@ const Projects = () => {
   const [filter, setFilter] = useState('all');
   const [selectedSkill, setSelectedSkill] = useState(null);
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [showSkillFilter, setShowSkillFilter] = useState(false);
   const navigate = useNavigate();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isEn = (i18n.language || 'vi').startsWith('en');
   const { projects } = useTranslatedData();
 
   const statusOptions = [
     { value: 'all',            label: t('projects.filterAll'),          count: projects.length },
     { value: 'Active',         label: t('projects.filterActive'),        count: projects.filter(p => p.status === 'Active').length },
-    { value: 'In Development', label: t('projects.filterInDev'), count: projects.filter(p => p.status === 'In Development').length },
     { value: 'Completed',      label: t('projects.filterCompleted'),     count: projects.filter(p => p.status === 'Completed').length },
   ];
 
@@ -482,57 +406,67 @@ const Projects = () => {
         }}
       >
         <span style={{ color: '#1ea64a' }}>$</span>
-        <span style={{ color: '#000000' }}>ls -la ./projects/</span>
-        <span style={{ color: '#aaaaaa', marginLeft: '8px' }}>→ {projects.length} repos found</span>
+        <span style={{ color: 'var(--color-ink)' }}>ls -la ./ba-case-studies/</span>
+        <span style={{ color: 'var(--color-ink-soft)', marginLeft: '8px' }}>→ {projects.length} curated dossiers (SRS · BPMN · SQL · UAT)</span>
       </motion.div>
 
-      {/* Filter — pill tabs */}
+      {/* Compact Filter Bar: Status + Category + Optional Skill Filter Toggle */}
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.15, duration: 0.5 }}
-        style={{ marginBottom: '48px' }}
+        transition={{ delay: 0.15, duration: 0.45 }}
+        style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '14px', marginBottom: '22px' }}
       >
-        <Tabs value={filter} onValueChange={setFilter}>
-          <TabsList>
-            {statusOptions.map((opt) => (
-              <TabsTrigger
-                key={opt.value}
-                value={opt.value}
-                count={opt.count}
-                data-testid={`project-filter-${opt.value.toLowerCase().replace(/\s+/g, '-')}`}
-              >
-                {opt.label}
-              </TabsTrigger>
-            ))}
-          </TabsList>
-        </Tabs>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center' }}>
+          <Tabs value={filter} onValueChange={setFilter}>
+            <TabsList>
+              {statusOptions.map((opt) => (
+                <TabsTrigger
+                  key={opt.value}
+                  value={opt.value}
+                  count={opt.count}
+                  data-testid={`project-filter-${opt.value.toLowerCase().replace(/\s+/g, '-')}`}
+                >
+                  {opt.label}
+                </TabsTrigger>
+              ))}
+            </TabsList>
+          </Tabs>
+
+          <Tabs value={selectedCategory} onValueChange={setSelectedCategory}>
+            <TabsList>
+              {categoryOptions.map((opt) => (
+                <TabsTrigger
+                  key={opt.value}
+                  value={opt.value}
+                  count={opt.count}
+                  data-testid={`project-category-${opt.value.toLowerCase().replace(/\s+/g, '-')}`}
+                >
+                  {opt.label}
+                </TabsTrigger>
+              ))}
+            </TabsList>
+          </Tabs>
+        </div>
+
+        <button
+          type="button"
+          onClick={() => setShowSkillFilter((v) => !v)}
+          className="badge-keycap-3d"
+          style={{
+            '--keycap-bg': showSkillFilter || selectedSkill ? '#F5C242' : '#FAF8F3',
+            cursor: 'pointer',
+          }}
+        >
+          {showSkillFilter
+            ? (isEn ? 'Hide Skill Matrix ▴' : 'Ẩn bộ lọc Kỹ năng ▴')
+            : (isEn ? 'Filter by Skill Matrix ▾' : 'Lọc theo Kỹ năng ▾')}
+        </button>
       </motion.div>
 
-      {/* Category filter — pill tabs, AND with status */}
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.2, duration: 0.5 }}
-        style={{ marginBottom: '24px' }}
-      >
-        <Tabs value={selectedCategory} onValueChange={setSelectedCategory}>
-          <TabsList>
-            {categoryOptions.map((opt) => (
-              <TabsTrigger
-                key={opt.value}
-                value={opt.value}
-                count={opt.count}
-                data-testid={`project-category-${opt.value.toLowerCase().replace(/\s+/g, '-')}`}
-              >
-                {opt.label}
-              </TabsTrigger>
-            ))}
-          </TabsList>
-        </Tabs>
-      </motion.div>
-
-      <SkillChart selectedSkill={selectedSkill} onSelectSkill={setSelectedSkill} />
+      {(showSkillFilter || selectedSkill) && (
+        <SkillChart selectedSkill={selectedSkill} onSelectSkill={setSelectedSkill} />
+      )}
 
       {/* Grid — the first project gets a wider "bento" tile when unfiltered */}
       {filteredProjects.length > 0 ? (
@@ -577,20 +511,22 @@ const Projects = () => {
       >
         <div style={{ maxWidth: '640px' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '4px 12px', borderRadius: '999px', backgroundColor: '#18181B', color: '#FFFFFF', fontSize: '11px', fontFamily: 'var(--font-mono)', fontWeight: 700, letterSpacing: '0.4px', textTransform: 'uppercase', marginBottom: '12px' }}>
-            <FaRocket size={11} style={{ color: '#F5C242' }} /> Team 5 Kỹ Sư Đà Nẵng
+            <FaRocket size={11} style={{ color: '#F5C242' }} /> {isEn ? 'Verified BA Documentation' : 'Hồ Sơ Nghiệp Vụ BA Xác Thực'}
           </div>
           <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(20px, 2.5vw, 24px)', fontWeight: 700, color: '#18181B', margin: '0 0 8px 0', lineHeight: '1.3' }}>
-            Bạn muốn xây dựng một hệ thống Website thương mại hoặc ứng dụng SaaS chất lượng cao?
+            {isEn ? 'Want to inspect my full BRD/SRS, BPMN 2.0, FSM diagrams, and UAT test suites?' : 'Bạn muốn xem trực tiếp kho tài liệu BRD/SRS, sơ đồ BPMN 2.0, FSM và kịch bản UAT?'}
           </h3>
-          <p style={{ fontSize: '15px', color: '#27272A', margin: 0, lineHeight: '1.6', fontWeight: 500 }}>
-            Đội ngũ 5 kỹ sư công nghệ tại Đà Nẵng cung cấp dịch vụ phát triển website & SaaS trọn gói, tính giá theo Manday minh bạch, làm việc trực tiếp 1-1 với Tech Lead.
+          <p style={{ fontSize: '14.5px', color: '#27272A', margin: 0, lineHeight: '1.55', fontWeight: 500 }}>
+            {isEn
+              ? 'Open my Resume & BA Dossier page to download bilingual PDF CVs and browse live Google Drive BA folders for Biensovip.com and BrandHub.'
+              : 'Truy cập trang CV & Hồ Sơ BA để xem trực tuyến CV PDF song ngữ và mở kho Google Drive chứa 370+ Atomic FRs, BPMN/UML thực chiến.'}
           </p>
         </div>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
           <Link
-            to="/dich-vu"
-            data-cursor="Báo giá"
+            to="/resume"
+            data-cursor="CV & Kho SRS"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px',
               padding: '11px 22px', borderRadius: '999px',
@@ -603,12 +539,12 @@ const Projects = () => {
             onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-2px)'}
             onMouseLeave={e => e.currentTarget.style.transform = 'translateY(0)'}
           >
-            <span>Xem Bảng Giá & Dịch Vụ</span>
+            <span>{isEn ? 'View BA CV & SRS Drive' : 'Mở CV BA & Kho SRS Drive'}</span>
             <FaArrowRight size={11} />
           </Link>
           <Link
             to="/blog"
-            data-cursor="Blog Kỹ Thuật"
+            data-cursor="Blog Nghiệp Vụ BA"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px',
               padding: '11px 22px', borderRadius: '999px',
@@ -622,7 +558,7 @@ const Projects = () => {
             onMouseLeave={e => e.currentTarget.style.transform = 'translateY(0)'}
           >
             <FaNewspaper size={12} />
-            <span>Đọc Kỹ Thuật Blog</span>
+            <span>{isEn ? 'Read BA Case Notes' : 'Đọc Bài Viết BA & SRS'}</span>
           </Link>
         </div>
       </motion.div>

@@ -8,11 +8,11 @@ import { useTranslation } from 'react-i18next';
 
 const PAGE_META = {
     '/about':        { color: '#F5C242', stampBg: '#A7E8BD', decoration: FiCircle,   key: 'about',        code: 'DOSSIER // 01' },
-    '/projects':     { color: '#2563EB', stampBg: '#FDE68A', decoration: FiCode,     key: 'projects',     code: 'CASE STUDIES // 02' },
+    '/projects':     { color: '#2563EB', stampBg: '#FDE68A', decoration: FiCode,     key: 'projects',     code: 'BA CASE STUDIES // 02' },
     '/achievements': { color: '#18A96B', stampBg: '#F5C242', decoration: FiAward,    key: 'achievements', code: 'MILESTONES // 03' },
     '/activities':   { color: '#EC4899', stampBg: '#A7E8BD', decoration: FiUsers,    key: 'activities',   code: 'COMMUNITY // 04' },
     '/blog':         { color: '#EA580C', stampBg: '#FDE68A', decoration: FiEdit3,    key: 'blog',         code: 'FIELD NOTES // 05' },
-    '/resume':       { color: '#18181B', stampBg: '#F5C242', decoration: FiFileText, key: 'resume',       code: 'CURRICULUM VITAE // 06' },
+    '/resume':       { color: '#18181B', stampBg: '#F5C242', decoration: FiFileText, key: 'resume',       code: 'BA DOSSIER & CV // 06' },
     '/contact':      { color: '#EC4899', stampBg: '#F5C242', decoration: FiMail,     key: 'contact',      code: 'DIRECT LINE // 07' },
     '/dich-vu':      { color: '#2563EB', stampBg: '#F5C242', decoration: FiLayers,   key: 'services',     code: 'SYNAPFORGE // 08' },
     '/services':     { color: '#2563EB', stampBg: '#F5C242', decoration: FiLayers,   key: 'services',     code: 'SYNAPFORGE // 08' },
@@ -88,7 +88,7 @@ const PageBanner = () => {
                 "@type": "ListItem",
                 "position": 1,
                 "name": t('pageBanner.home'),
-                "item": "https://trung2605.github.io/"
+                "item": "https://www.letritrung.id.vn/"
             }
         ];
 
@@ -97,20 +97,20 @@ const PageBanner = () => {
                 "@type": "ListItem",
                 "position": 2,
                 "name": config.parentLabel,
-                "item": `https://trung2605.github.io${config.parentPath}`
+                "item": `https://www.letritrung.id.vn${config.parentPath}`
             });
             items.push({
                 "@type": "ListItem",
                 "position": 3,
                 "name": config.title,
-                "item": `https://trung2605.github.io${pathname}`
+                "item": `https://www.letritrung.id.vn${pathname}`
             });
         } else {
             items.push({
                 "@type": "ListItem",
                 "position": 2,
                 "name": config.title,
-                "item": `https://trung2605.github.io${pathname}`
+                "item": `https://www.letritrung.id.vn${pathname}`
             });
         }
 

@@ -64,7 +64,7 @@ const Footer = () => {
                                 fontWeight: 700,
                                 color: 'var(--color-ink-soft)',
                             }}>
-                                ✎ software architect
+                                ✎ business analyst
                             </span>
                         </Link>
                         <p style={{

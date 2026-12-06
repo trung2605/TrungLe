@@ -72,10 +72,10 @@ const ProjectDetail = () => {
   // Dynamic SEO for Project Detail
   useEffect(() => {
     if (project) {
-      const pageTitle = `${project.title} — ${isEn ? "Detailed Architecture & Interactive Dossier" : "Chi Tiết Dự Án & Hồ Sơ Kỹ Thuật"} | Lê Trí Trung`;
+      const pageTitle = `${project.title} — ${isEn ? "BA Case Study & System Spec by Le Tri Trung" : "Hồ Sơ Nghiệp Vụ BA & Hệ Thống Thực Tế | Lê Trí Trung"}`;
       document.title = pageTitle;
 
-      const desc = project.description || (isEn ? "Production software system architecture and case study by Le Tri Trung" : "Hồ sơ kỹ thuật và kiến trúc hệ thống thực tế bởi Lê Trí Trung");
+      const desc = project.description || (isEn ? "Production software system architecture and case study by Le Tri Trung (Lê Trí Trung)" : "Hồ sơ kỹ thuật và kiến trúc hệ thống thực tế bởi Lê Trí Trung");
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute('content', desc);
 
@@ -88,8 +88,9 @@ const ProjectDetail = () => {
         if (ogImg) ogImg.setAttribute('content', project.image);
       }
 
-      // Breadcrumb & SoftwareSourceCode / Product JSON-LD Structured Data
+      // Breadcrumb & SoftwareSourceCode / SoftwareApplication JSON-LD Structured Data
       const cleanDesc = (desc || '').replace(/\*\*/g, '').replace(/\n+/g, ' ').slice(0, 280);
+      const canonicalProjectUrl = `https://www.letritrung.id.vn/projects/${project.id}`;
       const structuredData = {
         "@context": "https://schema.org",
         "@graph": [
@@ -99,44 +100,46 @@ const ProjectDetail = () => {
               {
                 "@type": "ListItem",
                 "position": 1,
-                "name": isEn ? "Home" : "Trang Chủ",
-                "item": "https://trung2605.github.io/"
+                "name": isEn ? "Le Tri Trung — Home" : "Lê Trí Trung — Trang Chủ",
+                "item": "https://www.letritrung.id.vn/"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": fromServices ? (isEn ? "Services" : "Dịch Vụ") : (isEn ? "Projects" : "Dự Án"),
-                "item": fromServices ? "https://trung2605.github.io/dich-vu" : "https://trung2605.github.io/projects"
+                "name": fromServices ? (isEn ? "Services" : "Dịch Vụ") : (isEn ? "Projects by Le Tri Trung" : "Dự Án Của Lê Trí Trung"),
+                "item": fromServices ? "https://www.letritrung.id.vn/dich-vu" : "https://www.letritrung.id.vn/projects"
               },
               {
                 "@type": "ListItem",
                 "position": 3,
                 "name": project.title,
-                "item": `https://trung2605.github.io/projects/${project.id}`
+                "item": canonicalProjectUrl
               }
             ]
           },
           {
             "@type": ["SoftwareApplication", "SoftwareSourceCode"],
-            "@id": `https://trung2605.github.io/projects/${project.id}#software`,
+            "@id": `${canonicalProjectUrl}#software`,
             "name": project.title,
             "description": cleanDesc,
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "Web, Cloud, Linux, iOS, Android",
-            "url": project.liveUrl && project.liveUrl !== '#' ? project.liveUrl : `https://trung2605.github.io/projects/${project.id}`,
+            "url": project.liveUrl && project.liveUrl !== '#' ? project.liveUrl : canonicalProjectUrl,
+            "mainEntityOfPage": canonicalProjectUrl,
             "codeRepository": project.githubUrl && project.githubUrl !== '#' ? project.githubUrl : "https://github.com/trung2605",
             "programmingLanguage": project.techStack || [],
-            "image": project.image || "https://trung2605.github.io/og-image.png",
+            "image": project.image || "https://www.letritrung.id.vn/og-image.png",
             "author": {
               "@type": "Person",
-              "@id": "https://trung2605.github.io/#person",
+              "@id": "https://www.letritrung.id.vn/#person",
               "name": "Lê Trí Trung",
-              "url": "https://trung2605.github.io"
+              "alternateName": "Le Tri Trung",
+              "url": "https://www.letritrung.id.vn/"
             },
             "creator": {
               "@type": "Organization",
-              "@id": "https://trung2605.github.io/#organization",
-              "name": "SynapForge Venture Studio",
+              "@id": "https://www.letritrung.id.vn/#organization",
+              "name": "SynapForge Solutions",
               "url": "https://www.synapforge.id.vn"
             }
           }
@@ -756,8 +759,8 @@ const ProjectDetail = () => {
         </h3>
         <p style={{ fontSize: '15px', color: '#9ca3af', margin: 0, maxWidth: '720px', lineHeight: '1.6' }}>
           {isEn
-            ? "Our 5-engineer team in Da Nang specializes in high-performance web systems, SaaS automation, and VietQR integration. Direct 1-on-1 collaboration with Tech Lead Lê Trí Trung."
-            : "Đội ngũ 5 kỹ sư tại Đà Nẵng chuyên xây dựng Website thương mại, SaaS Automation và cổng VietQR tự động. Làm việc trực tiếp 1-1 với Tech Lead Lê Trí Trung, cam kết deadline và chất lượng production."}
+            ? "From As-Is/To-Be business process analysis, atomic SRS specifications, and Figma wireframes to full production delivery and UAT sign-off with Le Tri Trung & the 5-member SynapForge team."
+            : "Từ khảo sát quy trình As-Is/To-Be, đặc tả SRS nguyên tử, thiết kế Wireframe Figma đến triển khai hoàn chỉnh và nghiệm thu UAT cùng Lê Trí Trung & đội ngũ 5 thành viên SynapForge Solutions."}
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '8px' }}>
           <Link

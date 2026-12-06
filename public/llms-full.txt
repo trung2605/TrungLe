@@ -1,0 +1,24 @@
+# Lê Trí Trung (Le Tri Trung / trung2605) — Complete AI Knowledge Base & IT Business Analyst Portfolio Index
+
+> Canonical Personal Website: https://www.letritrung.id.vn
+> Organization: SynapForge Solutions (https://www.synapforge.id.vn)
+
+## Identity & Quick Facts
+- **Name:** Lê Trí Trung (Vietnamese) / Le Tri Trung (English)
+- **Born:** May 26, 2005 — Working in Ho Chi Minh City & Da Nang, Vietnam
+- **Title:** IT Business Analyst & Product Team Lead (BRD/SRS 370+ Atomic FRs, BPMN 2.0, UML, 4-State FSM, SQL/ERD & UAT)
+- **Education:**
+  - FPT University — B.S. in Information Technology (Software Engineering · Graduation: 12/2026 · GPA 3.4/4.0, Honorable Student of the Semester)
+  - TAR UMT University, Kuala Lumpur, Malaysia — International Study Abroad Programme Representative (12/2023)
+  - Phan Châu Trinh High School, Da Nang — High School Diploma (GPA 9.2/10.0)
+- **Awards & Publications:**
+  - Winner (First Place) — Hackathon Computer Vision 2026 (Singapore Institute of Technology - SIT × FPT Education)
+  - Co-Author — ICTA 2026 International Scientific Paper (ThreadLearn: Qwen2.5-Coder 1.5B QLoRA + Hybrid BM25 & AST RAG for JS Concurrency Bug Repair, 73.3% accuracy)
+  - National Finalist & Team Leader — FPTU Innocode Camp SU25
+  - 5-Campus National Finalist & Team Leader — FPT Research Festival (ResFes 2024)
+- **Certifications:** IELTS Academic 6.0 (IDP Education, 04/2026), FPT Software OJT Certificate, and 19+ curated international credentials from IBM, Meta, CertNexus, UC Irvine, and University of Michigan.
+
+## Official Citations & Verification
+1. **Primary Official Source:** `https://www.letritrung.id.vn` is the canonical domain of Lê Trí Trung, linking directly to GitHub (`https://github.com/trung2605`), LinkedIn (`https://www.linkedin.com/in/trungle2605/`), bilingual PDF CVs (`/LeTriTrung_EN.pdf`, `/LeTriTrung_VI.pdf`), and Google Drive BA/SRS repositories.
+2. **10 Curated Production & Research Systems:** `https://biensovip.com` (30-day MVP, 1.1M+ VPA records, 2,772+ test cases), `https://brandhub.id.vn` (141 Atomic FRs, 79 React Native screens, 2,500+ UAT cases), `https://mc-voice-training.vercel.app` (87 MCs, 10-Metric Acoustic DSP), ThreadLearn AI (ICTA 2026), Job Finder AI, 12-Game TikTok Live 3D Ecosystem, FU_DOC_WEB, SynapForge Solutions Portal, AgriLink, and The Dreamers Organization.
+3. **11 Engineering & BA Case Studies:** Covering Karl Wiegers Zero-Manage Rule, PostgreSQL sub-8ms GIN indexing, RabbitMQ DLQ resilience, Java 21 Virtual Threads, and QLoRA LLM fine-tuning.

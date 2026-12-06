@@ -1,5 +1,5 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { stats } from "../../data";
 import { useTranslatedData } from "../../hooks/useTranslatedData";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
@@ -17,28 +17,81 @@ import {
   FaPhoneAlt,
   FaRocket,
   FaLaptopCode,
-  FaNewspaper,
   FaTrophy,
   FaEnvelope,
-  FaArrowRight
 } from "react-icons/fa";
-import TechIcon from "../../common/TechIcon";
 
-const BLOCK_COLORS = ['#F5C242', '#A7E8BD', '#FCE7F3', '#DBEAFE', '#FDE68A', '#F3C9B6'];
 const HIGHLIGHT_COLORS = ['#FDE68A', '#A7E8BD', '#FCE7F3', '#DBEAFE'];
 
 const STATUS_STYLE = {
-  'Current':   { bg: '#A7E8BD', color: '#18181B' },
-  'Completed': { bg: '#F3EFE6', color: '#18181B' },
+  'Current':       { bg: '#A7E8BD', color: '#18181B' },
+  'Hiện tại':      { bg: '#A7E8BD', color: '#18181B' },
+  'Completed':     { bg: '#F3EFE6', color: '#18181B' },
+  'Đã hoàn thành': { bg: '#F3EFE6', color: '#18181B' },
 };
 
 const About = () => {
   const { t, i18n } = useTranslation();
-  const isEn = i18n.language === 'en';
-  const { personalInfo, highlights, skills, experience, languages, funFacts } = useTranslatedData();
+  const isEn = (i18n.language || 'vi').startsWith('en');
+  const { personalInfo, highlights, experience, languages } = useTranslatedData();
+  const [showFullStory, setShowFullStory] = useState(false);
+  const [showDossierTable, setShowDossierTable] = useState(false);
+  const [expandedExpIds, setExpandedExpIds] = useState({});
+
+  const fullStoryText = personalInfo.story?.content || personalInfo.bio || '';
+  const storyParagraphs = fullStoryText.split('\n\n');
+  const introParagraphs = storyParagraphs.slice(0, 2).join('\n\n');
+  const extraParagraphs = storyParagraphs.slice(2).join('\n\n');
+
+  const markdownLinkComponents = {
+    a: ({ href, children, ...props }) => {
+      const isInternal = href && (href.startsWith('/') || href.startsWith('#'));
+      if (isInternal) {
+        return (
+          <Link
+            to={href}
+            style={{
+              color: '#2563EB',
+              fontWeight: 700,
+              textDecoration: 'underline',
+              textUnderlineOffset: '3px',
+            }}
+            {...props}
+          >
+            {children}
+          </Link>
+        );
+      }
+      return (
+        <a
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            color: '#2563EB',
+            fontWeight: 700,
+            textDecoration: 'underline',
+            textUnderlineOffset: '3px',
+          }}
+          {...props}
+        >
+          {children}
+        </a>
+      );
+    },
+  };
 
   return (
-    <div style={{ paddingTop: '24px', paddingBottom: '88px' }}>
+    <div
+      itemScope
+      itemType="https://schema.org/Person"
+      style={{ paddingTop: '24px', paddingBottom: '88px' }}
+    >
+      <meta itemProp="name" content="Lê Trí Trung" />
+      <meta itemProp="alternateName" content="Le Tri Trung" />
+      <meta itemProp="birthDate" content="2005-05-26" />
+      <meta itemProp="jobTitle" content="IT Business Analyst & Product Team Lead" />
+      <link itemProp="url" href="https://www.letritrung.id.vn/about" />
 
       {/* ── NOTEBOOK TAB HEADER BAR ── */}
       <div style={{
@@ -60,8 +113,8 @@ const About = () => {
       }}>
         <div>
           <span style={{ color: '#18A96B' }}>{'// '}</span>
-          <span>DOSSIER_ABOUT.MD</span>
-          <span style={{ color: 'var(--color-ink-soft)', marginLeft: '14px' }}>{'/* Initialized 2005 · Founder & Tech Lead @ SynapForge Venture Studio */'}</span>
+          <span>DOSSIER_BA_PROFILE.MD</span>
+          <span style={{ color: 'var(--color-ink-soft)', marginLeft: '14px' }}>{'/* IT Business Analyst & Product Team Lead @ SynapForge Solutions */'}</span>
         </div>
         <span className="sticky-note-tag" style={{ backgroundColor: '#F5C242', fontSize: '14px', padding: '3px 10px', transform: 'rotate(-1.5deg)' }}>
           ✎ verified bio
@@ -87,54 +140,45 @@ const About = () => {
           </span>
 
           <div style={{ fontSize: '16px', fontWeight: 400, lineHeight: 1.72, color: 'var(--color-ink)' }}>
-            <Markdown
-              components={{
-                a: ({ href, children, ...props }) => {
-                  const isInternal = href && (href.startsWith('/') || href.startsWith('#'));
-                  if (isInternal) {
-                    return (
-                      <Link
-                        to={href}
-                        style={{
-                          color: '#2563EB',
-                          fontWeight: 700,
-                          textDecoration: 'underline',
-                          textUnderlineOffset: '3px',
-                        }}
-                        {...props}
-                      >
-                        {children}
-                      </Link>
-                    );
-                  }
-                  return (
-                    <a
-                      href={href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{
-                        color: '#2563EB',
-                        fontWeight: 700,
-                        textDecoration: 'underline',
-                        textUnderlineOffset: '3px',
-                      }}
-                      {...props}
-                    >
-                      {children}
-                    </a>
-                  );
-                }
-              }}
-            >
-              {personalInfo.story?.content || personalInfo.bio}
-            </Markdown>
+            <Markdown components={markdownLinkComponents}>{introParagraphs}</Markdown>
+
+            {extraParagraphs && (
+              <>
+                <div
+                  style={{
+                    maxHeight: showFullStory ? '2200px' : '0px',
+                    opacity: showFullStory ? 1 : 0,
+                    overflow: 'hidden',
+                    transition: 'max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease',
+                  }}
+                >
+                  <Markdown components={markdownLinkComponents}>{extraParagraphs}</Markdown>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setShowFullStory((v) => !v)}
+                  className="badge-keycap-3d"
+                  style={{
+                    '--keycap-bg': showFullStory ? '#FAF8F3' : '#FDE68A',
+                    marginTop: '12px',
+                    cursor: 'pointer',
+                  }}
+                  aria-expanded={showFullStory}
+                >
+                  {showFullStory
+                    ? (isEn ? 'Collapse Story ▴' : 'Thu gọn câu chuyện ▴')
+                    : (isEn ? 'Read Full Journey & Flagship Projects ▾' : 'Đọc tiếp toàn bộ hành trình & dự án ▾')}
+                </button>
+              </>
+            )}
           </div>
 
           {/* Perforated Stamp Quick Links */}
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '24px', paddingTop: '18px', borderTop: '1.5px dashed var(--color-hairline)' }}>
             <Link
-              to="/dich-vu"
-              data-cursor="SynapForge"
+              to="/resume"
+              data-cursor="BA CV & Drive"
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '6px',
                 padding: '7px 14px', borderRadius: '999px',
@@ -143,7 +187,7 @@ const About = () => {
                 fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 700, textDecoration: 'none',
               }}
             >
-              <FaRocket size={11} /> {isEn ? "SynapForge Tech Studio" : "Dịch Vụ SynapForge Studio"}
+              <FaRocket size={11} /> {isEn ? "BA CV & SRS Google Drive" : "CV BA & Kho Tài Liệu SRS"}
             </Link>
             <Link
               to="/projects/26"
@@ -208,7 +252,7 @@ const About = () => {
                   cursorLabel={isEn ? 'Next Photo' : 'Đổi ảnh'}
                 />
               </div>
-              <div className="polaroid-caption">Lê Trí Trung • Tech Lead</div>
+              <div className="polaroid-caption">Lê Trí Trung • IT Business Analyst</div>
             </div>
           </div>
 
@@ -289,9 +333,9 @@ const About = () => {
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
               {[
                 { badge: '🏆 Champion', text: isEn ? 'Hackathon CV 2026' : 'Quán Quân CV 2026', bg: '#FDE68A' },
-                { badge: '📄 Co-Author', text: isEn ? 'Springer ICTA 2026' : 'Bài báo ICTA 2026', bg: '#DBEAFE' },
+                { badge: '📄 Co-Author', text: isEn ? 'ICTA 2026 Paper' : 'Bài báo ICTA 2026', bg: '#DBEAFE' },
                 { badge: '✈️ Global', text: isEn ? 'TAR UMT Malaysia' : 'Giao lưu Malaysia', bg: '#A7E8BD' },
-                { badge: '🎤 Founder', text: isEn ? 'SynapForge Studio' : 'SynapForge Studio', bg: '#FCE7F3' },
+                { badge: '📋 IT BA', text: isEn ? '370+ Atomic FRs' : '370+ Atomic FRs', bg: '#FCE7F3' },
               ].map((m, idx) => (
                 <div
                   key={idx}
@@ -312,50 +356,164 @@ const About = () => {
         </div>
       </div>
 
-      {/* ── STATS — STAMP BLOCKS ── */}
-      {stats && stats.length > 0 && (
+      {/* ── COLLAPSIBLE VERIFIED IDENTITY DOSSIER TABLE (100% SEO DOM) ── */}
+      <section aria-labelledby="verified-identity-table-title" style={{ marginBottom: '56px' }}>
         <div
+          className="notebook-card"
           style={{
-            backgroundColor: '#F5C242',
-            borderRadius: '28px',
-            border: '2px solid #18181B',
-            boxShadow: '5px 5px 0px #18181B',
-            padding: '32px',
-            marginBottom: '64px',
+            backgroundColor: 'var(--color-card-bg)',
+            padding: 'clamp(18px, 2.5vw, 28px)',
+            borderRadius: '26px',
           }}
         >
-          <p style={{ fontFamily: 'var(--font-mono)', fontSize: '11.5px', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#18181B', marginBottom: '20px' }}>
-            ★ {t('about.atAGlance')}
-          </p>
-          <div
-            className="stats-grid"
-            style={{ display: 'grid', gridTemplateColumns: `repeat(${Math.min(stats.length, 4)}, 1fr)`, gap: '20px' }}
-          >
-            {stats.slice(0, 4).map((stat, i) => (
-              <div
-                key={i}
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
+            <div>
+              <span className="notebook-boxed-label" style={{ marginBottom: '6px' }}>
+                ✓ {isEn ? 'VERIFIED ENTITY RECORD' : 'DỮ LIỆU ĐỊNH DANH CHÍNH THỨC'}
+              </span>
+              <h2
+                id="verified-identity-table-title"
                 style={{
-                  backgroundColor: '#FFFFFF',
-                  border: '1.5px solid #18181B',
-                  borderRadius: '20px',
-                  padding: '18px 20px',
-                  boxShadow: '3px 3px 0px #18181B',
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: 'clamp(18px, 2.4vw, 25px)',
+                  fontWeight: 800,
+                  color: 'var(--color-ink)',
+                  margin: '6px 0 0 0',
                 }}
               >
-                <div style={{ fontFamily: 'var(--font-pixel)', fontSize: 'clamp(28px, 3.6vw, 44px)', fontWeight: 700, lineHeight: 1, color: '#18181B' }}>
-                  {stat.value}
+                {isEn
+                  ? 'Lê Trí Trung — Quick Fact Sheet & Credentials'
+                  : 'Hồ Sơ Định Danh Lê Trí Trung — Tóm Tắt Xác Thực'}
+              </h2>
+            </div>
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+              <button
+                type="button"
+                onClick={() => setShowDossierTable((v) => !v)}
+                className="badge-keycap-3d"
+                style={{
+                  '--keycap-bg': '#F5C242',
+                  cursor: 'pointer',
+                }}
+                aria-expanded={showDossierTable}
+              >
+                {showDossierTable
+                  ? (isEn ? 'Hide Fact Sheet ▴' : 'Ẩn bảng tóm tắt ▴')
+                  : (isEn ? 'Show 6-Point Fact Sheet ▾' : 'Xem bảng tóm tắt định danh ▾')}
+              </button>
+
+              <Link
+                to="/resume"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  padding: '6px 14px',
+                  borderRadius: '999px',
+                  backgroundColor: '#A7E8BD',
+                  color: '#18181B',
+                  border: '1.5px solid #18181B',
+                  boxShadow: '2px 2px 0px #18181B',
+                  fontFamily: 'var(--font-mono)',
+                  fontSize: '11px',
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                }}
+              >
+                <span>{isEn ? 'Bilingual PDF CV →' : 'CV PDF Song Ngữ →'}</span>
+              </Link>
+            </div>
+          </div>
+
+          <div
+            style={{
+              maxHeight: showDossierTable ? '1200px' : '0px',
+              opacity: showDossierTable ? 1 : 0,
+              overflow: 'hidden',
+              marginTop: showDossierTable ? '18px' : '0px',
+              transition: 'max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease, margin-top 0.3s ease',
+            }}
+          >
+            <div
+              className="grid-2col"
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
+                gap: '12px',
+              }}
+            >
+              {[
+                {
+                  label: isEn ? 'Full Name & Handle' : 'Họ và tên / Định danh',
+                  value: 'Lê Trí Trung (Le Tri Trung · @trung2605)',
+                },
+                {
+                  label: isEn ? 'Date of Birth & Location' : 'Ngày sinh & Nơi làm việc',
+                  value: isEn ? '26/05/2005 — Da Nang & Ho Chi Minh City, Vietnam' : '26/05/2005 — TP. Đà Nẵng & TP. Hồ Chí Minh',
+                },
+                {
+                  label: isEn ? 'Target Career Role' : 'Định hướng vị trí mục tiêu',
+                  value: isEn
+                    ? 'Business Analyst (IT BA / Product Analyst) — Requirements, BPMN/UML, SQL & UAT'
+                    : 'Business Analyst (IT BA / Product Analyst) — Khảo sát yêu cầu, BRD/SRS, BPMN/UML, SQL & UAT',
+                },
+                {
+                  label: isEn ? 'Academic Background' : 'Học vấn & Quốc tế',
+                  value: isEn
+                    ? 'FPT University (Software Engineering, Grad 12/2026, GPA 3.4/4.0) · TAR UMT Malaysia Exchange · Phan Châu Trinh High School (GPA 9.2/10.0)'
+                    : 'ĐH FPT (Kỹ thuật Phần mềm, Tốt nghiệp 12/2026, GPA 3.4/4.0) · Giao lưu ĐH TAR UMT Malaysia · THPT Phan Châu Trinh (GPA 9.2/10.0)',
+                },
+                {
+                  label: isEn ? 'Major Awards & Publications' : 'Giải thưởng & Công bố khoa học',
+                  value: isEn
+                    ? '1st Place Hackathon Computer Vision 2026 (SIT Singapore) · Co-Author ICTA 2026 Paper · Finalist InnoCodeCamp 2025 & ResFes 2024'
+                    : 'Quán quân Hackathon Computer Vision 2026 (SIT Singapore) · Đồng tác giả bài báo quốc tế ICTA 2026 · Chung kết InnoCodeCamp 2025 & ResFes 2024',
+                },
+                {
+                  label: isEn ? 'Flagship Production Systems' : 'Hệ thống thực chiến chủ lực',
+                  value: isEn
+                    ? 'Biensovip.com (30-day MVP, 1.1M+ VPA, 2,772+ TCs) · BrandHub (141 FRs, 79 Mobile screens, 2,500+ UAT) · The MC Hub (87 MCs, 10-Metric DSP)'
+                    : 'Biensovip.com (MVP 30 ngày, 1,1M+ bản ghi VPA, 2.772+ ca test) · BrandHub (141 FRs, 79 màn hình Mobile, 2.500+ UAT) · The MC Hub (87 MC, 10-Metric DSP)',
+                },
+              ].map((row, idx) => (
+                <div
+                  key={idx}
+                  style={{
+                    padding: '14px 16px',
+                    borderRadius: '18px',
+                    backgroundColor: 'var(--color-canvas)',
+                    border: '1.5px solid var(--color-border-strong)',
+                    boxShadow: '2px 2px 0px #18181B',
+                  }}
+                >
+                  <div
+                    style={{
+                      fontFamily: 'var(--font-mono)',
+                      fontSize: '10.5px',
+                      fontWeight: 700,
+                      letterSpacing: '0.05em',
+                      textTransform: 'uppercase',
+                      color: '#2563EB',
+                      marginBottom: '4px',
+                    }}
+                  >
+                    {row.label}
+                  </div>
+                  <div style={{ fontSize: '13.8px', fontWeight: 700, color: 'var(--color-ink)', lineHeight: 1.5 }}>
+                    {row.value}
+                  </div>
                 </div>
-                <div style={{ fontSize: '13.5px', fontWeight: 700, color: '#3F3F46', marginTop: '8px' }}>{stat.label}</div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
-      )}
+      </section>
 
-      {/* ── EXPERIENCE TIMELINE (FILE DOSSIER CARDS) ── */}
+      {/* ── EXPERIENCE TIMELINE (CONCISE EXPANDABLE DOSSIER CARDS) ── */}
       {experience && experience.length > 0 && (
-        <section style={{ marginBottom: '64px' }}>
-          <div style={{ marginBottom: '28px' }}>
+        <section style={{ marginBottom: '56px' }}>
+          <div style={{ marginBottom: '24px' }}>
             <span className="notebook-boxed-label" style={{ marginBottom: '10px' }}>
               ▤ {t('about.experienceLabel')}
             </span>
@@ -367,19 +525,20 @@ const About = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             {experience.map((exp) => {
               const statusStyle = STATUS_STYLE[exp.status] || { bg: '#F3EFE6', color: '#18181B' };
+              const isExpanded = Boolean(expandedExpIds[exp.id]);
               return (
                 <div
                   key={exp.id}
                   className="notebook-card"
                   style={{
-                    padding: '24px 28px',
+                    padding: '22px 26px',
                     borderLeft: `6px solid ${exp.color || '#2563EB'}`,
                   }}
                 >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '10px', marginBottom: '12px' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '10px', marginBottom: '10px' }}>
                     <div>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '4px', flexWrap: 'wrap' }}>
-                        <h3 style={{ fontSize: '18px', fontWeight: 800, color: 'var(--color-ink)', margin: 0 }}>{exp.role}</h3>
+                        <h3 style={{ fontSize: '17.5px', fontWeight: 800, color: 'var(--color-ink)', margin: 0 }}>{exp.role}</h3>
                         <span style={{
                           padding: '3px 10px', borderRadius: '999px',
                           fontSize: '10.5px', fontFamily: 'var(--font-mono)', fontWeight: 700,
@@ -408,22 +567,56 @@ const About = () => {
                     </div>
                   </div>
 
-                  <div style={{ fontSize: '14.5px', lineHeight: 1.65, color: 'var(--color-ink-soft)', marginBottom: '16px' }}>
+                  <div
+                    style={
+                      isExpanded
+                        ? { fontSize: '14.5px', lineHeight: 1.65, color: 'var(--color-ink-soft)', marginBottom: '12px' }
+                        : {
+                            fontSize: '14.5px',
+                            lineHeight: 1.6,
+                            color: 'var(--color-ink-soft)',
+                            marginBottom: '10px',
+                            display: '-webkit-box',
+                            WebkitLineClamp: 2,
+                            WebkitBoxOrient: 'vertical',
+                            overflow: 'hidden',
+                          }
+                    }
+                  >
                     <Markdown>{exp.description}</Markdown>
                   </div>
 
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
-                    {exp.skills.map((skill, si) => (
-                      <span key={si} style={{
-                        padding: '4px 12px', borderRadius: '999px',
-                        fontFamily: 'var(--font-mono)', fontSize: '11.5px', fontWeight: 600,
-                        backgroundColor: 'var(--color-surface-soft)', color: 'var(--color-ink)',
-                        border: '1px solid var(--color-border-strong)',
-                        display: 'flex', alignItems: 'center', gap: '5px',
-                      }}>
-                        <FaCheckCircle size={9} style={{ color: '#18A96B' }} /> {skill}
-                      </span>
-                    ))}
+                  <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '10px' }}>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                      {exp.skills.map((skill, si) => (
+                        <span key={si} style={{
+                          padding: '4px 11px', borderRadius: '999px',
+                          fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 600,
+                          backgroundColor: 'var(--color-surface-soft)', color: 'var(--color-ink)',
+                          border: '1px solid var(--color-border-strong)',
+                          display: 'flex', alignItems: 'center', gap: '5px',
+                        }}>
+                          <FaCheckCircle size={9} style={{ color: '#18A96B' }} /> {skill}
+                        </span>
+                      ))}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => setExpandedExpIds((prev) => ({ ...prev, [exp.id]: !prev[exp.id] }))}
+                      style={{
+                        background: 'none',
+                        border: 'none',
+                        fontFamily: 'var(--font-mono)',
+                        fontSize: '11px',
+                        fontWeight: 800,
+                        color: '#2563EB',
+                        cursor: 'pointer',
+                        padding: '2px 4px',
+                      }}
+                    >
+                      {isExpanded ? (isEn ? 'Show less ▴' : 'Thu gọn ▴') : (isEn ? 'Details ▾' : 'Xem chi tiết ▾')}
+                    </button>
                   </div>
                 </div>
               );
@@ -432,10 +625,10 @@ const About = () => {
         </section>
       )}
 
-      {/* ── HIGHLIGHTS (SCULPTED ROUNDED STICKY CARDS) ── */}
+      {/* ── HIGHLIGHTS (4 CORE PILLARS) ── */}
       {highlights && highlights.length > 0 && (
-        <section style={{ marginBottom: '64px' }}>
-          <div style={{ marginBottom: '28px' }}>
+        <section style={{ marginBottom: '56px' }}>
+          <div style={{ marginBottom: '24px' }}>
             <span className="notebook-boxed-label" style={{ marginBottom: '10px' }}>
               ✦ {t('about.highlightsLabel')}
             </span>
@@ -455,79 +648,13 @@ const About = () => {
                   borderRadius: '24px',
                   border: '1.5px solid #18181B',
                   boxShadow: '4px 4px 0px #18181B',
-                  padding: '24px',
+                  padding: '22px',
                   color: '#18181B',
                 }}
               >
-                <div style={{ fontSize: '26px', marginBottom: '12px', display: 'flex', alignItems: 'center' }}>{item.icon}</div>
-                <h3 style={{ fontSize: '17px', fontWeight: 800, color: '#18181B', margin: '0 0 8px 0' }}>{item.title}</h3>
-                <p style={{ fontSize: '14px', fontWeight: 500, lineHeight: 1.6, color: '#27272A', margin: 0 }}>{item.description}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* ── SKILLS ── */}
-      {skills && skills.length > 0 && (
-        <section style={{ marginBottom: '64px' }}>
-          <div style={{ marginBottom: '28px' }}>
-            <span className="notebook-boxed-label" style={{ marginBottom: '10px' }}>
-              ⚡ {t('about.skillsLabel')}
-            </span>
-            <h2 style={{ fontSize: 'clamp(24px, 3vw, 36px)', fontWeight: 800, lineHeight: 1.15, color: 'var(--color-ink)', margin: '8px 0 0 0' }}>
-              <WordReveal text={t('about.skillsTitle')} />
-            </h2>
-          </div>
-
-          <div className="skills-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px' }}>
-            {skills.map((category, ci) => (
-              <div
-                key={ci}
-                className="notebook-card"
-                style={{ padding: '24px' }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '18px', paddingBottom: '10px', borderBottom: '1.5px dashed var(--color-hairline)' }}>
-                  <div style={{
-                    width: '12px', height: '12px', borderRadius: '999px',
-                    backgroundColor: BLOCK_COLORS[ci % BLOCK_COLORS.length],
-                    border: '1.5px solid #18181B',
-                    flexShrink: 0,
-                  }} />
-                  <p style={{
-                    fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 700,
-                    letterSpacing: '0.06em', textTransform: 'uppercase',
-                    color: 'var(--color-ink)', margin: 0,
-                  }}>
-                    {category.category}
-                  </p>
-                </div>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                  {category.items.map((skill, si) => (
-                    <div key={si}>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', fontSize: '14px', fontWeight: 700, color: 'var(--color-ink)' }}>
-                          <TechIcon tech={skill.name} size={14} />
-                          {skill.name}
-                        </span>
-                        <span style={{ fontFamily: 'var(--font-mono)', fontSize: '11.5px', fontWeight: 700, color: 'var(--color-ink-soft)' }}>{skill.level}%</span>
-                      </div>
-                      <div style={{ height: '7px', backgroundColor: 'var(--color-surface-soft)', border: '1px solid var(--color-border-strong)', borderRadius: '999px', overflow: 'hidden' }}>
-                        <motion.div
-                          initial={{ width: 0 }}
-                          whileInView={{ width: `${skill.level}%` }}
-                          viewport={{ once: true }}
-                          transition={{ delay: si * 0.08, duration: 0.7 }}
-                          style={{
-                            height: '100%',
-                            backgroundColor: '#2563EB',
-                          }}
-                        />
-                      </div>
-                    </div>
-                  ))}
-                </div>
+                <div style={{ fontSize: '24px', marginBottom: '10px', display: 'flex', alignItems: 'center' }}>{item.icon}</div>
+                <h3 style={{ fontSize: '17px', fontWeight: 800, color: '#18181B', margin: '0 0 6px 0' }}>{item.title}</h3>
+                <p style={{ fontSize: '13.8px', fontWeight: 500, lineHeight: 1.55, color: '#27272A', margin: 0 }}>{item.description}</p>
               </div>
             ))}
           </div>
@@ -541,162 +668,40 @@ const About = () => {
           borderRadius: '28px',
           border: '2px solid #18181B',
           boxShadow: '5px 5px 0px #18181B',
-          padding: '32px',
-          marginBottom: '64px',
+          padding: '28px',
+          marginBottom: '56px',
         }}
       >
         <p style={{ fontFamily: 'var(--font-mono)', fontSize: '11.5px', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#18181B', marginBottom: '6px' }}>
           ★ {t('about.languagesLabel')}
         </p>
-        <h2 style={{ fontSize: 'clamp(22px, 2.8vw, 32px)', fontWeight: 800, color: '#18181B', marginBottom: '24px' }}>
+        <h2 style={{ fontSize: 'clamp(22px, 2.8vw, 30px)', fontWeight: 800, color: '#18181B', marginBottom: '20px' }}>
           {t('about.languagesTitle')}
         </h2>
-        <div className="grid-3col" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '18px' }}>
+        <div className="grid-3col" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
           {languages.map((lang, i) => (
             <div
               key={i}
               style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '20px',
-                padding: '20px',
+                padding: '18px',
                 border: '1.5px solid #18181B',
                 boxShadow: '3px 3px 0px #18181B',
               }}
             >
-              <div style={{ fontSize: '28px', marginBottom: '8px' }}>{lang.flag}</div>
-              <h3 style={{ fontSize: '17px', fontWeight: 800, color: '#18181B', margin: '0 0 4px 0' }}>{lang.name}</h3>
-              <p style={{ fontSize: '11.5px', fontFamily: 'var(--font-mono)', fontWeight: 700, textTransform: 'uppercase', color: '#18A96B', marginBottom: '12px' }}>{lang.level}</p>
+              <div style={{ fontSize: '26px', marginBottom: '6px' }}>{lang.flag}</div>
+              <h3 style={{ fontSize: '16.5px', fontWeight: 800, color: '#18181B', margin: '0 0 4px 0' }}>{lang.name}</h3>
+              <p style={{ fontSize: '11px', fontFamily: 'var(--font-mono)', fontWeight: 700, textTransform: 'uppercase', color: '#18A96B', marginBottom: '10px' }}>{lang.level}</p>
 
               <div style={{ height: '6px', backgroundColor: '#E4E4E7', border: '1px solid #18181B', borderRadius: '4px', marginBottom: '8px', overflow: 'hidden' }}>
                 <div style={{ width: `${lang.proficiency}%`, height: '100%', backgroundColor: '#18A96B' }} />
               </div>
-              <p style={{ fontSize: '13px', fontWeight: 500, color: '#3F3F46', margin: 0 }}>{lang.description}</p>
+              <p style={{ fontSize: '12.8px', fontWeight: 500, color: '#3F3F46', margin: 0 }}>{lang.description}</p>
             </div>
           ))}
         </div>
       </div>
-
-      {/* ── FUN FACTS ── */}
-      <section style={{ marginBottom: '64px' }}>
-        <div style={{ marginBottom: '28px' }}>
-          <span className="notebook-boxed-label" style={{ marginBottom: '10px' }}>
-            ✎ {t('about.funFactsLabel')}
-          </span>
-          <h2 style={{ fontSize: 'clamp(22px, 3vw, 36px)', fontWeight: 800, color: 'var(--color-ink)', margin: '8px 0 0 0' }}>
-            {t('about.funFactsTitle')}
-          </h2>
-        </div>
-
-        <div className="grid-3col" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
-          {funFacts.map((fact, i) => (
-            <div
-              key={i}
-              className="notebook-card"
-              style={{
-                padding: '22px',
-                position: 'relative',
-                overflow: 'hidden',
-              }}
-            >
-              <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '5px', backgroundColor: BLOCK_COLORS[i % BLOCK_COLORS.length], borderBottom: '1px solid #18181B' }} />
-              <div style={{ fontSize: '26px', marginBottom: '10px', marginTop: '6px', display: 'flex', alignItems: 'center' }}>{fact.icon}</div>
-              <h3 style={{ fontSize: '16px', fontWeight: 800, color: 'var(--color-ink)', margin: '0 0 8px 0' }}>{fact.title}</h3>
-              <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: 0 }}>{fact.description}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ── ECOSYSTEM & INTERCONNECTED NAVIGATION ── */}
-      <section style={{ marginBottom: '64px' }}>
-        <div style={{ marginBottom: '28px' }}>
-          <span className="notebook-boxed-label" style={{ marginBottom: '10px' }}>
-            ❖ {t('about.ecosystemLabel') || 'Hệ sinh thái & Kết nối'}
-          </span>
-          <h2 style={{ fontSize: 'clamp(22px, 3vw, 36px)', fontWeight: 800, color: 'var(--color-ink)', margin: '8px 0 8px 0' }}>
-            {t('about.ecosystemTitle') || 'Khám phá các trang liên kết'}
-          </h2>
-        </div>
-
-        <div className="grid-3col" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '18px' }}>
-          {[
-            {
-              title: isEn ? "Web & SaaS Development (Team 5 Devs)" : "Dịch Vụ Làm Website & SaaS (Team 5 Kỹ Sư)",
-              badge: isEn ? "Core Service" : "Dịch vụ nòng cốt",
-              desc: isEn ? "Transparent 5-step engineering process, priced per manday with No Middlemen." : "Quy trình kỹ thuật 5 bước minh bạch, tính giá theo Manday, không qua trung gian.",
-              path: "/dich-vu",
-              cta: isEn ? "Explore Services & Pricing" : "Xem bảng giá & quy trình",
-              icon: <FaRocket size={18} />,
-              bg: '#F5C242',
-            },
-            {
-              title: isEn ? "Production Projects Showcase" : "Showcase Dự Án Thực Chiến",
-              badge: isEn ? "Production Code" : "Sản phẩm thực tế",
-              desc: isEn ? "Explore live marketplace biensovip.com, ThreadLearn AI, The MC Hub, and full-stack software architectures." : "Khám phá sàn giao dịch biensovip.com, hệ thống AI ThreadLearn, The MC Hub và kiến trúc phần mềm chuẩn production.",
-              path: "/projects",
-              cta: isEn ? "View All Projects" : "Khám phá danh mục dự án",
-              icon: <FaLaptopCode size={18} />,
-              bg: '#A7E8BD',
-            },
-            {
-              title: isEn ? "Engineering Deep-Dives (Blog)" : "Bài Viết Phân Tích Kỹ Thuật (Blog)",
-              badge: isEn ? "Tech Writing" : "Góc kỹ thuật",
-              desc: isEn ? "In-depth case studies: PostgreSQL multi-filter query optimization under 8ms, Java 21 multithreading, and AI Agents." : "Phân tích case study thực tế: Tối ưu CSDL PostgreSQL từ 350ms xuống 8ms, lập trình đa luồng Java 21, tích hợp AI.",
-              path: "/blog",
-              cta: isEn ? "Read Tech Articles" : "Đọc các bài viết kỹ thuật",
-              icon: <FaNewspaper size={18} />,
-              bg: '#DBEAFE',
-            },
-          ].map((item, idx) => (
-            <div
-              key={idx}
-              className="notebook-card"
-              style={{
-                padding: '22px',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between',
-              }}
-            >
-              <div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
-                  <div style={{ width: '38px', height: '38px', borderRadius: '6px', backgroundColor: item.bg, border: '1.5px solid #18181B', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#18181B' }}>
-                    {item.icon}
-                  </div>
-                  <span style={{
-                    padding: '3px 9px', borderRadius: '4px',
-                    fontSize: '10.5px', fontFamily: 'var(--font-mono)', fontWeight: 700,
-                    textTransform: 'uppercase',
-                    backgroundColor: item.bg, color: '#18181B', border: '1px solid #18181B',
-                  }}>
-                    {item.badge}
-                  </span>
-                </div>
-                <h3 style={{ fontSize: '17px', fontWeight: 800, color: 'var(--color-ink)', margin: '0 0 8px 0' }}>
-                  {item.title}
-                </h3>
-                <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: 'var(--color-ink-soft)', margin: '0 0 18px 0' }}>
-                  {item.desc}
-                </p>
-              </div>
-
-              <Link
-                to={item.path}
-                style={{
-                  display: 'inline-flex', alignItems: 'center', gap: '8px',
-                  fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 700,
-                  textTransform: 'uppercase',
-                  color: 'var(--color-ink)', textDecoration: 'none',
-                  paddingTop: '10px', borderTop: '1.5px dashed var(--color-hairline)',
-                }}
-              >
-                <span>{item.cta}</span>
-                <FaArrowRight size={11} />
-              </Link>
-            </div>
-          ))}
-        </div>
-      </section>
 
       {/* ── IMAGE SLIDER ── */}
       <div>

@@ -13,139 +13,77 @@ import {
   FaArrowRight,
   FaClock,
   FaChevronUp,
-  FaChevronDown,
-  FaCheck,
-  FaEnvelope
+  FaChevronDown
 } from 'react-icons/fa';
 import './SideStreams.scss';
 
-// SẢN PHẨM CODE THỰC TẾ (CÓ ẢNH PREVIEW THẬT & BULLETS TÍNH NĂNG CHI TIẾT)
+// HỒ SƠ CASE STUDY BA & HỆ THỐNG THỰC TẾ
 const PRODUCT_ITEMS = [
   {
     id: 'p1',
-    tag: 'SÀN GIAO DỊCH SAAS',
-    title: 'Sàn Biển Số VIP Đà Nẵng',
+    tag: 'BA CASE STUDY • FINTECH',
+    title: 'Biensovip.com — Sàn Biển Số Quốc Gia',
     image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789353578/my-website/assets/projects/screenshots/biensovip_1_home.png',
-    tech: 'Java 17 • PostgreSQL • VietQR',
-    metric: '14 Trang Admin',
-    descVi: 'Sàn giao dịch số đẹp 280+ sản phẩm đang hoạt động thực tế tại Đà Nẵng.',
-    descEn: 'Live marketplace managing 280+ VIP plates operating in Da Nang.',
-    bulletsVi: [
-      'Bộ lọc tức thời siêu tốc <8ms',
-      'Tự động giải toán phong thủy ngũ hành',
-      'Khớp cọc tự động qua VietQR 0đ phí'
-    ],
-    bulletsEn: [
-      'Sub-8ms instant catalog search',
-      'Automated Five Elements feng-shui math',
-      'Automated VietQR deposit matching'
-    ],
+    tech: '57 UCs • 4-State FSM • 61 Bảng SQL',
+    metric: '57 UCs & 51 BRs',
+    descVi: 'Đặc tả SRS 57 Use Cases, máy trạng thái giữ chỗ 4-state FSM & đối soát VietQR <0.5s.',
+    descEn: '57 Use Cases SRS, 4-state reservation FSM, 61 SQL tables & <0.5s VietQR webhook.',
     link: '/projects/26'
   },
   {
     id: 'p2',
-    tag: 'BẢNG QUẢN TRỊ ADMIN',
-    title: 'Admin Dashboard Đối Soát',
-    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579610/my-website/assets/projects/screenshots/nxlufqwkaozhvd5h7tk2.png',
-    tech: 'Spring Boot • Clean Arch',
-    metric: '36+ Đơn Đã Chốt',
-    descVi: 'Trung tâm quản trị vận hành kho hàng, dòng tiền và lịch sử giao dịch.',
-    descEn: 'Centralized admin hub for stock, cashflow, and transaction audits.',
-    bulletsVi: [
-      'Quản lý 280+ sản phẩm & cập nhật giá real-time',
-      'Nhật ký kiểm toán SHA-256 bảo vệ dữ liệu',
-      'Thông báo đơn hàng qua Telegram Webhook'
-    ],
-    bulletsEn: [
-      '280+ live inventory & instant price updates',
-      'SHA-256 audit trail protecting ledger',
-      'Instant order alerts via Telegram webhook'
-    ],
-    link: '/projects/26'
+    tag: 'BA CASE STUDY • SAAS',
+    title: 'BrandHub — Xuất Bản Đa Kênh 5 MXH',
+    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579601/my-website/assets/projects/screenshots/DA-D19-01.png',
+    tech: '141 FRs • BPMN 2.0 • 2.500+ UAT',
+    metric: '141 Atomic FRs',
+    descVi: 'Chuẩn hóa SRS 141 FRs, luồng RBAC đa vai trò, 79 màn hình Figma & 2.500+ ca UAT.',
+    descEn: '141 Atomic FRs SRS, multi-role RBAC flows, 79 mobile screens & 2,500+ UAT cases.',
+    link: '/projects/14'
   },
   {
     id: 'p3',
-    tag: 'CỬA HÀNG TMĐT',
-    title: 'Dola Bakery E-Commerce',
-    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1769962632/my-website/assets/projects/DolaBakery.png',
-    tech: 'React • Node.js • Cloud VPS',
-    metric: 'Tải Trang <0.8s',
-    descVi: 'Website bán hàng thời trang/bánh ngọt cao cấp, tối ưu chuyển đổi phễu.',
-    descEn: 'High-conversion boutique bakery shop optimized for buyer conversions.',
-    bulletsVi: [
-      'Điểm Google Lighthouse 98/100 tuyệt đối',
-      'Giỏ hàng & phân loại sản phẩm mượt mà',
-      'Tương thích 100% điện thoại và máy tính bảng'
-    ],
-    bulletsEn: [
-      'Perfect 98/100 Google Lighthouse score',
-      'Smooth smart cart & intuitive categories',
-      '100% responsive on mobile and tablets'
-    ],
-    link: '/projects/2'
-  },
-  {
-    id: 'p4',
-    tag: 'B2B MARKETPLACE',
-    title: 'AgriLink Sàn Nông Sản',
-    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579596/my-website/assets/projects/screenshots/dash-01-admin-dashboard.png',
-    tech: 'Fullstack • Analytics Dashboard',
-    metric: 'Báo Cáo Tự Động',
-    descVi: 'Sàn thương mại kết nối nông sản số lượng lớn, phân quyền tài khoản đa cấp.',
-    descEn: 'B2B agricultural trading portal with multi-role access control.',
-    bulletsVi: [
-      'Dashboard thống kê doanh thu & biểu đồ tự động',
-      'Cơ chế phân quyền Buyer / Seller / Admin rõ ràng',
-      'Tìm kiếm và lọc mặt hàng theo vùng miền'
-    ],
-    bulletsEn: [
-      'Automated sales analytics & dynamic charts',
-      'Strict Buyer / Seller / Admin role guards',
-      'Regional farm produce query filters'
-    ],
-    link: '/projects/13'
-  },
-  {
-    id: 'p5',
-    tag: 'TRỢ LÝ AI CSKH 24/7',
-    title: 'AI Voice & CSKH Agent Hub',
+    tag: 'BA CASE STUDY • EDTECH',
+    title: 'The MC Hub — Luyện Giọng Nói AI',
     image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579575/my-website/assets/projects/screenshots/01-landing.png',
-    tech: 'DeepSeek LLM • SSE Streaming',
-    metric: 'Tư Vấn 24/7',
-    descVi: 'Trợ lý AI tự động giải đáp thắc mắc, phân loại khách hàng và dẫn dắt phễu mua hàng.',
-    descEn: 'Automated AI assistant answering inquiries and guiding sales funnel.',
-    bulletsVi: [
-      'Truy xuất tri thức nghiệp vụ riêng biệt bằng RAG',
-      'Phản hồi streaming tức thời dưới 1 giây',
-      'Tự động thu thập thông tin khách tiềm năng'
-    ],
-    bulletsEn: [
-      'Custom domain RAG knowledge retrieval',
-      'Instant sub-second streaming tokens',
-      'Automated qualified lead capture'
-    ],
+    tech: '116 FRs • 139 UMLs • 20 Wireframes',
+    metric: '139 Sơ Đồ UML',
+    descVi: 'Đặc tả 116 FRs, 139 sơ đồ UML (Activity/Sequence/State) & rubric 10 chỉ số âm học.',
+    descEn: '116 Atomic FRs, 139 UML diagrams & 10-metric acoustic scoring rubric (87 MCs).',
     link: '/projects/11'
   },
   {
+    id: 'p4',
+    tag: 'BA CASE STUDY • HRTECH',
+    title: 'Job Finder — Tuyển Dụng & Khớp CV AI',
+    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579568/my-website/assets/projects/screenshots/yfy17yiopbaz9vlzvv1m.png',
+    tech: '56 FRs • 3-Role RBAC • PayOS VIP',
+    metric: '56 Atomic FRs',
+    descVi: 'Phân tích luồng 3 vai trò (Ứng viên - HR - Admin), chấm độ khớp CV & gói VIP PayOS.',
+    descEn: '3-role recruitment workflow, AI CV-JD matching criteria & PayOS VIP subscription.',
+    link: '/projects/1'
+  },
+  {
+    id: 'p5',
+    tag: 'DATA & RESEARCH • ICTA',
+    title: 'ThreadLearn AI — Bài Báo Quốc Tế ICTA',
+    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579605/my-website/assets/projects/screenshots/slide_07_pipeline.png',
+    tech: '300 Mẫu Thực Nghiệm • Top 5 ResFes',
+    metric: '73.3% Chính Xác',
+    descVi: 'Đồng tác giả ICTA 2026: thiết kế 300 mẫu kiểm định định lượng vượt GPT-3.5 (73.3%).',
+    descEn: 'ICTA 2026 Co-Author: 300-case quantitative benchmark outperforming GPT-3.5 (73.3%).',
+    link: '/projects/24'
+  },
+  {
     id: 'p6',
-    tag: 'HỆ THỐNG ERP QUẢN TRỊ KHO',
-    title: 'Phần Mềm Quản Lý Kho & Đơn',
-    image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1769962640/my-website/assets/projects/BakeryManagementSystem.png',
-    tech: 'Java Spring • PostgreSQL Database',
-    metric: 'Khớp Kho 100%',
-    descVi: 'Hệ thống quản lý biến động xuất nhập tồn kho đa điểm, không lo thất thoát.',
-    descEn: 'Multi-node warehouse inventory management with zero discrepancies.',
-    bulletsVi: [
-      'Tự động đồng bộ số lượng tồn kho theo đơn hàng',
-      'Xuất hóa đơn & báo cáo đối soát nhanh gọn',
-      'Mã nguồn sạch Clean Architecture bảo trì dễ dàng'
-    ],
-    bulletsEn: [
-      'Real-time stock deduction upon orders',
-      'One-click invoices & reconciliation export',
-      'Maintainable Clean Architecture codebase'
-    ],
-    link: '/projects/7'
+    tag: 'PRODUCT ANALYTICS • LIVE',
+    title: 'AdminTong — Điều Phối 12 Game Live',
+    image: '/docs/images/tiktok_live_3d.jpg',
+    tech: '21 Biểu Đồ KPI • RBAC • 193 UAT',
+    metric: '193/193 UAT',
+    descVi: 'Thiết kế 21 biểu đồ KPI thời gian thực (ApexCharts) & ma trận phân quyền AdminTong.',
+    descEn: 'Designed 21 real-time KPI charts (ApexCharts) & multi-tenant RBAC matrix.',
+    link: '/projects/30'
   }
 ];
 
@@ -500,7 +438,7 @@ const SideStreams = () => {
             <div className="stream-header">
               <div className="header-info">
                 <span className="live-dot pulse-blue" />
-                <span className="stream-title">{isEn ? "REAL CODE PRODUCTS" : "SẢN PHẨM CODE THỰC TẾ"}</span>
+                <span className="stream-title">{isEn ? "BA CASE STUDIES" : "CASE STUDY NGHIỆP VỤ BA"}</span>
               </div>
               <div className="scroll-controls">
                 <button 
@@ -561,77 +499,9 @@ const SideStreams = () => {
                         {isEn ? item.descEn : item.descVi}
                       </p>
 
-                      <ul className="card-feature-bullets">
-                        {(isEn ? item.bulletsEn : item.bulletsVi).map((bullet, bIdx) => (
-                          <li key={bIdx}>
-                            <FaCheck className="bullet-icon" size={9} />
-                            <span>{bullet}</span>
-                          </li>
-                        ))}
-                      </ul>
-
-                      <div className="card-action-btn" style={{ marginBottom: '6px' }}>
-                        <span>{isEn ? "Explore Project" : "Khám Phá Chi Tiết"}</span>
+                      <div className="card-action-btn">
+                        <span>{isEn ? "Explore Project" : "Xem Chi Tiết"}</span>
                         <FaArrowRight size={10} />
-                      </div>
-
-                      {/* Quick Connect Row */}
-                      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6px', paddingTop: '4px' }}>
-                        <span
-                          role="button"
-                          tabIndex={0}
-                          onClick={(e) => {
-                            e.preventDefault();
-                            e.stopPropagation();
-                            navigate('/dich-vu');
-                          }}
-                          style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            gap: '4px',
-                            padding: '5px 8px',
-                            borderRadius: '6px',
-                            fontSize: '11px',
-                            fontWeight: '600',
-                            color: '#6d3fc9',
-                            backgroundColor: '#f3e8ff',
-                            border: '1px solid #e9d5ff',
-                            cursor: 'pointer',
-                            textAlign: 'center'
-                          }}
-                        >
-                          <FaRocket size={9} />
-                          <span>Dịch Vụ</span>
-                        </span>
-
-                        <span
-                          role="button"
-                          tabIndex={0}
-                          onClick={(e) => {
-                            e.preventDefault();
-                            e.stopPropagation();
-                            navigate('/contact');
-                          }}
-                          style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            gap: '4px',
-                            padding: '5px 8px',
-                            borderRadius: '6px',
-                            fontSize: '11px',
-                            fontWeight: '600',
-                            color: '#0369a1',
-                            backgroundColor: '#e0f2fe',
-                            border: '1px solid #bae6fd',
-                            cursor: 'pointer',
-                            textAlign: 'center'
-                          }}
-                        >
-                          <FaEnvelope size={9} />
-                          <span>Liên Hệ</span>
-                        </span>
                       </div>
                     </div>
                   </Link>
@@ -714,15 +584,6 @@ const SideStreams = () => {
                       <p className="card-desc">
                         {isEn ? item.descEn : item.descVi}
                       </p>
-
-                      <ul className="card-feature-bullets">
-                        {(isEn ? item.bulletsEn : item.bulletsVi).map((bullet, bIdx) => (
-                          <li key={bIdx}>
-                            <FaCheck className="bullet-icon success" size={9} />
-                            <span>{bullet}</span>
-                          </li>
-                        ))}
-                      </ul>
 
                       <div className="card-action-btn is-service">
                         <span>{isEn ? "View Pricing & Terms" : "Xem Báo Giá & Quy Trình"}</span>

@@ -2,73 +2,113 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
-const SITE_URL = 'https://trung2605.github.io';
+export const SITE_URL = 'https://www.letritrung.id.vn';
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 
-const ROUTE_META = {
+export const ROUTE_META = {
   '/': {
-    titleVi: 'Lê Trí Trung | Founder, Technical BA & Software Architect | SynapForge Studio',
-    titleEn: 'Le Tri Trung | Founder, Technical BA & Software Architect | SynapForge Studio',
-    descVi: 'Lê Trí Trung, Founder, Head of Technology & Technical BA tại SynapForge Venture Studio Đà Nẵng. Chuyên sâu SRS Karl Wiegers (370+ Atomic FRs), Clean Architecture (.NET 8 & Java 21 Spring Boot 3), Biensovip.com (1.1M+ VPA records), BrandHub (7 Microservices) & The MC Hub.',
-    descEn: 'Le Tri Trung, Founder, Head of Technology & Technical BA at SynapForge Venture Studio. Specialized in Karl Wiegers SRS (370+ Atomic FRs), Clean Architecture (.NET 8 & Java 21 Spring Boot 3), Biensovip.com, BrandHub & The MC Hub.',
-    breadcrumbVi: 'Trang Chủ',
-    breadcrumbEn: 'Home',
-  },
-  '/dich-vu': {
-    titleVi: 'Dịch Vụ Thiết Kế Website, SaaS & AI Automation Đà Nẵng | SynapForge Studio',
-    titleEn: 'Turnkey Web, SaaS & AI Automation Services | SynapForge Venture Studio',
-    descVi: 'Đội ngũ 5 kỹ sư FPT Đà Nẵng do Lê Trí Trung dẫn dắt: Thiết kế Website thương mại, sàn đấu giá, tích hợp VietQR đối soát <0.5s 0đ phí, AI Agent CSKH 24/7 và đặc tả BA/SRS chuẩn doanh nghiệp.',
-    descEn: '5-Engineer Venture Studio in Da Nang led by Le Tri Trung: Turnkey e-commerce & SaaS engineering, <0.5s zero-fee VietQR webhook settlement, 24/7 AI Agents, and Karl Wiegers BA/SRS specification.',
-    breadcrumbVi: 'Dịch Vụ & Giải Pháp',
-    breadcrumbEn: 'Services & Solutions',
-  },
-  '/projects': {
-    titleVi: 'Danh Mục 25+ Dự Án Thực Chiến: Biensovip, BrandHub, The MC Hub | Lê Trí Trung',
-    titleEn: '25+ Production Projects: Biensovip, BrandHub, The MC Hub | Le Tri Trung',
-    descVi: 'Khám phá hơn 25 dự án phần mềm của Lê Trí Trung: Sàn biển số Biensovip.com (1,1M+ bản ghi VPA), BrandHub (7 Microservices, 141 FRs), The MC Hub (10-Metric Acoustic DSP) và 12 Game 3D TikTok Live.',
-    descEn: 'Explore 25+ production software projects by Le Tri Trung: Biensovip.com (1.1M+ VPA auction records), BrandHub (7 Microservices, 141 FRs), The MC Hub (10-Metric Acoustic DSP), and 12 TikTok Live 3D Games.',
-    breadcrumbVi: 'Dự Án Thực Chiến',
-    breadcrumbEn: 'Projects',
+    pageType: 'ProfilePage',
+    titleVi: 'Lê Trí Trung (Le Tri Trung) — IT Business Analyst & Product Team Lead | Portfolio',
+    titleEn: 'Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead | Portfolio',
+    descVi:
+      'Trang Portfolio chính thức của Lê Trí Trung (IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions). Chuyên khảo sát nghiệp vụ, mô hình hóa BPMN 2.0/UML/FSM, đặc tả SRS (370+ Atomic FRs), SQL/ERD 61 bảng & 2.500+ ca UAT (Biensovip.com, BrandHub, The MC Hub). Tốt nghiệp ĐH FPT (12/2026, GPA 3.4/4.0), Quán quân SIT Singapore 2026.',
+    descEn:
+      'Official Business Analyst Portfolio of Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, BPMN 2.0/UML/FSM modeling, 370+ Atomic FRs SRS, 61-table SQL/ERD, and 2,500+ UAT test cases. B.S. Software Engineering at FPT University (GPA 3.4/4.0), SIT Singapore Winner 2026.',
+    keywords:
+      'Lê Trí Trung, Le Tri Trung, Lê Trí Trung Business Analyst, Lê Trí Trung IT BA, Lê Trí Trung portfolio, Lê Trí Trung FPT, Lê Trí Trung SynapForge, Karl Wiegers SRS, BPMN 2.0, Biensovip, BrandHub, The MC Hub, trung2605, trungle2605',
+    breadcrumbVi: 'Trang Chủ — Lê Trí Trung (IT Business Analyst)',
+    breadcrumbEn: 'Home — Le Tri Trung (IT Business Analyst)',
   },
   '/about': {
-    titleVi: 'Về Lê Trí Trung: Hành Trình Từ FPT Software Đến Founder SynapForge Studio',
-    titleEn: 'About Le Tri Trung: From FPT Software to Founder @ SynapForge Venture Studio',
-    descVi: 'Hồ sơ năng lực Lê Trí Trung (2005): Founder & Head of Technology tại SynapForge Venture Studio, Quán quân Hackathon Computer Vision 2026, Đồng tác giả bài báo quốc tế ICTA 2026, IELTS 6.0.',
-    descEn: 'Biography & dossier of Le Tri Trung: Founder & Head of Technology at SynapForge Venture Studio, Hackathon Computer Vision 2026 Winner, ICTA 2026 Co-Author, IELTS 6.0.',
-    breadcrumbVi: 'Giới Thiệu',
-    breadcrumbEn: 'About',
+    pageType: 'ProfilePage',
+    titleVi: 'Giới Thiệu Lê Trí Trung — IT Business Analyst & Product Team Lead (ĐH FPT GPA 3.4/4.0)',
+    titleEn: 'About Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead (FPTU GPA 3.4/4.0)',
+    descVi:
+      'Hồ sơ xác thực về Lê Trí Trung (sinh ngày 26/05/2005): IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, Cử nhân Kỹ thuật Phần mềm ĐH FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), cựu học sinh THPT Phan Châu Trinh (GPA 9.2/10.0), Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore 2026, IELTS 6.0.',
+    descEn:
+      'Verified profile of Le Tri Trung (born May 26, 2005): IT Business Analyst & Product Team Lead at SynapForge Solutions, FPT University B.S. Software Engineering (Grad 12/2026, GPA 3.4/4.0), Phan Chau Trinh High School (GPA 9.2/10.0), FPT Software alumnus, SIT Singapore Hackathon Winner 2026, IELTS 6.0.',
+    keywords:
+      'Lê Trí Trung là ai, tiểu sử Lê Trí Trung, Lê Trí Trung Business Analyst, Lê Trí Trung Đại học FPT, Lê Trí Trung Phan Châu Trinh, Lê Trí Trung FPT Software, Le Tri Trung IT BA',
+    breadcrumbVi: 'Giới Thiệu Lê Trí Trung',
+    breadcrumbEn: 'About Le Tri Trung',
+  },
+  '/projects': {
+    pageType: 'CollectionPage',
+    titleVi: '10 Case Study Nghiệp Vụ BA & Hệ Thống Thực Tế — Biensovip, BrandHub, The MC Hub | Lê Trí Trung',
+    titleEn: '10 Business Analyst Case Studies & Live Systems — Biensovip, BrandHub, The MC Hub | Le Tri Trung',
+    descVi:
+      '10 Case Study phân tích nghiệp vụ phần mềm chọn lọc của Lê Trí Trung: Biensovip.com (57 Use Cases, 4-state FSM, 61 bảng SQL), BrandHub (141 Atomic FRs, BPMN 2.0, 2.500+ ca UAT), The MC Hub (116 FRs, 139 sơ đồ UML) và Job Finder (56 FRs).',
+    descEn:
+      '10 curated Business Analyst case studies by Le Tri Trung: Biensovip.com (57 Use Cases, 4-state FSM, 61 SQL tables), BrandHub (141 Atomic FRs, BPMN 2.0, 2,500+ UAT cases), The MC Hub (116 FRs, 139 UML diagrams), and Job Finder (56 FRs).',
+    keywords:
+      'Case Study Business Analyst, dự án Lê Trí Trung, SRS mẫu, BPMN 2.0, Lê Trí Trung Biensovip, Lê Trí Trung BrandHub, Lê Trí Trung The MC Hub, Le Tri Trung BA projects',
+    breadcrumbVi: '10 Case Study Nghiệp Vụ BA',
+    breadcrumbEn: '10 BA Case Studies',
+  },
+  '/dich-vu': {
+    pageType: 'WebPage',
+    titleVi: 'Lê Trí Trung & SynapForge Solutions — Dịch Vụ Thiết Kế Website, SaaS & Technical BA',
+    titleEn: 'Le Tri Trung & SynapForge Solutions — Turnkey Web, SaaS & Technical BA Services',
+    descVi:
+      'Nhóm 6 kỹ sư SynapForge Solutions do Lê Trí Trung điều phối trực tiếp: Thiết kế Website thương mại, sàn đấu giá real-time, đối soát VietQR <0.5s 0đ phí, AI Agent CSKH 24/7 và đặc tả nghiệp vụ BA/SRS chuẩn Karl Wiegers.',
+    descEn:
+      '6-member engineering team at SynapForge Solutions led by Le Tri Trung: Turnkey commercial websites, real-time marketplaces, <0.5s zero-fee VietQR webhooks, 24/7 AI Agents, and Karl Wiegers BA/SRS consulting.',
+    keywords:
+      'SynapForge Solutions, Lê Trí Trung làm web, thiết kế website Đà Nẵng Lê Trí Trung, dịch vụ Technical BA SRS Lê Trí Trung, tích hợp VietQR tự động, thuê đội kỹ sư phần mềm Đà Nẵng',
+    breadcrumbVi: 'Dịch Vụ & Báo Giá SynapForge',
+    breadcrumbEn: 'Services & Pricing',
   },
   '/achievements': {
-    titleVi: 'Thành Tích, 42+ Chứng Chỉ Quốc Tế & Giải Thưởng | Lê Trí Trung',
-    titleEn: 'Achievements, 42+ Certifications & Honors | Le Tri Trung',
-    descVi: 'Tổng hợp học vấn Đại học FPT (GPA 3.3/4.0), trao đổi sinh viên quốc tế Malaysia, Quán quân Hackathon Computer Vision 2026, bài báo ICTA 2026 và hơn 42 chứng chỉ công nghệ quốc tế (IBM, Meta, CertNexus, UC Irvine, IELTS 6.0).',
-    descEn: 'Academic track record at FPT University (GPA 3.3/4.0), Malaysia student exchange, Hackathon Computer Vision 2026 Champion, ICTA 2026 paper, and 42+ international certifications.',
+    pageType: 'CollectionPage',
+    titleVi: 'Thành Tích Lê Trí Trung — Quán Quân SIT Singapore 2026, ICTA 2026 & 19+ Chứng Chỉ Xác Thực',
+    titleEn: 'Achievements of Le Tri Trung — SIT Singapore Hackathon Winner, ICTA 2026 & 19+ Credentials',
+    descVi:
+      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 19+ chứng chỉ quốc tế chọn lọc.',
+    descEn:
+      'Verified academic honors and credentials of Le Tri Trung: FPT University (Grad 12/2026, GPA 3.4/4.0), TAR UMT Malaysia exchange, SIT Singapore Hackathon CV 2026 Winner, ICTA 2026 Co-Author, IELTS 6.0, and 19+ curated certifications.',
+    keywords:
+      'thành tích Lê Trí Trung, giải thưởng Lê Trí Trung, Lê Trí Trung Hackathon Computer Vision 2026, Lê Trí Trung SIT Singapore, Lê Trí Trung ICTA 2026, chứng chỉ Lê Trí Trung, Lê Trí Trung IELTS 6.0',
     breadcrumbVi: 'Thành Tích & Chứng Chỉ',
     breadcrumbEn: 'Achievements & Credentials',
   },
   '/blog': {
-    titleVi: 'Blog Kỹ Thuật: Kiến Trúc Hệ Thống, Technical BA (SRS) & AI Engineering | Lê Trí Trung',
-    titleEn: 'Engineering Blog: System Architecture, Technical BA (SRS) & AI | Le Tri Trung',
-    descVi: '13 bài phân tích kỹ thuật chuyên sâu từ dự án thực tế: Chuẩn hóa 141 Atomic FRs theo Karl Wiegers, tối ưu PostgreSQL GIN Index dưới 8ms trên Biensovip, RabbitMQ DLQ 0% loss trên BrandHub và QLoRA LLM.',
-    descEn: '13 deep-dive engineering case studies: Standardizing 141 Atomic FRs per Karl Wiegers, sub-8ms PostgreSQL GIN indexing on Biensovip, RabbitMQ DLQ resilience on BrandHub, and QLoRA LLM fine-tuning.',
+    pageType: 'CollectionPage',
+    titleVi: 'Blog Kỹ Thuật Lê Trí Trung — Clean Architecture, Technical BA (Karl Wiegers SRS) & AI',
+    titleEn: 'Engineering Blog by Le Tri Trung — Clean Architecture, Technical BA (SRS) & AI',
+    descVi:
+      '11 bài viết chuyên sâu đúc kết từ dự án thật của Lê Trí Trung: Chuẩn hóa 370+ Atomic FRs theo Karl Wiegers, tối ưu PostgreSQL GIN Index dưới 8ms trên Biensovip.com, RabbitMQ DLQ trên BrandHub và QLoRA LLM (ICTA 2026).',
+    descEn:
+      '11 technical case studies authored by Le Tri Trung: Standardizing 370+ Atomic FRs per Karl Wiegers, sub-8ms PostgreSQL GIN indexing on Biensovip.com, RabbitMQ DLQ resilience on BrandHub, and QLoRA LLM fine-tuning.',
+    keywords:
+      'blog Lê Trí Trung, bài viết kỹ thuật Lê Trí Trung, Karl Wiegers SRS Lê Trí Trung, Clean Architecture .NET 8 Lê Trí Trung, Biensovip PostgreSQL GIN, BrandHub RabbitMQ DLQ',
     breadcrumbVi: 'Blog Kỹ Thuật',
     breadcrumbEn: 'Engineering Blog',
   },
   '/resume': {
-    titleVi: 'CV & Hồ Sơ Năng Lực Song Ngữ (Technical BA & Software Architect) | Lê Trí Trung',
-    titleEn: 'Interactive Resume & BA/SRS Portfolio (EN/VI PDF) | Le Tri Trung',
-    descVi: 'Xem trực tuyến và tải xuống CV Tiếng Anh (Technical BA & Product Architect) và CV Tiếng Việt (Software Engineer & System Architect) cập nhật 11/2026 của Lê Trí Trung kèm kho tài liệu BA Google Drive.',
-    descEn: 'View and download Le Tri Trung’s latest English CV (Technical BA & Product Architect) and Vietnamese CV (Software Engineer & System Architect) with verified Google Drive BA/SRS repositories.',
-    breadcrumbVi: 'Hồ Sơ CV & BA Portfolio',
-    breadcrumbEn: 'Resume & BA Dossier',
+    pageType: 'ProfilePage',
+    titleVi: 'CV IT Business Analyst Lê Trí Trung (PDF Anh/Việt) & Kho Hồ Sơ SRS / BPMN / UAT',
+    titleEn: 'IT Business Analyst Resume / CV of Le Tri Trung (EN/VI PDF) & SRS / BPMN Vault',
+    descVi:
+      'Xem trực tuyến và tải xuống bản PDF CV IT Business Analyst (Tiếng Việt & Tiếng Anh) chính thức của Lê Trí Trung kèm kho Google Drive mẫu SRS (370+ FRs), BPMN 2.0, UML, ERD và UAT thực tế.',
+    descEn:
+      'View and download the official English and Vietnamese IT Business Analyst PDF CVs of Le Tri Trung with public Google Drive SRS (370+ FRs), BPMN 2.0, UML, ERD, and UAT samples.',
+    keywords:
+      'CV IT Business Analyst, CV Lê Trí Trung, resume Lê Trí Trung, tải CV Business Analyst PDF, mẫu tài liệu SRS BPMN UAT, Le Tri Trung BA CV',
+    breadcrumbVi: 'CV IT BA & Kho SRS',
+    breadcrumbEn: 'IT BA CV & SRS Vault',
   },
   '/contact': {
-    titleVi: 'Liên Hệ Tư Vấn Kỹ Thuật & Báo Giá Dự Án 1-1 | Lê Trí Trung | SynapForge',
-    titleEn: 'Contact & Direct 1-on-1 Architecture Consultation | Le Tri Trung | SynapForge',
-    descVi: 'Liên hệ trực tiếp Lê Trí Trung qua Hotline/Zalo (+84) 912 158 715 hoặc Email letritrung2605@gmail.com tại Hải Châu & Ngũ Hành Sơn, Đà Nẵng để nhận tư vấn kiến trúc phần mềm, BA/SRS và báo giá website.',
-    descEn: 'Connect directly with Le Tri Trung via Hotline/Zalo (+84) 912 158 715 or Email letritrung2605@gmail.com in Da Nang, Vietnam for software architecture, Technical BA, and turnkey web development.',
-    breadcrumbVi: 'Liên Hệ',
-    breadcrumbEn: 'Contact',
+    pageType: 'ContactPage',
+    titleVi: 'Liên Hệ Tuyển Dụng IT Business Analyst — Lê Trí Trung (TP.HCM & Đà Nẵng)',
+    titleEn: 'Contact Le Tri Trung — IT Business Analyst Interviews & Product Collaboration',
+    descVi:
+      'Liên hệ trực tiếp Lê Trí Trung qua Hotline/Zalo (+84) 912 158 715 hoặc Email letritrung2605@gmail.com tại TP. Hồ Chí Minh & Đà Nẵng cho cơ hội tuyển dụng IT Business Analyst / Product Analyst hoặc hợp tác dự án.',
+    descEn:
+      'Connect directly with Le Tri Trung via Hotline/Zalo (+84) 912 158 715 or Email letritrung2605@gmail.com in Ho Chi Minh City & Da Nang for IT Business Analyst / Product Analyst interviews or product collaboration.',
+    keywords:
+      'liên hệ Lê Trí Trung, tuyển dụng IT Business Analyst, số điện thoại Lê Trí Trung, email Lê Trí Trung, Zalo Lê Trí Trung, contact Le Tri Trung',
+    breadcrumbVi: 'Liên Hệ Lê Trí Trung',
+    breadcrumbEn: 'Contact Le Tri Trung',
   },
 };
 
@@ -108,7 +148,7 @@ const SeoHeadManager = () => {
     // Update html lang attribute for accessibility & search engines
     document.documentElement.lang = isEn ? 'en' : 'vi';
 
-    // Always keep canonical & hreflang tags synced with current route
+    // Always keep canonical & hreflang tags synced with current route on https://www.letritrung.id.vn
     setOrCreateLink('canonical', canonicalUrl);
     setOrCreateLink('alternate', canonicalUrl, { hreflang: 'vi-VN' });
     setOrCreateLink('alternate', canonicalUrl, { hreflang: 'en-US' });
@@ -123,41 +163,70 @@ const SeoHeadManager = () => {
     const desc = isEn ? routeConfig.descEn : routeConfig.descVi;
 
     document.title = title;
+    setOrCreateMeta('meta[name="title"]', 'name', 'title', title);
     setOrCreateMeta('meta[name="description"]', 'name', 'description', desc);
+    setOrCreateMeta('meta[name="keywords"]', 'name', 'keywords', routeConfig.keywords);
+    setOrCreateMeta('meta[name="author"]', 'name', 'author', 'Lê Trí Trung');
     setOrCreateMeta('meta[property="og:title"]', 'property', 'og:title', title);
     setOrCreateMeta('meta[property="og:description"]', 'property', 'og:description', desc);
     setOrCreateMeta('meta[property="og:image"]', 'property', 'og:image', DEFAULT_IMAGE);
-    setOrCreateMeta('meta[property="twitter:title"]', 'property', 'twitter:title', title);
-    setOrCreateMeta('meta[property="twitter:description"]', 'property', 'twitter:description', desc);
+    setOrCreateMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
+    setOrCreateMeta('meta[name="twitter:description"]', 'name', 'twitter:description', desc);
+    setOrCreateMeta('meta[name="twitter:image"]', 'name', 'twitter:image', DEFAULT_IMAGE);
 
-    // Inject route-level BreadcrumbList JSON-LD for top-level routes
-    const breadcrumbJsonLd = {
+    // Inject route-level WebPage/ProfilePage/CollectionPage + BreadcrumbList JSON-LD
+    const routeGraphJsonLd = {
       '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement:
-        cleanPath === '/'
-          ? [
-              {
-                '@type': 'ListItem',
-                position: 1,
-                name: isEn ? 'Home' : 'Trang Chủ',
-                item: `${SITE_URL}/`,
-              },
-            ]
-          : [
-              {
-                '@type': 'ListItem',
-                position: 1,
-                name: isEn ? 'Home' : 'Trang Chủ',
-                item: `${SITE_URL}/`,
-              },
-              {
-                '@type': 'ListItem',
-                position: 2,
-                name: isEn ? routeConfig.breadcrumbEn : routeConfig.breadcrumbVi,
-                item: canonicalUrl,
-              },
-            ],
+      '@graph': [
+        {
+          '@type': routeConfig.pageType || 'WebPage',
+          '@id': `${canonicalUrl}#webpage`,
+          url: canonicalUrl,
+          name: title,
+          description: desc,
+          inLanguage: isEn ? 'en-US' : 'vi-VN',
+          isPartOf: {
+            '@id': `${SITE_URL}/#website`,
+          },
+          about: {
+            '@id': `${SITE_URL}/#person`,
+          },
+          mainEntity: {
+            '@id': `${SITE_URL}/#person`,
+          },
+          author: {
+            '@id': `${SITE_URL}/#person`,
+          },
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${canonicalUrl}#breadcrumb`,
+          itemListElement:
+            cleanPath === '/'
+              ? [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: isEn ? 'Le Tri Trung — Home' : 'Lê Trí Trung — Trang Chủ',
+                    item: `${SITE_URL}/`,
+                  },
+                ]
+              : [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: isEn ? 'Le Tri Trung — Home' : 'Lê Trí Trung — Trang Chủ',
+                    item: `${SITE_URL}/`,
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: isEn ? routeConfig.breadcrumbEn : routeConfig.breadcrumbVi,
+                    item: canonicalUrl,
+                  },
+                ],
+        },
+      ],
     };
 
     let script = document.getElementById('route-seo-jsonld');
@@ -167,7 +236,7 @@ const SeoHeadManager = () => {
       script.type = 'application/ld+json';
       document.head.appendChild(script);
     }
-    script.text = JSON.stringify(breadcrumbJsonLd);
+    script.text = JSON.stringify(routeGraphJsonLd);
   }, [pathname, isEn]);
 
   return null;

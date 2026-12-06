@@ -33,7 +33,7 @@ const BlogPost = () => {
             const ogDesc = document.querySelector('meta[property="og:description"]');
             if (ogDesc) ogDesc.setAttribute('content', postExcerpt);
 
-            const canonicalUrl = `https://trung2605.github.io/blog/${post.slug}`;
+            const canonicalUrl = `https://www.letritrung.id.vn/blog/${post.slug}`;
             const articleSchema = {
                 "@context": "https://schema.org",
                 "@graph": [
@@ -43,14 +43,14 @@ const BlogPost = () => {
                             {
                                 "@type": "ListItem",
                                 "position": 1,
-                                "name": isEn ? "Home" : "Trang Chủ",
-                                "item": "https://trung2605.github.io/"
+                                "name": isEn ? "Le Tri Trung — Home" : "Lê Trí Trung — Trang Chủ",
+                                "item": "https://www.letritrung.id.vn/"
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 2,
-                                "name": "Blog",
-                                "item": "https://trung2605.github.io/blog"
+                                "name": isEn ? "Blog by Le Tri Trung" : "Blog Kỹ Thuật Lê Trí Trung",
+                                "item": "https://www.letritrung.id.vn/blog"
                             },
                             {
                                 "@type": "ListItem",
@@ -70,22 +70,23 @@ const BlogPost = () => {
                         "inLanguage": isEn ? "en-US" : "vi-VN",
                         "url": canonicalUrl,
                         "mainEntityOfPage": canonicalUrl,
-                        "keywords": (post.tags || []).join(", "),
+                        "keywords": ["Lê Trí Trung", "Le Tri Trung", ...(post.tags || [])].join(", "),
                         "author": {
                             "@type": "Person",
-                            "@id": "https://trung2605.github.io/#person",
+                            "@id": "https://www.letritrung.id.vn/#person",
                             "name": "Lê Trí Trung",
-                            "jobTitle": "Founder, Technical BA & Software Architect",
-                            "url": "https://trung2605.github.io"
+                            "alternateName": "Le Tri Trung",
+                            "jobTitle": "IT Business Analyst & Product Team Lead",
+                            "url": "https://www.letritrung.id.vn/"
                         },
                         "publisher": {
                             "@type": "Organization",
-                            "@id": "https://trung2605.github.io/#organization",
-                            "name": "SynapForge Venture Studio",
+                            "@id": "https://www.letritrung.id.vn/#organization",
+                            "name": "SynapForge Solutions",
                             "url": "https://www.synapforge.id.vn",
                             "logo": {
                                 "@type": "ImageObject",
-                                "url": "https://trung2605.github.io/synapforge-logo.png"
+                                "url": "https://www.letritrung.id.vn/synapforge-logo.png"
                             }
                         }
                     }
@@ -282,7 +283,7 @@ const BlogPost = () => {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
                         <img
                             src={NewAvatar}
-                            alt="Lê Trí Trung - Tech Lead"
+                            alt="Lê Trí Trung - IT Business Analyst"
                             style={{ width: '56px', height: '56px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #c5b0f4' }}
                         />
                         <div>
@@ -290,14 +291,14 @@ const BlogPost = () => {
                                 Lê Trí Trung
                             </h3>
                             <p style={{ fontSize: '13.5px', color: '#6b21a8', fontWeight: 500, margin: 0 }}>
-                                Tech Lead & Software Architect — Team 5 Kỹ Sư Đà Nẵng
+                                IT Business Analyst & Product Team Lead — SynapForge Solutions
                             </p>
                         </div>
                     </div>
                     <p style={{ fontSize: '14.5px', color: '#475569', lineHeight: '1.6', margin: 0 }}>
                         {isEn
-                            ? "Heading a 5-engineer team in Da Nang specializing in commercial web applications, SaaS Automation, and AI Agents. Winner of Computer Vision Hackathon 2026."
-                            : "Dẫn dắt đội ngũ 5 kỹ sư công nghệ tại Đà Nẵng, chuyên phát triển Website thương mại, SaaS Automation và tích hợp AI Agent. Quán quân Hackathon Computer Vision 2026."}
+                            ? "IT Business Analyst & Product Team Lead at SynapForge Solutions. Authored 370+ Atomic FRs (SRS), BPMN 2.0/UML/FSM models, 61-table SQL schemas, and 2,500+ UAT test cases. Winner of SIT Singapore CV Hackathon 2026 & ICTA 2026 Co-Author."
+                            : "IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions. Chuẩn hóa 370+ yêu cầu SRS nguyên tử, mô hình BPMN 2.0/UML/FSM, 61 bảng SQL và 2.500+ kịch bản UAT. Quán quân Hackathon tại SIT Singapore 2026 & Đồng tác giả ICTA 2026."}
                     </p>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', paddingTop: '8px' }}>
                         <Link
@@ -379,7 +380,7 @@ const BlogPost = () => {
                                 border: '1px solid rgba(255,255,255,0.2)',
                             }}
                         >
-                            <span>{isEn ? "Consult with Tech Lead" : "Trao Đổi 1-1 Với Tech Lead"}</span>
+                            <span>{isEn ? "Contact Le Tri Trung" : "Liên Hệ Lê Trí Trung"}</span>
                         </Link>
                     </div>
                 </div>

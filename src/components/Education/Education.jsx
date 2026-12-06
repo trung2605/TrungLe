@@ -29,16 +29,16 @@ const CATEGORY_CONFIG = {
     border: '#a7f3d0',
     icon: FaRocket,
     category: 'startup',
-    labelVi: 'Khởi nghiệp & Tech Lead',
-    labelEn: 'Startup & Tech Lead',
-    locationVi: 'Đà Nẵng, Việt Nam',
-    locationEn: 'Da Nang, Vietnam',
-    roleTagVi: 'Quản lý kỹ thuật & Nhà sáng lập',
-    roleTagEn: 'Technical Lead & Founder',
+    labelVi: 'IT Business Analyst & Product',
+    labelEn: 'IT Business Analyst & Product',
+    locationVi: 'TP.HCM & Đà Nẵng',
+    locationEn: 'HCMC & Da Nang, Vietnam',
+    roleTagVi: 'IT Business Analyst & Trưởng nhóm Sản phẩm',
+    roleTagEn: 'IT Business Analyst & Product Team Lead',
     metrics: [
-      { labelVi: 'Quy mô đội ngũ', labelEn: 'Team Size', val: '5 Kỹ sư phần mềm' },
-      { labelVi: 'Sản phẩm vận hành', labelEn: 'Live Product', val: 'biensovip.com' },
-      { labelVi: 'Hiệu năng hệ thống', labelEn: 'Performance', val: 'Uptime 99.98% · <8ms DB' }
+      { labelVi: 'Tài liệu đặc tả', labelEn: 'SRS Specifications', val: '370+ Atomic FRs · BPMN 2.0' },
+      { labelVi: 'Sản phẩm vận hành', labelEn: 'Live Products', val: 'biensovip.com · brandhub.id.vn' },
+      { labelVi: 'Kiểm thử nghiệm thu', labelEn: 'UAT & QA Coverage', val: '2.500+ UAT · 2.772+ System TCs' }
     ]
   },
   'feature/enterprise-ojt': {
@@ -47,15 +47,15 @@ const CATEGORY_CONFIG = {
     border: '#fde68a',
     icon: FaLaptopCode,
     category: 'enterprise',
-    labelVi: 'Kinh nghiệm Doanh nghiệp (FSoft)',
-    labelEn: 'Enterprise Experience (FSoft)',
+    labelVi: 'Thực tập Doanh nghiệp (FSoft)',
+    labelEn: 'Enterprise Internship (FSoft)',
     locationVi: 'FPT Software Đà Nẵng',
     locationEn: 'FPT Software Da Nang',
-    roleTagVi: 'Thực tập sinh OJT xuất sắc',
-    roleTagEn: 'Distinction OJT Intern',
+    roleTagVi: 'Thực tập sinh Kỹ thuật Phần mềm',
+    roleTagEn: 'Software Engineering Intern',
     metrics: [
       { labelVi: 'Môi trường làm việc', labelEn: 'Environment', val: 'Agile / Scrum chuẩn FSoft' },
-      { labelVi: 'Nền tảng công nghệ', labelEn: 'Tech Platform', val: 'OutSystems Reactive Web' },
+      { labelVi: 'Nền tảng công nghệ', labelEn: 'Tech Platform', val: 'OutSystems & Spring Boot' },
       { labelVi: 'Đánh giá thực tập', labelEn: 'OJT Rating', val: 'Passed (Xuất sắc)' }
     ]
   },
@@ -65,16 +65,16 @@ const CATEGORY_CONFIG = {
     border: '#ddd6fe',
     icon: FaGraduationCap,
     category: 'academic',
-    labelVi: 'Đại học & Nghiên cứu AI',
-    labelEn: 'University & AI Research',
-    locationVi: 'Đại học FPT Đà Nẵng',
-    locationEn: 'FPT University Da Nang',
-    roleTagVi: 'Khoa học Máy tính & AI',
-    roleTagEn: 'Computer Science & AI',
+    labelVi: 'Đại học FPT & Nghiên cứu AI',
+    labelEn: 'FPT University & AI Research',
+    locationVi: 'Trường Đại học FPT',
+    locationEn: 'FPT University',
+    roleTagVi: 'Tốt nghiệp 12/2026 · Kỹ thuật Phần mềm',
+    roleTagEn: 'Grad 12/2026 · Software Engineering',
     metrics: [
-      { labelVi: 'Giải thưởng Hackathon', labelEn: 'Hackathon Award', val: 'Quán Quân CV 2026' },
-      { labelVi: 'Nghiên cứu khoa học', labelEn: 'Scientific Research', val: 'Top 5 ResFes Toàn Quốc' },
-      { labelVi: 'Điểm trung bình tích lũy', labelEn: 'Cumulative GPA', val: 'GPA 3.3/4.0 (8.2/10)' }
+      { labelVi: 'Giải thưởng Quốc tế', labelEn: 'International Award', val: 'Quán Quân SIT Singapore 2026' },
+      { labelVi: 'Công bố khoa học', labelEn: 'Research Paper', val: 'Đồng tác giả ICTA 2026' },
+      { labelVi: 'Điểm trung bình tích lũy', labelEn: 'Cumulative GPA', val: 'GPA 3.4/4.0 (Tốt nghiệp 12/2026)' }
     ]
   },
   'global/mobility-exchange': {
@@ -83,16 +83,16 @@ const CATEGORY_CONFIG = {
     border: '#bfdbfe',
     icon: FaGlobeAmericas,
     category: 'global',
-    labelVi: 'Giao lưu Trao đổi Quốc tế',
+    labelVi: 'Du học Chuyển tiếp Quốc tế',
     labelEn: 'Global Mobility & Exchange',
     locationVi: 'Kuala Lumpur, Malaysia',
     locationEn: 'Kuala Lumpur, Malaysia',
-    roleTagVi: 'Sinh viên trao đổi FPTU',
-    roleTagEn: 'FPTU Exchange Student',
+    roleTagVi: 'Đại diện sinh viên trao đổi FPTU',
+    roleTagEn: 'FPTU Exchange Representative',
     metrics: [
       { labelVi: 'Tổ chức giáo dục', labelEn: 'Institution', val: 'TAR UMT Malaysia' },
-      { labelVi: 'Ngôn ngữ làm việc', labelEn: 'Working Language', val: 'Tiếng Anh chuyên ngành' },
-      { labelVi: 'Kỹ năng nâng cao', labelEn: 'Core Gain', val: 'Hội nhập đa văn hóa' }
+      { labelVi: 'Chứng chỉ ngoại ngữ', labelEn: 'English Credential', val: 'IELTS Academic 6.0' },
+      { labelVi: 'Kỹ năng nâng cao', labelEn: 'Core Gain', val: 'Biên soạn SRS song ngữ' }
     ]
   },
   'foundation/stem-roots': {
@@ -101,16 +101,16 @@ const CATEGORY_CONFIG = {
     border: '#a5f3fc',
     icon: FaStar,
     category: 'roots',
-    labelVi: 'Nền tảng học vấn cơ bản',
-    labelEn: 'Educational Foundation',
+    labelVi: 'Trung học Phổ thông',
+    labelEn: 'High School Foundation',
     locationVi: 'THPT Phan Châu Trinh, Đà Nẵng',
     locationEn: 'Phan Chau Trinh High School',
-    roleTagVi: 'Tốt nghiệp loại Xuất sắc',
+    roleTagVi: 'Tốt nghiệp loại Giỏi / Xuất sắc',
     roleTagEn: 'Graduated with Honors',
     metrics: [
-      { labelVi: 'Điểm tốt nghiệp', labelEn: 'Graduation GPA', val: '9.0 / 10.0' },
-      { labelVi: 'Năng lực cốt lõi', labelEn: 'Core Strength', val: 'Toán học & Giải thuật logic' },
-      { labelVi: 'Định hướng ban đầu', labelEn: 'Career Orientation', val: 'Kỹ thuật Phần mềm' }
+      { labelVi: 'Điểm trung bình', labelEn: 'Graduation GPA', val: '9.2 / 10.0' },
+      { labelVi: 'Giải thưởng cấp trường', labelEn: 'School Award', val: 'Giải Nhất Ứng Xử (2022)' },
+      { labelVi: 'Định hướng chuyên môn', labelEn: 'Career Orientation', val: 'Kỹ thuật Phần mềm' }
     ]
   }
 };
@@ -119,13 +119,13 @@ const MILESTONE_LINKS = {
   1: [
     {
       type: 'service',
-      titleVi: 'Gói Dịch Vụ Web & SaaS Automation',
-      titleEn: 'Web Development & SaaS Services',
-      descVi: 'Bảng giá 3 gói dịch vụ thực chiến (Khởi nghiệp, Tốc hành, Chuyên nghiệp) với đội ngũ 5 kỹ sư',
-      descEn: 'Pricing and full-scope packages for SME commerce websites & SaaS automation',
-      path: '/dich-vu',
-      badgeVi: 'Bảng Giá Dịch Vụ',
-      badgeEn: 'Service Packages',
+      titleVi: 'CV IT Business Analyst & Kho Tài Liệu SRS',
+      titleEn: 'IT Business Analyst CV & SRS Google Drive',
+      descVi: 'Xem trực tuyến CV BA song ngữ kèm kho Google Drive chứa 370+ Atomic FRs, sơ đồ BPMN 2.0, FSM và Test Cases thực tế',
+      descEn: 'View bilingual BA CVs and live Google Drive folders containing 370+ Atomic FRs, BPMN 2.0, FSMs, and UAT test suites',
+      path: '/resume',
+      badgeVi: 'Hồ Sơ Nghiệp Vụ BA',
+      badgeEn: 'BA Dossier & CV',
       image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579575/my-website/assets/projects/screenshots/01-landing.png',
       isExternal: false,
       color: '#059669',
@@ -163,14 +163,14 @@ const MILESTONE_LINKS = {
   2: [
     {
       type: 'project',
-      titleVi: 'Dự Án: Book Shop — OutSystems Enterprise',
-      titleEn: 'Project: Book Shop — OutSystems App',
-      descVi: 'Ứng dụng thương mại điện tử doanh nghiệp phát triển trên nền tảng OutSystems Reactive Web trong kỳ OJT FSoft',
-      descEn: 'Enterprise e-commerce application built with OutSystems Reactive Web during enterprise OJT at FSoft',
-      path: '/projects/5',
-      badgeVi: 'Dự Án OJT',
-      badgeEn: 'OJT Project',
-      image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1769962636/my-website/assets/projects/BookShopOutsystems.png',
+      titleVi: 'Case Study: BrandHub — Hệ Sinh Thái SaaS Đa Kênh',
+      titleEn: 'Case Study: BrandHub Omnichannel SaaS',
+      descVi: 'Áp dụng quy trình Agile/Scrum và kiểm thử API/E2E doanh nghiệp vào hệ thống 7 Microservices (141 Atomic FRs, 2.500+ ca UAT)',
+      descEn: 'Enterprise Agile/Scrum & E2E QA workflow applied to a 7-microservice SaaS (141 Atomic FRs, 2,500+ UAT cases)',
+      path: '/projects/14',
+      badgeVi: 'Hệ Thống Doanh Nghiệp',
+      badgeEn: 'Enterprise System',
+      image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579601/my-website/assets/projects/screenshots/DA-D19-01.png',
       isExternal: false,
       color: '#d97706',
       bg: '#fffbeb'
@@ -184,7 +184,7 @@ const MILESTONE_LINKS = {
       path: '/dich-vu',
       badgeVi: 'Giải Pháp Đội Ngũ',
       badgeEn: 'Team Solution',
-      image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1783870966/my-website/assets/projects/screenshots/4-web-form-automation.png',
+      image: '/branding/preview-dich-vu-hero.png',
       isExternal: false,
       color: '#059669',
       bg: '#ecfdf5'
@@ -193,13 +193,13 @@ const MILESTONE_LINKS = {
   3: [
     {
       type: 'project',
-      titleVi: 'Dự Án: ThreadLearn AI (Quán Quân Hackathon 2026)',
-      titleEn: 'Project: ThreadLearn AI (Champion 2026)',
-      descVi: 'Mô hình AI 1.5B tham số fine-tuned kết hợp RAG AST phát hiện và sửa lỗi concurrency JavaScript vượt trội GPT-3.5',
-      descEn: 'Fine-tuned 1.5B LLM with AST RAG pipeline outperforming GPT-3.5 at fixing JS concurrency bugs',
+      titleVi: 'Dự Án: ThreadLearn AI (Bài Báo Quốc Tế ICTA 2026)',
+      titleEn: 'Project: ThreadLearn AI (ICTA 2026 Paper)',
+      descVi: 'Mô hình Qwen2.5-Coder 1.5B + QLoRA kết hợp Hybrid RAG (BM25 + AST) sửa lỗi bất đồng bộ JavaScript đạt 73,3%',
+      descEn: 'Fine-tuned 1.5B LLM with Hybrid AST RAG pipeline outperforming GPT-3.5 at fixing JS concurrency bugs (73.3%)',
       path: '/projects/24',
-      badgeVi: 'Quán Quân Hackathon',
-      badgeEn: 'Hackathon Champion',
+      badgeVi: 'Công Bố ICTA 2026',
+      badgeEn: 'ICTA 2026 Paper',
       image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579605/my-website/assets/projects/screenshots/slide_07_pipeline.png',
       isExternal: false,
       color: '#7c3aed',
@@ -207,14 +207,14 @@ const MILESTONE_LINKS = {
     },
     {
       type: 'project',
-      titleVi: 'Dự Án: Website Khoa Y Dược Phan Châu Trinh',
-      titleEn: 'Project: Faculty of Nursing & Tech Website',
-      descVi: 'Website chính thức xây dựng cho trường đại học với vanilla JS Web Components (team 6 devs)',
-      descEn: 'Official university department site built with Web Components for a real client',
-      path: '/projects/25',
-      badgeVi: 'Dự Án Khách Hàng',
-      badgeEn: 'Client Project',
-      image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789580947/my-website/assets/projects/screenshots/nursing_orgchart2.png',
+      titleVi: 'Dự Án: FU_DOC_WEB — Học Liệu & Marketplace ĐH FPT',
+      titleEn: 'Project: FU_DOC_WEB — FPT EdTech Marketplace',
+      descVi: 'Nền tảng ôn thi, Flashcards và Marketplace khóa học cho sinh viên FPT (Spring Boot 3 + MongoDB + React 18 TypeScript)',
+      descEn: 'Full-stack course marketplace, flashcards, and AI study panels for FPT University students',
+      path: '/projects/18',
+      badgeVi: 'Nền Tảng EdTech',
+      badgeEn: 'EdTech Platform',
+      image: '/docs/images/DA-D19-09.png',
       isExternal: false,
       color: '#2563eb',
       bg: '#eff6ff'
@@ -225,7 +225,7 @@ const MILESTONE_LINKS = {
       titleEn: 'Technical Article: ThreadLearn AI Research',
       descVi: 'Phân tích chi tiết quy trình huấn luyện QLoRA, AST parsing và kết quả benchmark học thuật',
       descEn: 'In-depth breakdown of QLoRA fine-tuning, AST retrieval pipeline, and benchmark results',
-      path: '/blog/threadlearn',
+      path: '/blog/threadlearn-javascript-concurrency-bugs',
       badgeVi: 'Bài Viết Kỹ Thuật',
       badgeEn: 'Tech Deep-Dive',
       image: 'https://res.cloudinary.com/dvwt6npcl/image/upload/f_auto,q_auto/v1789579607/my-website/assets/projects/screenshots/slide_11_main_results.png',
@@ -369,8 +369,8 @@ const Education = () => {
         </h2>
         <p style={{ fontSize: '15.5px', color: 'var(--color-ink-soft)', margin: 0, maxWidth: '820px', lineHeight: '1.65' }}>
           {isEn
-            ? "A comprehensive overview tailored for Recruiters and Hiring Managers — tracking my journey from leading a 5-engineer startup and interning at FPT Software, to academic research and hackathon championships at FPT University."
-            : "Hồ sơ năng lực tổng hợp dành cho Nhà tuyển dụng — phản ánh trọn vẹn lộ trình phát triển từ vai trò Tech Lead dẫn dắt 5 kỹ sư khởi nghiệp, kinh nghiệm thực tập tại FPT Software, đến các giải thưởng Quán quân và đề tài nghiên cứu AI tại Đại học FPT."}
+            ? "A concise career & academic dossier for Business Analyst Recruiters and Hiring Managers — covering IT BA & Product Team Lead experience at SynapForge Solutions, FPT Software OJT, SIT Singapore #1 Hackathon, ICTA 2026 research, and FPT University (GPA 3.4/4.0)."
+            : "Hồ sơ năng lực tổng hợp dành cho Nhà tuyển dụng Business Analyst — phản ánh lộ trình từ vai trò IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, kỳ thực tập FPT Software, đến Quán quân Hackathon tại SIT Singapore và tốt nghiệp Đại học FPT (GPA 3.4/4.0)."}
         </p>
       </div>
 
@@ -384,8 +384,8 @@ const Education = () => {
               <span className="live-dot" />
               <span>
                 {isEn 
-                  ? "Current Status: Active Tech Lead & Full-Stack Engineer in Da Nang" 
-                  : "Trạng thái hiện tại: Tech Lead & Kỹ sư trưởng tại Đà Nẵng"}
+                  ? "Current Role: IT Business Analyst & Product Team Lead (HCMC & Da Nang)" 
+                  : "Vị trí hiện tại: IT Business Analyst & Trưởng nhóm Sản phẩm (TP.HCM & Đà Nẵng)"}
               </span>
             </div>
 
@@ -414,7 +414,7 @@ const Education = () => {
                 className={`category-btn ${filterCategory === 'startup' ? 'active' : ''}`}
               >
                 <span className="btn-indicator" style={{ backgroundColor: '#059669' }} />
-                {isEn ? "Startup & Tech Lead" : "Khởi nghiệp & Tech Lead"}
+                {isEn ? "IT BA & Product (SynapForge)" : "IT BA & Sản phẩm (SynapForge)"}
               </button>
               <button
                 onClick={() => setFilterCategory('enterprise')}

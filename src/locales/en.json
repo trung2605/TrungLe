@@ -36,29 +36,29 @@
     "startOver": "Start over",
     "close": "Close",
     "roles": {
+      "fullstack": {
+        "label": "IT Business Analyst (BRD / SRS / BPMN 2.0)",
+        "blurb": "Conducting stakeholder elicitation, As-Is/To-Be process analysis, 370+ Atomic Functional Requirements (Karl Wiegers SRS), BPMN 2.0 workflows, 139 UML diagrams, 4-state reservation FSMs, and Figma prototypes across Biensovip.com, BrandHub, and The MC Hub."
+      },
       "backend": {
-        "label": "Backend & System Architecture",
-        "blurb": "I build backend systems using Clean Architecture and Microservices with .NET 8 / ASP.NET Core and Java 21 Spring Boot 3: 61 PostgreSQL entity tables (<8ms GIN queries across 1.1M+ VPA auction records), RabbitMQ DLQ queues with 0% message loss, Redis distributed locks, and 370+ Atomic Functional Requirements."
+        "label": "Data & Fintech BA (SQL / ERD / Webhook)",
+        "blurb": "Designing 61-table PostgreSQL relational schemas, writing complex SQL queries (JOIN, GROUP BY, CTE, Window Functions) across 1.1M+ VPA auction records, and specifying VietQR & PayOS payment webhook contracts with exception handling."
       },
       "frontend": {
-        "label": "Frontend / UI & Realtime 3D",
-        "blurb": "I build web applications with React 19, Next.js, Vite, TypeScript, and Three.js WebGL 3D (12 real-time 9:16 TikTok Live games), focusing on clean interfaces, Framer Motion transitions, and fast Core Web Vitals."
-      },
-      "fullstack": {
-        "label": "Full-Stack, Technical BA & Venture Lead",
-        "blurb": "Founder, Tech Lead, and Technical BA taking products from Karl Wiegers SRS specifications (370+ Atomic FRs) and system architecture through full-stack implementation and Docker/VPS deployment across Biensovip.com, BrandHub, and The MC Hub."
-      },
-      "ai-ml": {
-        "label": "AI Engineering & Acoustic DSP",
-        "blurb": "Winner of Hackathon Computer Vision 2026 and co-author of an ICTA 2026 research paper. Hands-on experience fine-tuning LLMs with QLoRA, building a 10-Metric Acoustic DSP and Whisper AI voice engine, and designing GraphRAG pipelines (ChromaDB + Neo4j)."
+        "label": "Product Analyst / PO (Figma / UAT / Agile)",
+        "blurb": "Managing Jira/Confluence Product Backlogs, prioritizing 30-day MVP scope, crafting interactive Figma prototypes (79 mobile screens for BrandHub, 20 wireframes for The MC Hub), and coordinating a 5-member Scrum team."
       },
       "lowcode": {
-        "label": "Enterprise Delivery / FPT Software",
-        "blurb": "Completed my OJT software engineering internship at FPT Software Da Nang, building OutSystems Reactive Web enterprise applications in Agile/Scrum sprints following 4-Layer Architecture."
+        "label": "QA / UAT & API Analyst (Postman / RTM)",
+        "blurb": "Building Requirements Traceability Matrices (RTM), authoring and leading 2,500+ UAT test scenarios, validating RESTful API contracts in Postman, backed by enterprise OJT experience at FPT Software."
+      },
+      "ai-ml": {
+        "label": "AI Workflow & Research Analyst",
+        "blurb": "1st Place Winner at SIT Singapore Computer Vision Hackathon 2026 and Co-Author of an ICTA 2026 research paper. Translating AI capabilities into measurable product features (10-metric voice scoring, omnichannel RAG, CV-JD matching)."
       },
       "freelance": {
-        "label": "Software Architect & Startup Founder",
-        "blurb": "Founder at SynapForge Venture Studio. I work directly 1-on-1 with clients without middlemen, delivering full source code, clear SRS documentation, and long-term maintenance."
+        "label": "BA Consulting & SaaS Product Delivery",
+        "blurb": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Working 1-on-1 with business owners to deliver clear SRS/BPMN specifications, transparent scope, and production sign-off."
       }
     }
   },
@@ -71,49 +71,49 @@
     "typeCertificate": "Certificate"
   },
   "home": {
-    "badge": "Available for opportunities",
+    "badge": "Open to IT Business Analyst Roles",
     "greeting": "Xin chào,",
     "roles": [
-      "Founder & Tech Lead @ SynapForge",
-      "Technical BA & Product Architect (370+ FRs)",
-      "Software Architect (.NET 8 & Java 21)",
-      "Hackathon CV 2026 Champion"
+      "IT Business Analyst & Product Team Lead",
+      "SRS Authoring (370+ Atomic FRs) & BPMN 2.0",
+      "SQL / ERD (61 Tables) & UAT Lead (2,500+ Cases)",
+      "Hackathon CV 2026 Winner (SIT Singapore)"
     ],
-    "iAm": "I'm a",
-    "heroDesc": "Founder, Head of Technology & Technical BA at SynapForge Venture Studio. Specialized in Karl Wiegers SRS specification (370+ Atomic FRs), Clean Architecture (.NET 8 & Java 21), SaaS Automation, and AI Engineering. Winner of Computer Vision Hackathon 2026, co-author of ICTA 2026 paper, and lead architect operating biensovip.com & BrandHub.",
-    "viewProjects": "View Projects",
-    "downloadCV": "Download CV",
-    "statsByNumbers": "By the numbers",
+    "iAm": "I'm an",
+    "heroDesc": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, As-Is/To-Be process modeling (BPMN 2.0 & UML), atomic SRS authoring (370+ FRs), SQL data analysis (61 PostgreSQL tables), and leading 2,500+ UAT scenarios. B.S. in Software Engineering at FPT University (12/2026, GPA 3.4/4.0), SIT Singapore Hackathon Winner.",
+    "viewProjects": "View BA Case Studies",
+    "downloadCV": "BA CV & SRS Dossier",
+    "statsByNumbers": "Verified numbers",
     "githubLabel": "Live from GitHub",
-    "githubRepos": "Public repos",
+    "githubRepos": "Curated Flagship Repos",
     "githubFollowers": "Followers",
     "githubRecent": "Recently updated",
     "githubHeatmapAlt": "GitHub contribution heatmap",
-    "githubTopRepos": "Top repositories",
+    "githubTopRepos": "Flagship repositories",
     "testimonialsLabel": "Kind words",
     "testimonialsTitle": "What people say",
     "stats": [
       {
-        "label": "Projects Built"
+        "label": "BA & Production Case Studies"
       },
       {
-        "label": "International Certificates"
+        "label": "Verified Credentials"
       },
       {
-        "label": "Awards & Finals"
+        "label": "Awards & Publications"
       },
       {
-        "label": "Atomic FRs (Karl Wiegers SRS)"
+        "label": "Atomic FRs (SRS Specs)"
       }
     ],
-    "skillsLabel": "Skills & Expertise",
-    "skillsTitle": "What I work with",
+    "skillsLabel": "Business Analyst Core Competencies",
+    "skillsTitle": "BA Methodologies & Analysis Tools",
     "exploreLabel": "More About Me",
-    "exploreTitle": "Explore my journey",
-    "ctaLabel": "Let's build something",
-    "ctaTitle": "Open to Technical BA, Software Engineering roles & project collaborations",
+    "exploreTitle": "Explore my BA dossier",
+    "ctaLabel": "Hiring & Collaboration",
+    "ctaTitle": "Open to IT Business Analyst, Product Analyst roles & project collaborations",
     "getInTouch": "Get in touch",
-    "terminalRole": "Founder & Head of Technology @ SynapForge Venture Studio"
+    "terminalRole": "IT Business Analyst & Product Team Lead @ SynapForge Solutions"
   },
   "about": {
     "personalInfoLabel": "Personal Info",
@@ -121,29 +121,29 @@
     "location": "Location",
     "education": "Education",
     "specialization": "Specialization",
-    "educationValue": "FPT University Da Nang (Software Engineering, GPA 3.3/4.0)",
-    "specializationValue": "Founder, Tech Lead & Software Architect (SynapForge)",
+    "educationValue": "FPT University (Software Engineering · Grad 12/2026 · GPA 3.4/4.0)",
+    "specializationValue": "IT Business Analyst & Product Team Lead (SynapForge Solutions)",
     "atAGlance": "At a glance",
-    "experienceLabel": "Experience",
-    "experienceTitle": "Where I've worked & led",
-    "highlightsLabel": "Highlights",
-    "highlightsTitle": "What makes me me",
-    "skillsLabel": "Technical Skills",
-    "skillsTitle": "Tools & technologies I work with",
+    "experienceLabel": "Practical Experience",
+    "experienceTitle": "Business Analysis & Product Leadership Track",
+    "highlightsLabel": "4 BA Core Pillars",
+    "highlightsTitle": "How I bridge business needs and engineering delivery",
+    "skillsLabel": "BA Core Skills",
+    "skillsTitle": "Business Analysis Methods & Toolset",
     "languagesLabel": "Languages",
-    "languagesTitle": "How I communicate",
+    "languagesTitle": "Bilingual Communication & Documentation",
     "funFactsLabel": "Beyond the Resume",
     "funFactsTitle": "Things you won't find on my CV",
     "galleryLabel": "Gallery",
     "phoneLabel": "Phone / Zalo",
     "ecosystemLabel": "Ecosystem & Connections",
     "ecosystemTitle": "Explore Connected Work & Pages",
-    "ecosystemSubtitle": "Browse software development services by SynapForge Venture Studio, live production platforms, technical case studies, and verified credentials."
+    "ecosystemSubtitle": "Browse 10 curated Business Analyst case studies, public SRS/BPMN samples, and verified credentials."
   },
   "contact": {
     "label": "Get in touch",
     "title": "Contact Me",
-    "desc": "Open to Technical BA and Software Engineer roles, custom software development projects, or technical collaborations.",
+    "desc": "Open to IT Business Analyst and Product Analyst roles in Ho Chi Minh City & Da Nang, or product requirements collaborations.",
     "freelanceTitle": "Need a website or software platform built?",
     "freelanceDesc": "I take on web and SaaS projects from SRS specification and UI design through backend engineering and server deployment: landing pages, business sites, e-commerce platforms, and internal tools. Leave your details in the form below or message me directly on Zalo.",
     "freelanceZaloCta": "Chat on Zalo",
@@ -175,14 +175,14 @@
   },
   "pageBanner": {
     "about": {
-      "eyebrow": "About Me",
-      "title": "Who I Am",
-      "subtitle": "A glimpse into my background, skills, and what drives me forward."
+      "eyebrow": "Business Analyst Profile",
+      "title": "About Me",
+      "subtitle": "Business analysis mindset, software engineering foundation, and stakeholder communication."
     },
     "projects": {
-      "eyebrow": "Portfolio",
-      "title": "Projects",
-      "subtitle": "Software systems and web applications I have designed, built, and shipped."
+      "eyebrow": "10 Curated Case Studies",
+      "title": "BA Case Studies & Systems",
+      "subtitle": "Real-world platforms where I led requirements elicitation, SRS/BPMN/FSM specifications, SQL modeling, and UAT sign-off."
     },
     "education": {
       "eyebrow": "Academic Journey",
@@ -215,14 +215,14 @@
       "subtitle": "Have a question or want to work together? Let's talk."
     },
     "blog": {
-      "eyebrow": "Writing",
-      "title": "Blog",
-      "subtitle": "Technical write-ups and deep-dives from projects I've built."
+      "eyebrow": "Field Notes",
+      "title": "BA & System Insights",
+      "subtitle": "Practical write-ups on SRS specifications, process modeling, SQL data design, and product delivery."
     },
     "resume": {
-      "eyebrow": "Resume",
-      "title": "Resume",
-      "subtitle": "View my resume online, or download the PDF."
+      "eyebrow": "BA Application Dossier",
+      "title": "IT Business Analyst CV & SRS Vault",
+      "subtitle": "Preview or download my English & Vietnamese BA CVs alongside real SRS, BPMN, UML & UAT deliverables."
     },
     "services": {
       "eyebrow": "Engineering Services",
@@ -364,8 +364,8 @@
     "letsConnect": "Let's Connect",
     "builtWith": "Built with React 19 & Robin Notebook System",
     "backToTop": "Back to top",
-    "tagline": "Founder, Head of Technology & Technical BA at SynapForge Venture Studio. Specialized in Karl Wiegers SRS (370+ Atomic FRs), Clean Architecture (.NET 8 & Java 21 Spring Boot 3), SaaS Automation, and AI Engineering.",
-    "location": "Hai Chau & Ngu Hanh Son, Da Nang, Vietnam"
+    "tagline": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, SRS (370+ Atomic FRs), BPMN 2.0/UML, SQL & 2,500+ UAT test cases. B.S. Software Engineering at FPT University (GPA 3.4/4.0), SIT Singapore Hackathon Winner.",
+    "location": "Ho Chi Minh City & Da Nang, Vietnam"
   },
   "notFound": {
     "badge": "Error 404",
@@ -387,217 +387,170 @@
   },
   "prizeItems": [
     {
-      "title": "Hackathon Computer Vision 2026",
+      "title": "Hackathon Computer Vision 2026 (SIT Singapore)",
       "position": "Winner (First Place)",
-      "description": "Won First Place at the Hackathon Computer Vision 2026 organized by FPT Education and SIT Singapore (06/08/2026), building and tuning real-time computer vision detection and inference pipelines under competition time limits."
+      "description": "Won First Place at the international Hackathon Computer Vision 2026 hosted by Singapore Institute of Technology (SIT) and FPT Education (06/08/2026), engineering real-time computer vision preprocessing and inference pipelines."
     },
     {
-      "title": "Co-Author of International Scientific Paper (ICTA 2026)",
+      "title": "International Scientific Paper (ICTA 2026)",
       "position": "Co-Author & Researcher",
-      "description": "Co-authored an international research paper accepted at ICTA 2026 on fine-tuning Qwen2.5-Coder-1.5B with QLoRA and BM25 AST RAG to fix JavaScript race-condition bugs, reaching 73.3% accuracy (outperforming GPT-3.5-turbo at 65.0%)."
+      "description": "Co-authored an accepted ICTA 2026 conference paper on ThreadLearn (Qwen2.5-Coder-1.5B QLoRA + Hybrid RAG BM25 & AST), reaching 73.3% accuracy on JavaScript concurrency bug repair vs. GPT-3.5-turbo's 65.0%."
     },
     {
-      "title": "Innocode Camp SU25",
+      "title": "FPTU Innocode Camp SU25",
       "position": "National Finalist (Team Leader)",
-      "description": "Advanced to the National Final Round (08/07/2025) of Innocode Camp 2025 as Team Leader, leading backend architecture and full-stack development with Java Spring Boot and MySQL."
+      "description": "Led a 5-developer team to the National Final Round (08/07/2025) of Innocode Camp SU25, owning system design, Java Spring Boot backend architecture, and sprint execution."
     },
     {
-      "title": "Research Festival (ResFres 2024)",
-      "position": "National Finalist",
-      "description": "Advanced to the National Final Round (20/06/2024) of the FPT University Research Festival, conducting original research, writing the academic paper, and defending findings before the national jury."
+      "title": "FPT Research Festival (ResFes 2024)",
+      "position": "5-Campus National Finalist (Team Leader)",
+      "description": "Led the Dreamer ResFres research team to the 5-campus National Final Round (20/06/2024), defending quantitative research methodology and data findings before academic juries."
     },
     {
-      "title": "FPT ResFes 2024 – 5 Campus Scale",
-      "position": "National Research Finalist",
-      "description": "Selected as a multi-campus research finalist at FPT ResFes 2024, competing against student research teams across all 5 FPT University campuses."
-    },
-    {
-      "title": "FPT Code Talent Contest",
+      "title": "FPT Code Talent & Code Mosaic Contests",
       "position": "Finalist",
-      "description": "Reached the final round of FPT Code Talent, FPT's annual programming competition covering data structures, OOP system design, and algorithmic problem solving."
+      "description": "Reached the Final Rounds of both FPT Code Talent and Code Mosaic algorithmic competitions covering data structures, OOP system design, and time-complexity optimization."
     },
     {
-      "title": "Code Mosaic Algorithm Contest",
-      "position": "Finalist",
-      "description": "Advanced to the final round of the Code Mosaic algorithmic contest organized by FPT Education, solving data structure and time-complexity challenges under timed conditions."
-    },
-    {
-      "title": "Talent Contest – Final Interview Round",
-      "position": "Winner (First Place)",
-      "description": "Won First Place in the school-wide Talent Contest final interview round during high school through live stage performance and Q&A."
-    },
-    {
-      "title": "Talent & Beauty Contest (Mister)",
-      "position": "First Runner-up",
-      "description": "Awarded First Runner-up (Mister) in the annual Talent and Beauty Contest at Phan Chau Trinh High School."
+      "title": "Phan Chau Trinh Talent Contest — Best Interview",
+      "position": "Winner (First Place) & 1st Runner-up Overall",
+      "description": "Won First Place in the Final Live Q&A Interview Round and First Runner-up Overall at Phan Chau Trinh High School's annual Talent Contest (04/2022)."
     }
   ],
   "personalInfo": {
-    "storyTitle": "My Journey",
-    "storyContent": "I am **Lê Trí Trung** (born 2005), Founder, Head of Technology, and Technical Business Analyst at **SynapForge Venture Studio** in Da Nang. My day-to-day work combines software requirements engineering (Karl Wiegers 3rd Ed.) with hands-on system architecture and full-stack code across web platforms, SaaS automation, and AI applications.\n\nI study Software Engineering at **[FPT University Da Nang](/achievements?tab=education)** (**GPA 3.3/4.0 - 8.2/10.0**), represented the university in the **[International Student Exchange Programme](/achievements?tab=education)** at **TAR UMT Kuala Lumpur, Malaysia** (12/2023), hold an **IELTS 6.0** certificate (IDP Education, 04/2026), and graduated from **Phan Chau Trinh High School** with a **GPA of 9.0/10.0**.\n\nAlong the way, I won **[First Place at Hackathon Computer Vision 2026](/achievements?tab=prizes)** (FPT Education × SIT Singapore), reached the **[National Finals of InnoCodeCamp 2025](/achievements?tab=prizes)** as Team Leader and the **[National Finals of ResFres 2024](/achievements?tab=prizes)**, and co-authored an **[International Scientific Paper (ICTA 2026)](/achievements?tab=prizes)** on fine-tuning small code models to detect and patch race-condition bugs in JavaScript.\n\nFour production systems and Technical BA specifications represent the core of my recent work:\n1. **[Biensovip.com](/projects/26) (Solo Software Architect & Lead BA):** Wrote the full specification (57 Use Cases, 85 Business Rules) and built a national license plate marketplace from scratch on .NET 8 Clean Architecture. It runs on 61 PostgreSQL entity tables (<8ms GIN queries), a **1.1M+ National VPA Auction data pipeline**, a **4-Tab Finite State Machine (FSM)**, **TikTok Live 9:16 Safe-Zone Assistant & F1-F6 Soundboard**, VietQR Webhook deposit settlement (<0.5s), and a DeepSeek AI Chatbot.\n2. **[BrandHub](/projects/14) (Tech Lead, Solutions Architect & Lead BA):** Structured 109 raw agency requests into **141 Atomic Functional Requirements** (Karl Wiegers Zero-Manage Rule), designed a 7-microservice multichannel publishing platform (Spring Cloud Gateway, RabbitMQ DLQ with 0% message loss, Java 21, Python GraphRAG), a **79-screen React Native mobile app**, and **2,500+ test cases / 320+ Playwright E2E test suites** (live at `brandhub.id.vn`).\n3. **[The MC Hub](/projects/11) (CEO, Tech Lead & Lead BA):** Led a 6-engineer team building an AI voice training platform (React 19 + Spring Boot 3.3 + Python FastAPI & **10-Metric Acoustic DSP + Whisper Engine**), authored **116 Atomic FRs** and 139 Visual Paradigm UML diagrams, and onboarded 87 professional MCs with paid subscriptions in the first month.\n4. **[Live TikTok 3D Interactive Game Ecosystem](/projects/30) (`cungchuaonline`):** Built a 12-game real-time 9:16 3D TikTok Live suite (Cúng Chùa Online 3D, Cuộc Đua Kỳ Thú 3D, AdminTong with 21 ApexCharts) backed by 193/193 passing automated tests.\n\nOutside of software engineering, I have hosted **50+ university and tech events as an MC (600–1,000+ attendees)**, served as Head Referee for FPTU AI & Robotics 2025, and founded **[The Dreamers Charity Organization](/activities)** (30+ members) to run coding workshops and community programs for underprivileged children in Central Vietnam.",
-    "title": "Founder, Technical BA & Software Architect",
-    "intro": "Founder, Head of Technology & Technical BA at SynapForge Venture Studio. Focused on Karl Wiegers SRS specification (370+ Atomic FRs across 4 enterprise systems), Clean Architecture (.NET 8 & Java 21 Spring Boot 3), SaaS Automation, and AI Engineering. Winner of Computer Vision Hackathon 2026 (FPT Education), co-author of an ICTA 2026 research paper, and lead architect operating biensovip.com, BrandHub, and The MC Hub."
+    "storyTitle": "My Business Analyst Focus & Journey",
+    "storyContent": "I am **Lê Trí Trung** (born 2005), an **IT Business Analyst** currently serving as **IT Business Analyst & Product Team Lead** at **SynapForge Solutions** (`synapforge.id.vn`). My core strength lies at the intersection of business operations and software engineering: interviewing stakeholders, mapping **As-Is / To-Be** workflows, authoring **BRD / SRS documents (370+ Atomic Functional Requirements)**, modeling **BPMN 2.0 / UML / ERD / 4-State FSMs**, designing **Figma Prototypes**, and governing **UAT** through live release.\n\nBacked by a B.S. in Software Engineering from **[FPT University](/achievements#education)** (**Graduation: 12/2026 · GPA 3.4/4.0**) and an enterprise internship at **FPT Software**, I speak the same technical language as Developers and QA engineers — writing **SQL** queries across **61 PostgreSQL tables**, understanding `.NET 8` / `Java Spring Boot` architectures, specifying **RESTful API / Webhook** contracts in Postman, and catching edge cases before development starts.\n\nAdditionally, representing FPT in the **International Exchange at TAR UMT (Malaysia)**, holding **IELTS Academic 6.0**, winning **[1st Place at Hackathon Computer Vision 2026](/achievements#prizes)** at **SIT Singapore**, co-authoring an **[ICTA 2026 paper](/achievements#prizes)**, and hosting **50+ major events as an MC (600–1,000+ attendees)** enable me to facilitate requirement workshops, align stakeholders, and communicate complex trade-offs clearly.\n\nFour real-world case studies best demonstrate my Business Analysis deliverables:\n1. **[Biensovip.com](/projects/26) (IT Business Analyst & Product Owner):** Conducted direct discovery with the business owner to scope a 30-day MVP; authored **57 Use Cases & 51 Business Rules**, designed a **4-state reservation FSM**, modeled **61 SQL tables** (1.1M+ VPA auction records), specified `<0.5s` **VietQR Webhook** deposit settlement, and verified **2,772+ test scenarios**.\n2. **[BrandHub](/projects/14) (Lead Business Analyst & QA Lead):** Refined 109 raw agency requests into **141 Atomic FRs SRS**, modeled 3-tier **BPMN 2.0** approval flows, designed multi-workspace RBAC across Web & **79 Mobile screens**, maintained the **RTM**, and led **2,500+ UAT test cases** at `brandhub.id.vn`.\n3. **[The MC Hub](/projects/11) (Lead Business Analyst & Product Lead):** Elicited learner and coach pain points to author **116 Atomic FRs**, built **20 Wireframes** and **139 UML diagrams (Visual Paradigm)**, and defined the 10-metric voice evaluation rubric — onboarding **87 MCs** in month one.\n4. **[Job Finder](/projects/1) (IT Business Analyst & Backend Analyst):** Modeled 3-role workflows (Candidate – Recruiter – Admin), authored **56 Atomic FRs**, and specified AI CV–JD matching criteria plus **PayOS Webhook** VIP billing.",
+    "title": "IT Business Analyst & Product Team Lead",
+    "intro": "IT Business Analyst & Product Team Lead at SynapForge Solutions. Specialized in stakeholder elicitation, As-Is/To-Be process modeling (BPMN 2.0 & UML), atomic SRS authoring (370+ FRs), SQL data analysis (61 PostgreSQL tables), and leading 2,500+ UAT scenarios. B.S. in Software Engineering at FPT University (12/2026, GPA 3.4/4.0), FPT Software alumnus, SIT Singapore Hackathon Winner, and IELTS 6.0."
   },
   "highlights": [
     {
-      "title": "Technical BA & Clean Architecture",
-      "description": "Authoring Karl Wiegers SRS specifications (370+ Atomic FRs) and building Clean Architecture (.NET 8) and Microservices (Java 21 Spring Boot 3) systems: 61 PostgreSQL tables, RabbitMQ DLQ queues, Redis locks, and sub-8ms GIN queries."
+      "title": "Requirements Elicitation & SRS / BPMN",
+      "description": "Stakeholder interviews, As-Is/To-Be gap analysis, 370+ Atomic Functional Requirements (BRD/SRS, User Stories/AC), BPMN 2.0 workflows, 139 UML diagrams, and 4-state FSMs."
     },
     {
-      "title": "Venture Builder & Production Systems",
-      "description": "Founder at SynapForge Venture Studio: Built and running biensovip.com (1.1M+ VPA auction records, VietQR Webhook <0.5s), BrandHub (141 FRs, 2.5K+ test cases), and The MC Hub (87 MCs in month one, 10-Metric Acoustic DSP)."
+      "title": "SQL Data Analysis, ERD & API Specs",
+      "description": "Designed 61-table PostgreSQL ERDs, wrote complex SQL queries (JOIN, GROUP BY, CTE, Window Functions) across 1.1M+ VPA auction records, and specified RESTful API / VietQR Webhook contracts in Postman."
     },
     {
-      "title": "Scientific Research & Honors",
-      "description": "Winner of Hackathon Computer Vision 2026 (FPT Education), Co-Author of International Scientific Paper (ICTA 2026), National Finalist at InnoCodeCamp 2025 (Team Leader) and ResFres 2024."
+      "title": "UAT Governance, RTM & Quality Sign-Off",
+      "description": "Maintained end-to-end Requirements Traceability Matrices (RTM) and authored/coordinated 2,500+ User Acceptance Testing (UAT) scenarios alongside E2E suites for live commercial platforms."
     },
     {
-      "title": "Tech Leadership & Social Impact",
-      "description": "Coordinating teams of 5–6 developers from requirements discovery to production release. Founded The Dreamers Organization (30+ members), and hosted 50+ events as an MC (600–1,000+ attendees)."
+      "title": "Stakeholder Comms, Agile & Global Mindset",
+      "description": "Coordinating a 5-member Scrum product team, hosted 50+ events up to 1,000+ attendees, IELTS Academic 6.0, 1st Place at SIT Singapore Hackathon 2026, and ICTA 2026 Co-Author."
     }
   ],
   "funFacts": [
     {
-      "title": "Champion: Hackathon CV 2026",
-      "description": "Won 1st Prize at the Computer Vision Hackathon 2026 at FPT University, building real-time computer vision detection and inference pipelines."
+      "title": "SIT Singapore Hackathon Winner",
+      "description": "Won 1st Place at Hackathon Computer Vision 2026 hosted by Singapore Institute of Technology (SIT) & FPT Education."
     },
     {
-      "title": "MC for 1,000+ Attendees",
-      "description": "Hosted over 50 university ceremonies and tech events with live audiences up to 1,000 people, which trained my stage presence and clear communication."
+      "title": "MC for 50+ Events (1,000+ Crowd)",
+      "description": "Hosted over 50 tech talks and university galas with live audiences up to 1,000+ attendees."
     },
     {
-      "title": "Founded a Charity at 19",
-      "description": "Started The Dreamers in my freshman year, growing it to 30+ members and running 6+ community projects that teach basic computing to children at local orphanages."
+      "title": "Founded The Dreamers (30+ Members)",
+      "description": "Built a 30+ volunteer team teaching free coding, math, and English classes to orphaned children."
     },
     {
-      "title": "5× Competition Finalist",
-      "description": "Reached the finals in FPT Code Talent, Innocode Camp, ResFes (twice), and Code Mosaic while keeping a 3.3/4.0 GPA."
-    },
-    {
-      "title": "5:30 AM Running & Football",
-      "description": "I start most mornings with a run or a football match before sitting down to code. It keeps my head clear during long engineering sprints."
-    },
-    {
-      "title": "System Design Reading & Japanese",
-      "description": "Outside of project work, I spend my spare time reading system architecture papers, testing new AI tooling, and practicing basic Japanese."
+      "title": "5:30 AM Runner & Team Football",
+      "description": "Morning distance runs and team football keep my focus sharp during tight MVP sprints."
     }
   ],
   "experience": [
     {
-      "role": "Founder, Head of Technology & Technical BA",
-      "company": "SynapForge Venture Studio",
-      "type": "Founding / Architecture & BA",
+      "role": "IT Business Analyst & Product Team Lead",
+      "company": "SynapForge Solutions",
+      "type": "Business Analysis & Product Delivery",
       "duration": "01/2026 – Present",
       "status": "Current",
-      "description": "Founded SynapForge Venture Studio (synapforge.id.vn), leading system architecture, Karl Wiegers SRS specification (370+ Atomic FRs), and a team of 5–6 engineers from requirements discovery to production deployment.\n• Tech stack: .NET 8 / ASP.NET Core, Java 21 Spring Boot 3, React 19, Python FastAPI, PostgreSQL, Redis, RabbitMQ DLQ, Three.js 3D\n• Key products: Biensovip.com (1.1M+ VPA auction records), BrandHub (7 Microservices, 141 FRs, 2.5K+ test cases), The MC Hub (10-Metric Acoustic DSP), 12-Game TikTok Live 3D Ecosystem"
+      "description": "Leading stakeholder discovery, As-Is/To-Be BPMN 2.0 modeling, BRD/SRS authoring (370+ Atomic FRs), and Figma prototyping across Biensovip.com, BrandHub, and The MC Hub. Designing 61-table PostgreSQL ERDs, specifying REST API / VietQR Webhook contracts, and coordinating 2,500+ UAT scenarios with a 5-member Scrum team."
     },
     {
-      "role": "Solo Software Architect, Lead BA & Full-Stack Engineer",
-      "company": "Biensovip.com",
-      "type": "Production Venture",
-      "duration": "05/2026 – Present",
-      "status": "Current",
-      "description": "Independently specified (57 Use Cases, 85 Business Rules) and built end-to-end a national license plate trading and auction intelligence platform from scratch: .NET 8 Clean Architecture, 61 PostgreSQL entities (<8ms GIN queries), 1.1M+ VPA auction data pipeline, 4-Tab FSM, TikTok Live 9:16 Safe-Zone Assistant & F1–F6 Soundboard, VietQR Webhook instant settlement (<0.5s), and DeepSeek AI Chatbot."
-    },
-    {
-      "role": "CEO, Tech Lead & Lead BA (Team of 6 Engineers)",
-      "company": "The MC Hub",
-      "type": "AI Commercial Venture",
-      "duration": "01/2026 – 11/2026",
-      "status": "Current",
-      "description": "Led a team of 6 engineers launching an AI speech evaluation platform to production, onboarding 87 professional MCs and 20 paid subscriptions in month one. Built a 10-Metric Acoustic DSP & Whisper AI Engine (F0, HNR, Jitter, Shimmer, Timbre, Pauses, WPM, Filler) computing a 5-Pillar MC Score with baseline calibration, and authored 116 Atomic FRs + 139 Visual Paradigm UML diagrams."
-    },
-    {
-      "role": "Software Developer Intern",
+      "role": "Requirements & Data Verification Intern (OJT)",
       "company": "FPT Software (FSoft Da Nang)",
       "type": "Enterprise Internship",
       "duration": "08/2025 – 12/2025",
       "status": "Completed",
-      "description": "Engineered enterprise applications with OutSystems Reactive Web within professional Agile/Scrum teams at FPT Software. Directly debugged, optimized database performance, and refactored codebase following 4-Layer Architecture."
+      "description": "Worked in an Agile/Scrum enterprise project: analyzing SRS/User Stories, clarifying business rules with BAs and developers, writing SQL verification queries (`JOIN`, `GROUP BY`), and testing RESTful API integrations in Postman across 4-Layer Architecture modules."
     },
     {
-      "role": "Founder & President",
-      "company": "The Dreamers Organization",
-      "type": "Leadership / Social Impact",
-      "duration": "15/06/2024 – Present",
-      "status": "Current",
-      "description": "Founder and leader of a community-driven youth charity organization with 30+ members, delivering tech education and humanitarian projects to orphaned and underprivileged youth across Central Vietnam."
-    },
-    {
-      "role": "Team Leader & Event MC",
-      "company": "FPT University / Public Events",
-      "type": "Leadership / Hosting",
+      "role": "Program Lead (30+ Volunteers) & Event Host (50+ Events)",
+      "company": "The Dreamers Charity & FPT University Events",
+      "type": "Stakeholder Comms & Coordination",
       "duration": "01/2024 – Present",
       "status": "Current",
-      "description": "Professional MC hosting 50+ university events and tech symposiums (600–1,000+ attendees). Head Referee for FPTU AI & Robotics 2025 Competition and Student Ambassador for the Da Nang Economic Project 'Working Space'."
+      "description": "Coordinating local partner shelters and 30+ student volunteers delivering free computing, math, and English classes; hosted 50+ conferences and university galas (600–1,000+ attendees) and served as Head Referee for FPTU AI & Robotics 2025."
     }
   ],
   "skills": [
     {
-      "category": "Architecture & Backend",
+      "category": "Business Analysis & Documentation",
       "items": [
         {
-          "name": "Clean Architecture & DDD"
+          "name": "Stakeholder Elicitation & As-Is / To-Be Gap Analysis"
         },
         {
-          "name": "Java 21 & Spring Boot 3"
+          "name": "BRD / SRS (370+ Atomic FRs), User Stories & Acceptance Criteria"
         },
         {
-          "name": ".NET 8 / ASP.NET Core & EF Core"
+          "name": "BPMN 2.0, UML (139 Diagrams), ERD & 4-State FSM Modeling"
         },
         {
-          "name": "Python FastAPI & Node.js"
+          "name": "Wireframing & Interactive Prototyping in Figma"
         }
       ]
     },
     {
-      "category": "Frontend & Modern UI",
+      "category": "SQL, Data Modeling & API Specifications",
       "items": [
         {
-          "name": "React 19 / Next.js / Vite"
+          "name": "Advanced SQL (JOIN, GROUP BY, CTE, Window Functions)"
         },
         {
-          "name": "TypeScript & JavaScript ES6+"
+          "name": "Relational Schema Design (61 PostgreSQL Tables) & Data Dictionary"
         },
         {
-          "name": "Tailwind CSS & Framer Motion"
+          "name": "RESTful API Contracts, JSON Payloads & Webhooks in Postman"
         },
         {
-          "name": "Flutter & OutSystems Reactive"
+          "name": "Data Reporting with Excel (Pivot, XLOOKUP) & Looker Studio"
         }
       ]
     },
     {
-      "category": "AI Engineering & Automation",
+      "category": "UAT, Traceability & Agile Delivery",
       "items": [
         {
-          "name": "VietQR Webhook Integration"
+          "name": "UAT Test Planning & Execution (2,500+ Test Scenarios)"
         },
         {
-          "name": "Whisper AI Voice Microservice"
+          "name": "Requirements Traceability Matrix (RTM) & Edge-Case Analysis"
         },
         {
-          "name": "DeepSeek / LLM Fine-tuning (QLoRA)"
+          "name": "Backlog Management in Jira, Confluence, Draw.io & Visual Paradigm"
         },
         {
-          "name": "n8n Workflow & RAG Pipeline"
+          "name": "Agile / Scrum / Kanban Ceremonies & MVP Scope Prioritization"
         }
       ]
     },
     {
-      "category": "Databases & Cloud Infrastructure",
+      "category": "Domain Knowledge & Technical Literacy",
       "items": [
         {
-          "name": "PostgreSQL 16 (GIN Index) & SQL Server"
+          "name": "E-Commerce, Live Auctions & VietQR / PayOS Reconciliation"
         },
         {
-          "name": "RabbitMQ (DLQ Async Queue)"
+          "name": "Multi-Role SaaS (RBAC), AI Recruitment & EdTech Workflows"
         },
         {
-          "name": "Redis Distributed Lock & MongoDB"
+          "name": "System Architecture Literacy (.NET 8, Java Spring Boot, Microservices)"
         },
         {
-          "name": "Docker Compose & Linux VPS"
+          "name": "Playwright E2E Verification (320+ Suites) & Git Workflows"
         }
       ]
     }

@@ -35,8 +35,8 @@ export const TeamBenchSection = ({ isEn }) => {
         </h2>
         <p className="section-desc">
           {isEn
-            ? "No agency middlemen, no sales markups. You collaborate directly 1-on-1 with Founder & Tech Lead Le Tri Trung alongside our 4 dedicated engineers specializing in .NET 8, Java Spring Boot, Next.js, and AI automation."
-            : "Xóa bỏ hoàn toàn chi phí sales trung gian. Khách hàng làm việc trực tiếp 1-1 với Founder & Tech Lead Lê Trí Trung cùng 4 kỹ sư cốt lõi FPT Software, sở hữu chứng chỉ quốc tế và kinh nghiệm thực chiến dày dặn."}
+            ? "No agency middlemen, no sales markups. You collaborate directly 1-on-1 with IT Business Analyst & Product Team Lead Le Tri Trung alongside 4 dedicated engineers specializing in .NET 8, Java Spring Boot, Next.js, and AI automation."
+            : "Xóa bỏ hoàn toàn chi phí sales trung gian. Khách hàng làm việc trực tiếp 1-1 với IT Business Analyst & Trưởng nhóm Sản phẩm Lê Trí Trung cùng 4 kỹ sư cốt lõi từng thực chiến tại FPT Software."}
         </p>
       </motion.div>
 

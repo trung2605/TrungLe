@@ -1,5 +1,12 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import {
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+  useSpring,
+  useMotionValue,
+} from 'framer-motion';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
@@ -111,7 +118,7 @@ export const CustomFollowerCursor = () => {
  * Circular SVG stamp with 360-degree continuously spinning <textPath> ring.
  */
 export const SpinningStickerBadge = ({
-  text = 'SYNAPFORGE STUDIO • TECH LEAD & TECHNICAL BA • ',
+  text = 'IT BUSINESS ANALYST • SRS • BPMN • UAT • ',
   fill = '#F5C242',
   ink = '#18181B',
   centerBg = '#18181B',
@@ -260,8 +267,8 @@ export const FloatingActionBubble = () => {
         size={94}
         text={
           isEn
-            ? 'WEB & SAAS STUDIO • DIRECT 1-ON-1 • '
-            : 'BÁO GIÁ WEBSITE • TƯ VẤN KỸ THUẬT 1-1 • '
+            ? 'IT BUSINESS ANALYST • SRS & BPMN DOSSIER • '
+            : 'HỒ SƠ IT BUSINESS ANALYST • SRS & UAT • '
         }
         fill="#F5C242"
         ink="#18181B"
@@ -468,4 +475,275 @@ export const KenBurnsSlides = ({
     </div>
   );
 };
+
+/**
+ * 7. ScrollFlyIn
+ * Directional scroll-triggered choreography:
+ * Components fly in from left, right, fan-left, fan-right, scale-pop, or flip-up
+ * with spring physics as the user scrolls down the page.
+ */
+const FLY_IN_VARIANTS = {
+  left: (distance) => ({
+    hidden: { opacity: 0, x: -distance, y: 18, rotate: -3.5, scale: 0.95 },
+    visible: { opacity: 1, x: 0, y: 0, rotate: 0, scale: 1 },
+  }),
+  right: (distance) => ({
+    hidden: { opacity: 0, x: distance, y: 18, rotate: 3.5, scale: 0.95 },
+    visible: { opacity: 1, x: 0, y: 0, rotate: 0, scale: 1 },
+  }),
+  'fan-left': (distance) => ({
+    hidden: { opacity: 0, x: -distance * 1.15, y: 42, rotate: -9, scale: 0.9 },
+    visible: { opacity: 1, x: 0, y: 0, rotate: 0, scale: 1 },
+  }),
+  'fan-right': (distance) => ({
+    hidden: { opacity: 0, x: distance * 1.15, y: 42, rotate: 9, scale: 0.9 },
+    visible: { opacity: 1, x: 0, y: 0, rotate: 0, scale: 1 },
+  }),
+  up: (distance) => ({
+    hidden: { opacity: 0, x: 0, y: distance * 0.75, rotate: 0, scale: 0.96 },
+    visible: { opacity: 1, x: 0, y: 0, rotate: 0, scale: 1 },
+  }),
+  'scale-pop': () => ({
+    hidden: { opacity: 0, x: 0, y: 32, rotate: -2, scale: 0.86 },
+    visible: { opacity: 1, x: 0, y: 0, rotate: 0, scale: 1 },
+  }),
+  'flip-up': () => ({
+    hidden: { opacity: 0, y: 48, rotateX: 22, scale: 0.94 },
+    visible: { opacity: 1, y: 0, rotateX: 0, scale: 1 },
+  }),
+};
+
+export const ScrollFlyIn = ({
+  children,
+  direction = 'up',
+  distance = 72,
+  delay = 0,
+  duration = 0.68,
+  once = true,
+  amount = 0.16,
+  className = '',
+  style = {},
+}) => {
+  const prefersReducedMotion = useReducedMotion();
+  if (prefersReducedMotion) {
+    return (
+      <div className={className} style={style}>
+        {children}
+      </div>
+    );
+  }
+
+  const builder = FLY_IN_VARIANTS[direction] || FLY_IN_VARIANTS.up;
+  const variants = builder(distance);
+
+  return (
+    <motion.div
+      className={className}
+      style={{
+        willChange: 'transform, opacity',
+        transformPerspective: 1100,
+        ...style,
+      }}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once, amount, margin: '0px 0px -48px 0px' }}
+      variants={variants}
+      transition={{
+        type: 'spring',
+        stiffness: 112,
+        damping: 18,
+        mass: 0.88,
+        delay,
+        duration,
+      }}
+    >
+      {children}
+    </motion.div>
+  );
+};
+
+/**
+ * 8. Tilt3DCard
+ * Zero-re-render 3D tactile perspective tilt on pointer hover.
+ */
+export const Tilt3DCard = ({
+  children,
+  maxTilt = 6.5,
+  scaleOnHover = 1.015,
+  className = '',
+  style = {},
+  cursorLabel,
+  onClick,
+}) => {
+  const ref = useRef(null);
+  const prefersReducedMotion = useReducedMotion();
+  const rawX = useMotionValue(0);
+  const rawY = useMotionValue(0);
+
+  const rotateX = useSpring(useTransform(rawY, [-0.5, 0.5], [maxTilt, -maxTilt]), {
+    stiffness: 240,
+    damping: 22,
+    mass: 0.6,
+  });
+  const rotateY = useSpring(useTransform(rawX, [-0.5, 0.5], [-maxTilt, maxTilt]), {
+    stiffness: 240,
+    damping: 22,
+    mass: 0.6,
+  });
+
+  if (prefersReducedMotion) {
+    return (
+      <div className={className} style={style} data-cursor={cursorLabel} onClick={onClick}>
+        {children}
+      </div>
+    );
+  }
+
+  const handleMouseMove = (e) => {
+    const el = ref.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const nx = (e.clientX - rect.left) / rect.width - 0.5;
+    const ny = (e.clientY - rect.top) / rect.height - 0.5;
+    rawX.set(nx);
+    rawY.set(ny);
+  };
+
+  const handleMouseLeave = () => {
+    rawX.set(0);
+    rawY.set(0);
+  };
+
+  return (
+    <motion.div
+      ref={ref}
+      className={className}
+      style={{
+        rotateX,
+        rotateY,
+        transformStyle: 'preserve-3d',
+        transformPerspective: 1000,
+        ...style,
+      }}
+      whileHover={{ scale: scaleOnHover }}
+      transition={{ type: 'spring', stiffness: 260, damping: 20 }}
+      onMouseMove={handleMouseMove}
+      onMouseLeave={handleMouseLeave}
+      data-cursor={cursorLabel}
+      onClick={onClick}
+    >
+      {children}
+    </motion.div>
+  );
+};
+
+/**
+ * 9. ScrollHorizontalLane
+ * Links vertical mouse scroll directly to horizontal translation (x) with spring smoothing.
+ * As the user scrolls down the page, the lane glides horizontally left or right.
+ */
+export const ScrollHorizontalLane = ({
+  children,
+  fromX = '6%',
+  toX = '-22%',
+  className = '',
+  trackClassName = '',
+  style = {},
+  trackStyle = {},
+}) => {
+  const containerRef = useRef(null);
+  const prefersReducedMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ['start end', 'end start'],
+  });
+
+  const rawX = useTransform(scrollYProgress, [0, 1], [fromX, toX]);
+  const smoothX = useSpring(rawX, {
+    stiffness: 90,
+    damping: 24,
+    mass: 0.7,
+  });
+
+  return (
+    <div
+      ref={containerRef}
+      className={className}
+      style={{
+        overflow: 'hidden',
+        position: 'relative',
+        ...style,
+      }}
+    >
+      <motion.div
+        className={trackClassName}
+        style={{
+          x: prefersReducedMotion ? 0 : smoothX,
+          willChange: 'transform',
+          ...trackStyle,
+        }}
+      >
+        {children}
+      </motion.div>
+    </div>
+  );
+};
+
+/**
+ * 10. ScrollParallaxFloat
+ * Continuous scroll-driven vertical, horizontal, and rotational parallax for tactile badges/cards.
+ */
+export const ScrollParallaxFloat = ({
+  children,
+  yRange = [28, -28],
+  xRange = [0, 0],
+  rotateRange = [0, 0],
+  className = '',
+  style = {},
+}) => {
+  const ref = useRef(null);
+  const prefersReducedMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ['start end', 'end start'],
+  });
+
+  const y = useSpring(useTransform(scrollYProgress, [0, 1], yRange), {
+    stiffness: 100,
+    damping: 24,
+  });
+  const x = useSpring(useTransform(scrollYProgress, [0, 1], xRange), {
+    stiffness: 100,
+    damping: 24,
+  });
+  const rotate = useSpring(useTransform(scrollYProgress, [0, 1], rotateRange), {
+    stiffness: 100,
+    damping: 24,
+  });
+
+  if (prefersReducedMotion) {
+    return (
+      <div ref={ref} className={className} style={style}>
+        {children}
+      </div>
+    );
+  }
+
+  return (
+    <motion.div
+      ref={ref}
+      className={className}
+      style={{
+        y,
+        x,
+        rotate,
+        willChange: 'transform',
+        ...style,
+      }}
+    >
+      {children}
+    </motion.div>
+  );
+};
+
 

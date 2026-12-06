@@ -158,7 +158,7 @@ export const SaasFeatureModal = ({
                 className="btn-action-zalo"
               >
                 <FaCommentDots size={14} />
-                <span>{isEn ? "Chat 1-1 with Tech Lead (Zalo)" : "Nhắn Zalo 1-1 Với Tech Lead"}</span>
+                <span>{isEn ? "Chat 1-1 on Zalo" : "Nhắn Zalo Trao Đổi 1-1"}</span>
               </a>
 
               <button 
