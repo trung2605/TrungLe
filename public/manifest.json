@@ -4,19 +4,21 @@
   "description": "Portfolio chính thức của Lê Trí Trung — IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions (374 Atomic FRs SRS, 460+ VP UML/ERD, SQL & 8.872 ca UAT).",
   "icons": [
     {
-      "src": "favicon.png",
-      "sizes": "64x64 32x32 24x24 16x16",
+      "src": "favicon.png?v=face2",
+      "sizes": "64x64",
       "type": "image/png"
     },
     {
-      "src": "logo.png",
+      "src": "logo192.png?v=face2",
       "type": "image/png",
-      "sizes": "192x192"
+      "sizes": "192x192",
+      "purpose": "any"
     },
     {
-      "src": "logo.png",
+      "src": "logo512.png?v=face2",
       "type": "image/png",
-      "sizes": "512x512"
+      "sizes": "512x512",
+      "purpose": "any"
     }
   ],
   "start_url": "/",

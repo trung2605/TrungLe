@@ -43,6 +43,21 @@ const Footer = () => {
                             onClick={scrollToTop}
                             style={{ display: 'inline-flex', alignItems: 'center', gap: '12px', textDecoration: 'none', marginBottom: '14px' }}
                         >
+                            <img
+                                src="/logo192.png?v=face2"
+                                alt="Lê Trí Trung"
+                                width={34}
+                                height={34}
+                                style={{
+                                    width: '34px',
+                                    height: '34px',
+                                    borderRadius: '9999px',
+                                    objectFit: 'cover',
+                                    border: '1.5px solid #18181B',
+                                    boxShadow: '2px 2px 0px #18181B',
+                                    flexShrink: 0,
+                                }}
+                            />
                             <div style={{
                                 padding: '4px 12px',
                                 borderRadius: '4px',

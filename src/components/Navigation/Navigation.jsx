@@ -178,29 +178,21 @@ const Navigation = ({ onOpenRecruiterMatch }) => {
             flexShrink: 0,
           }}
         >
-          <span
+          <img
+            src="/logo192.png?v=face2"
+            alt={personalInfo.name}
+            width={30}
+            height={30}
             style={{
-              width: '26px',
-              height: '26px',
+              width: '30px',
+              height: '30px',
               borderRadius: '9999px',
-              backgroundColor: '#FCE7F3',
-              border: '2px solid #EC4899',
-              display: 'inline-flex',
-              alignItems: 'center',
-              justifyContent: 'center',
+              objectFit: 'cover',
+              border: '1.5px solid #18181B',
               boxShadow: '1px 1px 0px #18181B',
+              flexShrink: 0,
             }}
-          >
-            <span
-              style={{
-                width: '9px',
-                height: '9px',
-                borderRadius: '9999px',
-                border: '2px solid #EC4899',
-                backgroundColor: '#EC4899',
-              }}
-            />
-          </span>
+          />
           <span
             className="inline-block lg:hidden"
             style={{
