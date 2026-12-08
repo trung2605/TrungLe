@@ -1,51 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <!-- 8 Core Personal Identity & Portfolio Pages -->
   <url>
     <loc>https://www.letritrung.id.vn/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/logo512.png</image:loc>
+      <image:title>Lê Trí Trung (Le Tri Trung) — IT Business Analyst &amp; Product Team Lead</image:title>
+      <image:caption>Chân dung Lê Trí Trung (sinh năm 2005) — IT Business Analyst &amp; Trưởng nhóm Sản phẩm tại SynapForge Solutions, Cử nhân Kỹ thuật Phần mềm ĐH FPT (GPA 3.4/4.0), Quán quân SIT Singapore 2026</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/og-image.png</image:loc>
+      <image:title>Lê Trí Trung — Official IT Business Analyst Portfolio Banner</image:title>
+      <image:caption>Hồ sơ năng lực IT Business Analyst Lê Trí Trung: 374 Atomic FRs SRS, 460+ sơ đồ Visual Paradigm, SQL/ERD 97 bảng &amp; 8.872 ca kiểm thử UAT</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/about</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/logo512.png</image:loc>
+      <image:title>Lê Trí Trung (Le Tri Trung) — Giới Thiệu &amp; Tiểu Sử IT Business Analyst</image:title>
+      <image:caption>Chân dung Lê Trí Trung (sinh năm 2005) — IT Business Analyst &amp; Trưởng nhóm Sản phẩm tại SynapForge Solutions, Cử nhân Kỹ thuật Phần mềm ĐH FPT (GPA 3.4/4.0), Quán quân SIT Singapore 2026</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/og-image.png</image:loc>
+      <image:title>Giới Thiệu Lê Trí Trung — Đại Học FPT &amp; SynapForge Solutions</image:title>
+      <image:caption>Lê Trí Trung — Cử nhân ĐH FPT Đà Nẵng &amp; TP.HCM, Thực tập sinh FPT Software, Quán quân Hackathon SIT Singapore 2026</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/dich-vu</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/achievements</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/resume</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/contact</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -53,31 +74,31 @@
   <!-- 5 Flagship BA Case Study Dossiers -->
   <url>
     <loc>https://www.letritrung.id.vn/projects/26</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects/14</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects/11</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects/1</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects/24</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -85,49 +106,49 @@
   <!-- 8 Curated BA, Product, Data & Research Case Studies -->
   <url>
     <loc>https://www.letritrung.id.vn/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/biensovip-solo-mvp-30-days-security-scope</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/biensovip-postgresql-vs-mongodb-multi-filter</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/brandhub-resilient-rabbitmq-dead-letter-retry-architecture</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/the-mc-hub-ai-speech-analysis-microservice</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/job-finder-team-leadership-git-flow-jwt-security</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.82</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/fpt-software-internship-outsystems-lowcode-vs-highcode-architecture</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.82</priority>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/blog/threadlearn-javascript-concurrency-bugs</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
