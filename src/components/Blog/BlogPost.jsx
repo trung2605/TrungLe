@@ -28,12 +28,19 @@ const BlogPost = () => {
             const metaDesc = document.querySelector('meta[name="description"]');
             if (metaDesc) metaDesc.setAttribute('content', postExcerpt);
 
+            const canonicalUrl = `https://www.letritrung.id.vn/blog/${post.slug}`;
             const ogTitle = document.querySelector('meta[property="og:title"]');
             if (ogTitle) ogTitle.setAttribute('content', pageTitle);
             const ogDesc = document.querySelector('meta[property="og:description"]');
             if (ogDesc) ogDesc.setAttribute('content', postExcerpt);
-
-            const canonicalUrl = `https://www.letritrung.id.vn/blog/${post.slug}`;
+            const ogUrl = document.querySelector('meta[property="og:url"]');
+            if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
+            const twTitle = document.querySelector('meta[name="twitter:title"]');
+            if (twTitle) twTitle.setAttribute('content', pageTitle);
+            const twDesc = document.querySelector('meta[name="twitter:description"]');
+            if (twDesc) twDesc.setAttribute('content', postExcerpt);
+            const twUrl = document.querySelector('meta[name="twitter:url"]');
+            if (twUrl) twUrl.setAttribute('content', canonicalUrl);
             const articleSchema = {
                 "@context": "https://schema.org",
                 "@graph": [
@@ -65,8 +72,9 @@ const BlogPost = () => {
                         "@id": `${canonicalUrl}#article`,
                         "headline": postTitle,
                         "description": postExcerpt,
+                        "image": "https://www.letritrung.id.vn/og-image.png",
                         "datePublished": post.date || "2026-11-06",
-                        "dateModified": post.date || "2026-11-09",
+                        "dateModified": post.dateModified || "2026-12-22",
                         "inLanguage": isEn ? "en-US" : "vi-VN",
                         "url": canonicalUrl,
                         "mainEntityOfPage": canonicalUrl,

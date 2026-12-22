@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lê Trí Trung — IT Business Analyst &amp; Engineering Blog</title>
+    <link>https://www.letritrung.id.vn/</link>
+    <description>Bài viết phân tích nghiệp vụ BA (Karl Wiegers SRS, BPMN 2.0, UML, UAT), thiết kế dữ liệu PostgreSQL và kiến trúc hệ thống thực chiến từ Lê Trí Trung (IT Business Analyst &amp; Product Team Lead).</description>
+    <language>vi-VN</language>
+    <lastBuildDate>Tue, 22 Dec 2026 23:35:00 +0700</lastBuildDate>
+    <atom:link href="https://www.letritrung.id.vn/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Chuẩn Hóa 374 Atomic FRs Theo Karl Wiegers &amp; 460+ Sơ Đồ Visual Paradigm</title>
+      <link>https://www.letritrung.id.vn/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation</guid>
+      <pubDate>Fri, 06 Nov 2026 09:00:00 +0700</pubDate>
+      <category>Business Analysis</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Kinh nghiệm thực chiến của Lê Trí Trung áp dụng Zero-Manage Rule, RTM 1-to-1 và FSM cho BrandHub (141 FRs), The MC Hub (116 FRs), Biensovip (61 FRs) và Job Finder (56 FRs).</description>
+    </item>
+
+    <item>
+      <title>Xây Dựng &amp; Vận Hành MVP Sàn Biensovip.com Trong 30 Ngày: Phạm Vi, Bảo Mật &amp; Redis Lock</title>
+      <link>https://www.letritrung.id.vn/blog/biensovip-solo-mvp-30-days-security-scope</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/biensovip-solo-mvp-30-days-security-scope</guid>
+      <pubDate>Fri, 28 Aug 2026 09:00:00 +0700</pubDate>
+      <category>Product &amp; Security</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Cách cắt gọn phạm vi MVP 30 ngày bằng MoSCoW, chống đặt cọc trùng bằng khóa phân tán Redis 15 phút và nhật ký kiểm toán SHA-256 trên Biensovip.com.</description>
+    </item>
+
+    <item>
+      <title>Biensovip.com: Vì Sao Chọn PostgreSQL GIN Index (&lt;8ms) Thay Vì MongoDB Cho 1,1M+ Biển Số?</title>
+      <link>https://www.letritrung.id.vn/blog/biensovip-postgresql-vs-mongodb-multi-filter</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/biensovip-postgresql-vs-mongodb-multi-filter</guid>
+      <pubDate>Fri, 14 Aug 2026 09:00:00 +0700</pubDate>
+      <category>Database Design</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Phân tích quyết định kiến trúc CSDL trên Biensovip.com: đảm bảo toàn vẹn ACID cho đặt cọc VietQR và giảm độ trễ lọc đa tiêu chí từ 350ms xuống dưới 8ms.</description>
+    </item>
+
+    <item>
+      <title>Xây Dựng Microservice Chấm Điểm Giọng Nói 10 Chỉ Số Âm Học (DSP + Whisper) Cho The MC Hub</title>
+      <link>https://www.letritrung.id.vn/blog/the-mc-hub-ai-speech-analysis-microservice</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/the-mc-hub-ai-speech-analysis-microservice</guid>
+      <pubDate>Mon, 20 Jul 2026 09:00:00 +0700</pubDate>
+      <category>AI &amp; Microservices</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Kiến trúc tách rời Python FastAPI + Librosa + Faster-Whisper đo F0, HNR, Jitter, Shimmer, tốc độ nói và từ đệm cho 87 MC trên The MC Hub.</description>
+    </item>
+
+    <item>
+      <title>ThreadLearn (ICTA 2026): Tinh Chỉnh Qwen2.5-Coder 1.5B QLoRA Sửa Lỗi Race-Condition JS</title>
+      <link>https://www.letritrung.id.vn/blog/threadlearn-javascript-concurrency-bugs</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/threadlearn-javascript-concurrency-bugs</guid>
+      <pubDate>Thu, 11 Jun 2026 09:00:00 +0700</pubDate>
+      <category>AI Research</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Chi tiết bài báo khoa học quốc tế ICTA 2026: kết hợp kho 2.050 tài liệu Hybrid RAG (BM25 + AST) và mô hình 1.5B QLoRA đạt 73,3% độ chính xác.</description>
+    </item>
+
+    <item>
+      <title>Thiết Kế Hàng Đợi RabbitMQ Dead Letter Queue (DLQ) 0% Mất Tin Trên BrandHub</title>
+      <link>https://www.letritrung.id.vn/blog/brandhub-resilient-rabbitmq-dead-letter-retry-architecture</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/brandhub-resilient-rabbitmq-dead-letter-retry-architecture</guid>
+      <pubDate>Wed, 18 Feb 2026 09:00:00 +0700</pubDate>
+      <category>Distributed Systems</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Kiến trúc xuất bản bất đồng bộ lên 5 mạng xã hội với cơ chế Exponential Backoff Retry và Dead Letter Queue trên cụm microservices BrandHub.</description>
+    </item>
+
+    <item>
+      <title>Đúc Kết Kỳ Thực Tập FPT Software: Kiến Trúc 4-Layer OutSystems Đặt Cạnh Spring Boot &amp; .NET</title>
+      <link>https://www.letritrung.id.vn/blog/fpt-software-internship-outsystems-lowcode-vs-highcode-architecture</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/fpt-software-internship-outsystems-lowcode-vs-highcode-architecture</guid>
+      <pubDate>Tue, 20 Jan 2026 09:00:00 +0700</pubDate>
+      <category>Enterprise Systems</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Góc nhìn thực tế từ kỳ thực tập doanh nghiệp tại FPT Software về phân tầng kiến trúc 4-Layer, đối soát dữ liệu SQL và kiểm thử REST API.</description>
+    </item>
+
+    <item>
+      <title>Điều Phối Nhóm 6 Thành Viên Xây Dựng Job Finder: Git Flow, RBAC JWT &amp; PayOS Webhook</title>
+      <link>https://www.letritrung.id.vn/blog/job-finder-team-leadership-git-flow-jwt-security</link>
+      <guid isPermaLink="true">https://www.letritrung.id.vn/blog/job-finder-team-leadership-git-flow-jwt-security</guid>
+      <pubDate>Fri, 14 Nov 2025 09:00:00 +0700</pubDate>
+      <category>Leadership &amp; Security</category>
+      <author>letritrung2605@gmail.com (Lê Trí Trung)</author>
+      <description>Cách chuẩn hóa 56 Atomic FRs, quy trình Pull Request và bảo mật xác thực JWT + OAuth2 cho nền tảng tuyển dụng 3 phân hệ Job Finder.</description>
+    </item>
+  </channel>
+</rss>

@@ -365,13 +365,97 @@ function buildRouteJsonLd(item, canonicalUrl) {
   }).replace(/<\/script/gi, '<\\/script');
 }
 
+const RELATED_LINKS = {
+  '/projects/26': [
+    { href: '/blog/biensovip-solo-mvp-30-days-security-scope', label: 'MVP Biensovip.com 30 Ngày: Phạm Vi, Bảo Mật & Redis Lock' },
+    { href: '/blog/biensovip-postgresql-vs-mongodb-multi-filter', label: 'Vì Sao Chọn PostgreSQL GIN Index (<8ms) Thay Vì MongoDB?' },
+    { href: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', label: 'Chuẩn Hóa 374 Atomic FRs Theo Karl Wiegers & 460+ VP UML' },
+    { href: '/resume', label: 'Xem CV IT Business Analyst & Kho Tài Liệu SRS' },
+  ],
+  '/projects/14': [
+    { href: '/blog/brandhub-resilient-rabbitmq-dead-letter-retry-architecture', label: 'Thiết Kế Hàng Đợi RabbitMQ DLQ 0% Mất Tin Trên BrandHub' },
+    { href: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', label: 'Chuẩn Hóa 374 Atomic FRs Theo Karl Wiegers & 460+ VP UML' },
+    { href: '/projects/26', label: 'Case Study Biensovip.com (61 FRs, 86 VP UML, 2.980 TCs)' },
+    { href: '/resume', label: 'Xem CV IT Business Analyst & Kho Tài Liệu SRS' },
+  ],
+  '/projects/11': [
+    { href: '/blog/the-mc-hub-ai-speech-analysis-microservice', label: 'Microservice Chấm Điểm Giọng Nói 10 Chỉ Số (DSP + Whisper)' },
+    { href: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', label: 'Chuẩn Hóa 374 Atomic FRs Theo Karl Wiegers & 460+ VP UML' },
+    { href: '/projects/1', label: 'Case Study Job Finder (56 FRs, 42 Bảng PG 16, 1.292 TCs)' },
+  ],
+  '/projects/1': [
+    { href: '/blog/job-finder-team-leadership-git-flow-jwt-security', label: 'Điều Phối Nhóm 6 Thành Viên Job Finder: Git Flow & PayOS' },
+    { href: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation', label: 'Chuẩn Hóa 374 Atomic FRs Theo Karl Wiegers & 460+ VP UML' },
+    { href: '/projects/14', label: 'Case Study BrandHub (141 FRs, Dual-DB, 2.512 TCs)' },
+  ],
+  '/projects/24': [
+    { href: '/blog/threadlearn-javascript-concurrency-bugs', label: 'ThreadLearn (ICTA 2026): Qwen2.5-Coder 1.5B QLoRA & Hybrid RAG' },
+    { href: '/achievements', label: 'Học Vấn ĐH FPT, SIT Singapore 2026 & 12 Chứng Chỉ' },
+  ],
+};
+
+const CASE_STUDY_METRICS = {
+  '/projects/26': [
+    ['Vai trò', 'IT Business Analyst & Product Owner'],
+    ['Tài liệu SRS & UML', '61 Atomic FRs · 57 Use Cases · 51 BRs · 86 sơ đồ VP (.vpp)'],
+    ['Cơ sở dữ liệu & Hiệu năng', '61 bảng PostgreSQL · GIN Index <8ms (1,1M+ bản ghi VPA)'],
+    ['Kiểm thử nghiệm thu', '2.980 Test Cases (1.490 Unit + 1.490 System/UAT — 100% Pass)'],
+  ],
+  '/projects/14': [
+    ['Vai trò', 'Lead Business Analyst & QA/UAT Lead (16 Jira Sprints)'],
+    ['Tài liệu SRS & UML', '141 Atomic FRs · 141 UCs · 65 BRs · 150+ sơ đồ VP (.vpp)'],
+    ['Cơ sở dữ liệu & Mobile', 'Dual-DB 97 PostgreSQL 17 + 52 MongoDB 7 · 79 màn hình Mobile'],
+    ['Kiểm thử nghiệm thu', '2.512 Test Cases (100% Pass R3) + 320+ Playwright E2E'],
+  ],
+  '/projects/11': [
+    ['Vai trò', 'Lead Business Analyst & Product Lead (Nhóm 6 người)'],
+    ['Tài liệu SRS & UML', '116 Atomic FRs · 65 BRs · 143 sơ đồ VP UML 2.5'],
+    ['Quy mô vận hành', '87 MC đăng ký · 2.400+ phiên luyện · 51 MongoDB Collections'],
+    ['Kiểm thử nghiệm thu', '2.088 Unit & System/UAT Test Cases (100% Pass)'],
+  ],
+  '/projects/1': [
+    ['Vai trò', 'IT Business Analyst & Backend Lead (Nhóm 6 người)'],
+    ['Tài liệu SRS & UML', '56 Atomic FRs · Planguage NFRs · 81 sơ đồ VP (.vpp)'],
+    ['CSDL & AI Benchmark', '42 bảng PostgreSQL 16 · AI CV–JD P@5=89,6%, NDCG@10=0,91'],
+    ['Kiểm thử nghiệm thu', '1.292 Test Cases · Ma trận truy vết RTM 6 chiều 1-to-1'],
+  ],
+  '/projects/24': [
+    ['Vai trò', 'Research Analyst & Đồng tác giả bài báo quốc tế ICTA 2026'],
+    ['Kho tri thức Hybrid RAG', '2.050 tài liệu (BM25 + AST Identifier Extraction)'],
+    ['Benchmark định lượng', '300 ca trên 8 nhóm lỗi bất đồng bộ JavaScript'],
+    ['Kết quả thực nghiệm', 'Qwen2.5-Coder 1.5B QLoRA: 73,3% (vượt GPT-3.5 65,0%)'],
+  ],
+};
+
 function buildRootHtml(item, canonicalUrl) {
   const factsHtml =
     Array.isArray(item.facts) && item.facts.length > 0
       ? `<ul>${item.facts.map((f) => `<li>${escapeText(f)}</li>`).join('')}</ul>`
       : '';
 
-  return `<div id="root"><main data-seo-prerender="true" style="max-width:1080px;margin:0 auto;padding:32px 20px;font-family:Inter,system-ui,sans-serif;color:#18181B;background:#FAF8F3;line-height:1.65"><header><p><a href="${SITE_URL}/">Lê Trí Trung (Le Tri Trung) — IT Business Analyst Portfolio</a> / <span>${escapeText(item.breadcrumb || item.route)}</span></p><h1>${escapeText(item.title)}</h1><p>${escapeText(item.description)}</p></header>${factsHtml}<nav aria-label="Điều hướng chính"><ul><li><a href="${SITE_URL}/">Trang Chủ Lê Trí Trung</a></li><li><a href="${SITE_URL}/about">Giới Thiệu &amp; Tiểu Sử</a></li><li><a href="${SITE_URL}/projects">5 Case Study BA Chủ Lực</a></li><li><a href="${SITE_URL}/achievements">Học Vấn, Giải Thưởng &amp; 12 Chứng Chỉ</a></li><li><a href="${SITE_URL}/resume">CV IT Business Analyst (PDF Anh/Việt)</a></li><li><a href="${SITE_URL}/blog">8 Bài Viết Nghiệp Vụ BA</a></li><li><a href="${SITE_URL}/dich-vu">Dịch Vụ Tư Vấn BA &amp; SaaS</a></li><li><a href="${SITE_URL}/contact">Liên Hệ: letritrung2605@gmail.com</a></li></ul></nav><footer><p>Tác giả: <strong>Lê Trí Trung</strong> (<a href="https://www.synapforge.id.vn/doi-ngu/le-tri-trung">SynapForge Solutions</a>) · Canonical: <a href="${canonicalUrl}">${canonicalUrl}</a></p></footer></main></div>`;
+  const metricsRows = CASE_STUDY_METRICS[item.route];
+  const metricsTableHtml = metricsRows
+    ? `<section><h2>Chỉ Số Nghiệm Thu &amp; Bàn Giao Thực Tế</h2><table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;margin:12px 0"><thead><tr><th>Hạng mục</th><th>Kết quả xác thực</th></tr></thead><tbody>${metricsRows
+        .map(([k, v]) => `<tr><td><strong>${escapeText(k)}</strong></td><td>${escapeText(v)}</td></tr>`)
+        .join('')}</tbody></table></section>`
+    : '';
+
+  const related =
+    RELATED_LINKS[item.route] ||
+    (item.route.startsWith('/blog/')
+      ? [
+          { href: '/projects', label: 'Xem 5 Case Study Nghiệp Vụ BA Chủ Lực' },
+          { href: '/blog', label: 'Tất Cả 8 Bài Viết Nghiệp Vụ BA & Hệ Thống' },
+          { href: '/resume', label: 'Tải CV IT Business Analyst (PDF Anh/Việt)' },
+        ]
+      : null);
+  const relatedHtml = related
+    ? `<section><h2>Tài Liệu &amp; Case Study Liên Quan</h2><ul>${related
+        .map((r) => `<li><a href="${SITE_URL}${r.href}">${escapeText(r.label)}</a></li>`)
+        .join('')}</ul></section>`
+    : '';
+
+  return `<div id="root"><main data-seo-prerender="true" style="max-width:1080px;margin:0 auto;padding:32px 20px;font-family:Inter,system-ui,sans-serif;color:#18181B;background:#FAF8F3;line-height:1.65"><header><p><a href="${SITE_URL}/">Lê Trí Trung (Le Tri Trung) — IT Business Analyst Portfolio</a> / <span>${escapeText(item.breadcrumb || item.route)}</span></p><h1>${escapeText(item.title)}</h1><p>${escapeText(item.description)}</p></header>${metricsTableHtml}${factsHtml}${relatedHtml}<nav aria-label="Điều hướng chính"><ul><li><a href="${SITE_URL}/">Trang Chủ Lê Trí Trung</a></li><li><a href="${SITE_URL}/about">Giới Thiệu &amp; Tiểu Sử</a></li><li><a href="${SITE_URL}/projects">5 Case Study BA Chủ Lực</a></li><li><a href="${SITE_URL}/achievements">Học Vấn, Giải Thưởng &amp; 12 Chứng Chỉ</a></li><li><a href="${SITE_URL}/resume">CV IT Business Analyst (PDF Anh/Việt)</a></li><li><a href="${SITE_URL}/blog">8 Bài Viết Nghiệp Vụ BA</a></li><li><a href="${SITE_URL}/dich-vu">Dịch Vụ Tư Vấn BA &amp; SaaS</a></li><li><a href="${SITE_URL}/contact">Liên Hệ: letritrung2605@gmail.com</a></li></ul></nav><footer><p>Tác giả: <strong>Lê Trí Trung</strong> (<a href="https://www.synapforge.id.vn/doi-ngu/le-tri-trung">SynapForge Solutions</a>) · Canonical: <a href="${canonicalUrl}">${canonicalUrl}</a></p></footer></main></div>`;
 }
 
 function buildRouteHtml(template, item) {

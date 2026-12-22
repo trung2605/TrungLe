@@ -83,14 +83,24 @@ const ProjectDetail = () => {
       if (ogTitle) ogTitle.setAttribute('content', pageTitle);
       const ogDesc = document.querySelector('meta[property="og:description"]');
       if (ogDesc) ogDesc.setAttribute('content', desc);
+      const canonicalProjectUrl = `https://www.letritrung.id.vn/projects/${project.id}`;
+      const ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute('content', canonicalProjectUrl);
+      const twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute('content', pageTitle);
+      const twDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twDesc) twDesc.setAttribute('content', desc);
+      const twUrl = document.querySelector('meta[name="twitter:url"]');
+      if (twUrl) twUrl.setAttribute('content', canonicalProjectUrl);
       if (project.image) {
         const ogImg = document.querySelector('meta[property="og:image"]');
         if (ogImg) ogImg.setAttribute('content', project.image);
+        const twImg = document.querySelector('meta[name="twitter:image"]');
+        if (twImg) twImg.setAttribute('content', project.image);
       }
 
       // Breadcrumb & SoftwareSourceCode / SoftwareApplication JSON-LD Structured Data
       const cleanDesc = (desc || '').replace(/\*\*/g, '').replace(/\n+/g, ' ').slice(0, 280);
-      const canonicalProjectUrl = `https://www.letritrung.id.vn/projects/${project.id}`;
       const structuredData = {
         "@context": "https://schema.org",
         "@graph": [

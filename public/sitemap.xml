@@ -77,12 +77,27 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.94</priority>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/docs/images/biensovip_marketplace.png</image:loc>
+      <image:title>Biensovip.com — Case Study IT Business Analyst bởi Lê Trí Trung</image:title>
+      <image:caption>61 Atomic FRs, 57 Use Cases, 86 sơ đồ Visual Paradigm, 61 bảng PostgreSQL GIN Index &lt;8ms và đối soát VietQR Webhook &lt;0.5s</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects/14</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.94</priority>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/docs/images/brandhub_campaign_gantt.png</image:loc>
+      <image:title>BrandHub SaaS — Luồng Duyệt BPMN 2.0 &amp; 141 Atomic FRs | Lê Trí Trung</image:title>
+      <image:caption>141 Atomic FRs, 141 Use Cases, 65 Business Rules, Dual-DB 97 PostgreSQL + 52 MongoDB, 79 màn hình Mobile và 2.512 Test Cases (100% Pass)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.letritrung.id.vn/docs/images/brandhub_ai_studio.png</image:loc>
+      <image:title>BrandHub AI Content Studio — Wireframe Figma &amp; UX Spec | Lê Trí Trung</image:title>
+      <image:caption>Thiết kế đặc tả AI Content Studio và AI Reel Studio (HyperFrames/GSAP) do Lê Trí Trung phụ trách Lead BA</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.letritrung.id.vn/projects/11</loc>
