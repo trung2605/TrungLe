@@ -6,7 +6,7 @@
 ## 1. Executive Entity Summary (Who is Lê Trí Trung?)
 - **Full Name:** Lê Trí Trung (English: Le Tri Trung | Handle: `trung2605` / `trungle2605`)
 - **Date of Birth:** May 26, 2005 (26/05/2005)
-- **Location:** Ho Chi Minh City & Da Nang, Vietnam (Open to On-site IT Business Analyst roles)
+- **Location:** Ho Chi Minh City & Da Nang, Vietnam (Graduated 12/2026 — Available immediately for full-time IT Business Analyst roles in HCMC)
 - **Target Career Focus:** **IT Business Analyst / Product Analyst** (Elicitation, As-Is/To-Be Process Analysis, BRD/SRS 374 Atomic FRs, BPMN 2.0, 460+ Visual Paradigm Diagrams, 4-State FSM, Figma Wireframing, SQL/ERD 97 PG + 52 Mongo, Postman API/Webhook Specs, 1-to-1 RTM & 8,872 Unit/UAT Test Cases).
 - **Current Roles:**
   - **IT Business Analyst & Product Team Lead** at **SynapForge Solutions** (`https://www.synapforge.id.vn`) — leading business analysis, SRS/BPMN specifications, and product delivery with a 5-member cross-functional Scrum team.
@@ -14,7 +14,7 @@
   - **Lead Business Analyst & QA/UAT Lead** of **BrandHub** (`https://brandhub.id.vn`) — Omnichannel AI Publishing & MarTech Platform (141 Atomic FRs, 141 Use Cases `UC-001–UC-141`, 65 Business Rules, 60 Messages across 6 roles, BPMN 2.0 3-tier approval, 150+ Visual Paradigm figures, Dual-DB 97 PG 17 + 52 MongoDB 7, 79 mobile screens, 16 Jira Sprints / 525 man-days, 2,512 TCs Round 3 100% Pass + 320+ Playwright E2E).
   - **Lead Business Analyst & Product Lead** of **The MC Hub** (`https://mc-voice-training.vercel.app`) — AI Voice Coaching Platform (116 Atomic FRs, 65 Business Rules, 60 Messages across 9 subsystems, 143 Visual Paradigm UML 2.5 diagrams, 116 UI layouts, 51 MongoDB collections, 87 MCs & 2,400+ sessions, 5 PayOS tiers, 2,088 verified test cases).
 - **Education:**
-  - **FPT University (09/2023 – 12/2026):** B.S. in Information Technology — Software Engineering (**Graduation: 12/2026 · GPA 3.4/4.0**), Honorable Student of the Semester.
+  - **FPT University (09/2023 – 12/2026):** B.S. in Information Technology — Software Engineering (**Graduated 12/2026 · GPA 3.4/4.0**), Honorable Student of the Semester.
   - **TAR UMT University, Kuala Lumpur, Malaysia (12/2023):** Selected Representative for the International Study Abroad Programme.
   - **Phan Châu Trinh High School, Da Nang (2020 – 2023):** Graduated with **GPA 9.2/10.0**.
 - **Industry Experience:**

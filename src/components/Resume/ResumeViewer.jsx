@@ -117,7 +117,7 @@ const BA_PORTFOLIO_DRIVES = [
 const ResumeViewer = () => {
     const { t, i18n } = useTranslation();
     const isEn = i18n.language === 'en';
-    const [activeCvId, setActiveCvId] = useState('product_en');
+    const [activeCvId, setActiveCvId] = useState(isEn ? 'ba_en' : 'ba_vi');
     const [previewSample, setPreviewSample] = useState(null);
     const [numPages, setNumPages] = useState(null);
     const [pageNumber, setPageNumber] = useState(1);

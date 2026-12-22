@@ -169,7 +169,7 @@ export const FlagshipShowcase = ({ isEn }) => {
 
           <div className="card-body-wrap">
             <div className="card-category-badge capstone">
-              {isEn ? "CAPSTONE PLATFORM • 5-ENGINEER TEAM" : "ĐỒ ÁN TỐT NGHIỆP TRỌNG ĐIỂM • TEAM 5 KỸ SƯ FPT"}
+              {isEn ? "PRODUCTION MARTECH SAAS • 5-ENGINEER TEAM" : "NỀN TẢNG SAAS MARTECH • ĐỘI NGŨ 5 KỸ SƯ FPT"}
             </div>
 
             <h3 className="card-title">BrandHub — Omnichannel Social Media & AI</h3>

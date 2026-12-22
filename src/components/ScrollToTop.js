@@ -51,15 +51,15 @@ const ROUTE_SEO = {
   "/about": {
     titleVi: "Giới Thiệu Lê Trí Trung — IT Business Analyst & Product Team Lead",
     titleEn: "About Le Tri Trung — IT Business Analyst & Product Team Lead",
-    descVi: "Hồ sơ năng lực Lê Trí Trung — IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore 2026, GPA 3.4/4.0 Đại học FPT.",
-    descEn: "Background of Le Tri Trung — IT Business Analyst & Product Team Lead at SynapForge Solutions, FPT Software OJT alumnus, SIT Singapore Hackathon Champion 2026, FPT University GPA 3.4/4.0.",
+    descVi: "Hồ sơ năng lực Lê Trí Trung — IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions. Đã tốt nghiệp Kỹ thuật Phần mềm ĐH FPT (12/2026, GPA 3.4/4.0), sẵn sàng full-time tại TP.HCM, cựu thực tập sinh FPT Software, Quán quân SIT Singapore 2026.",
+    descEn: "Background of Le Tri Trung — IT Business Analyst & Product Team Lead at SynapForge Solutions. B.S. Software Engineering Graduate from FPT University (12/2026, GPA 3.4/4.0), available full-time in HCMC, FPT Software OJT alumnus, SIT Singapore Hackathon Champion 2026.",
     keywords: "Lê Trí Trung Business Analyst, IT BA TP.HCM, IT BA Đà Nẵng, Đại học FPT GPA 3.4, SIT Singapore Hackathon"
   },
   "/achievements": {
     titleVi: "Học Vấn, Giải Thưởng Quốc Tế & Chứng Chỉ | Lê Trí Trung (IT BA)",
     titleEn: "Education, International Honors & Certifications | Le Tri Trung (IT BA)",
-    descVi: "Tổng hợp học vấn Đại học FPT (GPA 3.4/4.0), Quán quân Hackathon tại SIT Singapore 2026, Đồng tác giả bài báo quốc tế ICTA 2026, IELTS 6.0 và 7 chứng chỉ chuyên môn.",
-    descEn: "Academic and honor dossier: FPT University (GPA 3.4/4.0), SIT Singapore Hackathon Winner 2026, ICTA 2026 Co-Author, IELTS 6.0, and 7 professional certifications.",
+    descVi: "Tổng hợp học vấn Đại học FPT (Đã tốt nghiệp 12/2026, GPA 3.4/4.0), Quán quân Hackathon tại SIT Singapore 2026, Đồng tác giả bài báo quốc tế ICTA 2026, IELTS 6.0 và 12 chứng chỉ chuyên môn.",
+    descEn: "Academic and honor dossier: FPT University Graduate (12/2026, GPA 3.4/4.0), SIT Singapore Hackathon Winner 2026, ICTA 2026 Co-Author, IELTS 6.0, and 12 professional certifications.",
     keywords: "học vấn Lê Trí Trung, SIT Singapore Hackathon, ICTA 2026, IELTS 6.0, Đại học FPT"
   },
   "/blog": {

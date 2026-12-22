@@ -69,12 +69,12 @@ const CATEGORY_CONFIG = {
     labelEn: 'FPT University & AI Research',
     locationVi: 'Trường Đại học FPT',
     locationEn: 'FPT University',
-    roleTagVi: 'Tốt nghiệp 12/2026 · Kỹ thuật Phần mềm',
-    roleTagEn: 'Grad 12/2026 · Software Engineering',
+    roleTagVi: 'Đã tốt nghiệp (12/2026) · Cử nhân Kỹ thuật Phần mềm',
+    roleTagEn: 'Graduated (12/2026) · B.S. Software Engineering',
     metrics: [
       { labelVi: 'Giải thưởng Quốc tế', labelEn: 'International Award', val: 'Quán Quân SIT Singapore 2026' },
       { labelVi: 'Công bố khoa học', labelEn: 'Research Paper', val: 'Đồng tác giả ICTA 2026' },
-      { labelVi: 'Điểm trung bình tích lũy', labelEn: 'Cumulative GPA', val: 'GPA 3.4/4.0 (Tốt nghiệp 12/2026)' }
+      { labelVi: 'Điểm trung bình tích lũy', labelEn: 'Cumulative GPA', val: 'GPA 3.4/4.0 (Đã tốt nghiệp 12/2026)' }
     ]
   },
   'global/mobility-exchange': {
