@@ -27,10 +27,10 @@ const STATIC_ROUTES = [
     breadcrumb: 'Giới Thiệu Lê Trí Trung',
     title: 'Giới Thiệu Lê Trí Trung — IT Business Analyst & Product Team Lead (ĐH FPT GPA 3.4/4.0)',
     description:
-      'Hồ sơ xác thực về Lê Trí Trung (sinh ngày 26/05/2005): IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, Cử nhân Kỹ thuật Phần mềm ĐH FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), cựu học sinh THPT Phan Châu Trinh (GPA 9.2/10.0), Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore 2026, IELTS 6.0.',
+      'Hồ sơ xác thực về Lê Trí Trung (sinh ngày 26/05/2005): IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, đã tốt nghiệp Cử nhân Kỹ thuật Phần mềm ĐH FPT (12/2026, GPA 3.4/4.0), sẵn sàng full-time tại TP.HCM, cựu học sinh THPT Phan Châu Trinh (GPA 9.2/10.0), Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore 2026, IELTS 6.0.',
     facts: [
       'Vai trò hiện tại: IT Business Analyst & Trưởng nhóm Phát triển Sản phẩm tại SynapForge Solutions (synapforge.id.vn).',
-      'Học vấn: Cử nhân Kỹ thuật Phần mềm Đại học FPT (Tốt nghiệp 12/2026 · GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia (12/2023), THPT Phan Châu Trinh Đà Nẵng (GPA 9.2/10.0).',
+      'Học vấn: Đã tốt nghiệp Cử nhân Kỹ thuật Phần mềm Đại học FPT (12/2026 · GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia (12/2023), THPT Phan Châu Trinh Đà Nẵng (GPA 9.2/10.0).',
       'Kinh nghiệm doanh nghiệp: Thực tập sinh OJT tại FPT Software Đà Nẵng (SQL, Postman API, Agile/Scrum, OutSystems).',
       'Thành tích & Chứng chỉ: Quán quân Hackathon Computer Vision 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS Academic 6.0, 374 Atomic FRs SRS & 8.872 Test Cases.',
     ],
@@ -68,7 +68,7 @@ const STATIC_ROUTES = [
     breadcrumb: 'Thành Tích & Chứng Chỉ',
     title: 'Thành Tích Lê Trí Trung — Quán Quân SIT Singapore 2026, ICTA 2026 & 12 Chứng Chỉ BA/PM/Dữ Liệu',
     description:
-      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 12 chứng chỉ BA, PM & Dữ liệu xác thực.',
+      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Đã tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 12 chứng chỉ BA, PM & Dữ liệu xác thực.',
     facts: [
       'Giải Nhất (Winner) Hackathon Computer Vision 2026 tại Viện Công nghệ Singapore (SIT Singapore × FPT Education).',
       'Đồng tác giả Bài báo Khoa học Quốc tế ICTA 2026 (ThreadLearn AI Race-Condition Repair, 73.3%).',
@@ -187,6 +187,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/technical-ba-karl-wiegers-zero-manage-rule-visual-paradigm-automation',
     pageType: 'TechArticle',
+    datePublished: '2026-11-06',
+    dateModified: '2026-12-22',
     breadcrumb: 'Chuẩn Hóa 374 Atomic FRs Karl Wiegers',
     title: 'Chuẩn Hóa 374 Atomic FRs Theo Karl Wiegers & 460+ Sơ Đồ Visual Paradigm | Lê Trí Trung',
     description:
@@ -195,6 +197,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/biensovip-solo-mvp-30-days-security-scope',
     pageType: 'TechArticle',
+    datePublished: '2026-08-28',
+    dateModified: '2026-12-22',
     breadcrumb: 'Biensovip.com MVP 30 Ngày & Redis Lock',
     title: 'Xây Dựng & Vận Hành MVP Sàn Biensovip.com Trong 30 Ngày: Phạm Vi, Bảo Mật & Redis Lock | Lê Trí Trung',
     description:
@@ -203,6 +207,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/biensovip-postgresql-vs-mongodb-multi-filter',
     pageType: 'TechArticle',
+    datePublished: '2026-08-14',
+    dateModified: '2026-12-22',
     breadcrumb: 'PostgreSQL GIN Index <8ms Trên Biensovip',
     title: 'Biensovip.com: Vì Sao Chọn PostgreSQL GIN Index (<8ms) Thay Vì MongoDB Cho 1,1M+ Biển Số? | Lê Trí Trung',
     description:
@@ -211,6 +217,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/brandhub-resilient-rabbitmq-dead-letter-retry-architecture',
     pageType: 'TechArticle',
+    datePublished: '2026-02-18',
+    dateModified: '2026-12-22',
     breadcrumb: 'RabbitMQ DLQ Trên BrandHub',
     title: 'Thiết Kế Hàng Đợi RabbitMQ Dead Letter Queue (DLQ) 0% Mất Tin Trên BrandHub | Lê Trí Trung',
     description:
@@ -219,6 +227,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/the-mc-hub-ai-speech-analysis-microservice',
     pageType: 'TechArticle',
+    datePublished: '2026-07-20',
+    dateModified: '2026-12-22',
     breadcrumb: 'Microservice DSP Giọng Nói The MC Hub',
     title: 'Xây Dựng Microservice Chấm Điểm Giọng Nói 10 Chỉ Số Âm Học (DSP + Whisper) Cho The MC Hub | Lê Trí Trung',
     description:
@@ -227,6 +237,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/job-finder-team-leadership-git-flow-jwt-security',
     pageType: 'TechArticle',
+    datePublished: '2025-11-14',
+    dateModified: '2026-12-22',
     breadcrumb: 'Điều Phối Nhóm & Đặc Tả Job Finder',
     title: 'Điều Phối Nhóm 6 Thành Viên Xây Dựng Job Finder: Git Flow, RBAC JWT & PayOS Webhook | Lê Trí Trung',
     description:
@@ -235,6 +247,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/fpt-software-internship-outsystems-lowcode-vs-highcode-architecture',
     pageType: 'TechArticle',
+    datePublished: '2026-01-20',
+    dateModified: '2026-12-22',
     breadcrumb: 'Kinh Nghiệm Thực Tập FPT Software',
     title: 'Đúc Kết Kỳ Thực Tập FPT Software: Kiến Trúc 4-Layer OutSystems Đặt Cạnh Spring Boot & .NET | Lê Trí Trung',
     description:
@@ -243,6 +257,8 @@ const STATIC_ROUTES = [
   {
     route: '/blog/threadlearn-javascript-concurrency-bugs',
     pageType: 'TechArticle',
+    datePublished: '2026-06-11',
+    dateModified: '2026-12-22',
     breadcrumb: 'ThreadLearn ICTA 2026 Research',
     title: 'ThreadLearn (ICTA 2026): Tinh Chỉnh Qwen2.5-Coder 1.5B QLoRA Sửa Lỗi Race-Condition JS | Lê Trí Trung',
     description:
@@ -266,22 +282,57 @@ function escapeText(str) {
 }
 
 function buildRouteJsonLd(item, canonicalUrl) {
-  const breadcrumb = {
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Lê Trí Trung — Trang Chủ',
-        item: `${SITE_URL}/`,
-      },
+  const itemListElement = [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Lê Trí Trung — Trang Chủ',
+      item: `${SITE_URL}/`,
+    },
+  ];
+
+  if (item.route.startsWith('/projects/')) {
+    itemListElement.push(
       {
         '@type': 'ListItem',
         position: 2,
+        name: '5 Case Study Nghiệp Vụ BA Chủ Lực',
+        item: `${SITE_URL}/projects`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
         name: item.breadcrumb || item.title,
         item: canonicalUrl,
+      }
+    );
+  } else if (item.route.startsWith('/blog/')) {
+    itemListElement.push(
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Blog Kỹ Thuật & Nghiệp Vụ BA',
+        item: `${SITE_URL}/blog`,
       },
-    ],
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: item.breadcrumb || item.title,
+        item: canonicalUrl,
+      }
+    );
+  } else {
+    itemListElement.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: item.breadcrumb || item.title,
+      item: canonicalUrl,
+    });
+  }
+
+  const breadcrumb = {
+    '@type': 'BreadcrumbList',
+    itemListElement,
   };
 
   const entityNode = {
@@ -298,10 +349,14 @@ function buildRouteJsonLd(item, canonicalUrl) {
   if (item.pageType === 'SoftwareApplication') {
     entityNode.applicationCategory = 'BusinessApplication';
     entityNode.operatingSystem = 'Web';
+    entityNode.image = `${SITE_URL}/og-image.png`;
   } else if (item.pageType === 'TechArticle') {
     entityNode.headline = item.title;
     entityNode.mainEntityOfPage = canonicalUrl;
     entityNode.publisher = { '@id': `${SITE_URL}/#organization` };
+    entityNode.image = `${SITE_URL}/og-image.png`;
+    if (item.datePublished) entityNode.datePublished = item.datePublished;
+    if (item.dateModified) entityNode.dateModified = item.dateModified;
   }
 
   return JSON.stringify({
@@ -351,6 +406,16 @@ function buildRouteHtml(template, item) {
     /<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[^"]*"\s*\/?>/,
     `<link rel="alternate" hreflang="x-default" href="${canonicalUrl}"/>`
   );
+  const ogType = item.route.startsWith('/blog/')
+    ? 'article'
+    : item.route === '/about' || item.route === '/resume'
+    ? 'profile'
+    : 'website';
+
+  html = html.replace(
+    /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/,
+    `<meta property="og:type" content="${ogType}"/>`
+  );
   html = html.replace(
     /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
     `<meta property="og:url" content="${canonicalUrl}"/>`
@@ -377,7 +442,9 @@ function buildRouteHtml(template, item) {
   );
 
   // Inject route-specific Breadcrumb + Entity JSON-LD before </head>
-  const routeJsonLdScript = `<script id="route-prerender-jsonld" type="application/ld+json">${buildRouteJsonLd(item, canonicalUrl)}</script>`;
+  const routeJsonLdRaw = buildRouteJsonLd(item, canonicalUrl);
+  JSON.parse(routeJsonLdRaw); // Fail build if malformed JSON-LD
+  const routeJsonLdScript = `<script id="route-prerender-jsonld" type="application/ld+json">${routeJsonLdRaw}</script>`;
   html = html.replace('</head>', `${routeJsonLdScript}</head>`);
 
   // Replace root pre-rendered HTML shell with route-specific semantic HTML
@@ -386,9 +453,12 @@ function buildRouteHtml(template, item) {
     () => buildRootHtml(item, canonicalUrl)
   );
 
-  // Verify assertions so broken canonicals or empty roots can never ship silently
+  // Verify assertions so broken canonicals, og:type, or empty roots can never ship silently
   if (!html.includes(`rel="canonical" href="${canonicalUrl}"`)) {
     throw new Error(`[postbuildSeo] Canonical assertion failed for ${canonicalUrl}`);
+  }
+  if (!html.includes(`property="og:type" content="${ogType}"`)) {
+    throw new Error(`[postbuildSeo] og:type assertion failed for ${canonicalUrl}`);
   }
   if (!html.includes('data-seo-prerender="true"')) {
     throw new Error(`[postbuildSeo] Root pre-render HTML assertion failed for ${canonicalUrl}`);
@@ -411,6 +481,24 @@ for (const item of STATIC_ROUTES) {
   generatedCount++;
 }
 
-fs.writeFileSync(path.join(BUILD_DIR, '404.html'), baseHtml, 'utf8');
+// Build dedicated noindex 404.html (must NOT claim homepage canonical or index, follow)
+let notFoundHtml = baseHtml
+  .replace(/<title>[\s\S]*?<\/title>/, '<title>404 — Không Tìm Thấy Trang | Lê Trí Trung</title>')
+  .replace(
+    /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/,
+    '<meta name="robots" content="noindex, nofollow"/>'
+  )
+  .replace(
+    /<meta\s+name="googlebot"\s+content="[^"]*"\s*\/?>/,
+    '<meta name="googlebot" content="noindex, nofollow"/>'
+  )
+  .replace(
+    /<meta\s+name="bingbot"\s+content="[^"]*"\s*\/?>/,
+    '<meta name="bingbot" content="noindex, nofollow"/>'
+  )
+  .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/, '')
+  .replace(/<link\s+rel="alternate"\s+hreflang="[^"]*"\s+href="[^"]*"\s*\/?>/g, '');
 
-console.log(`[postbuildSeo] Pre-rendered ${generatedCount} static SEO route HTML files + 404.html (canonical & #root assertions passed).`);
+fs.writeFileSync(path.join(BUILD_DIR, '404.html'), notFoundHtml, 'utf8');
+
+console.log(`[postbuildSeo] Pre-rendered ${generatedCount} static SEO route HTML files + noindex 404.html (canonical, og:type, JSON-LD & #root assertions passed).`);

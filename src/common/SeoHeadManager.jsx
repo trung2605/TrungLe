@@ -24,9 +24,9 @@ export const ROUTE_META = {
     titleVi: 'Giới Thiệu Lê Trí Trung — IT Business Analyst & Product Team Lead (ĐH FPT GPA 3.4/4.0)',
     titleEn: 'About Le Tri Trung (Lê Trí Trung) — IT Business Analyst & Product Team Lead (FPTU GPA 3.4/4.0)',
     descVi:
-      'Hồ sơ xác thực về Lê Trí Trung (sinh ngày 26/05/2005): IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, Cử nhân Kỹ thuật Phần mềm ĐH FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), cựu học sinh THPT Phan Châu Trinh (GPA 9.2/10.0), Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore 2026, IELTS 6.0.',
+      'Hồ sơ xác thực về Lê Trí Trung (sinh ngày 26/05/2005): IT Business Analyst & Trưởng nhóm Sản phẩm tại SynapForge Solutions, đã tốt nghiệp Cử nhân Kỹ thuật Phần mềm ĐH FPT (12/2026, GPA 3.4/4.0), sẵn sàng full-time tại TP.HCM, cựu học sinh THPT Phan Châu Trinh (GPA 9.2/10.0), Thực tập sinh FPT Software, Quán quân Hackathon tại SIT Singapore 2026, IELTS 6.0.',
     descEn:
-      'Verified profile of Le Tri Trung (born May 26, 2005): IT Business Analyst & Product Team Lead at SynapForge Solutions, FPT University B.S. Software Engineering (Grad 12/2026, GPA 3.4/4.0), Phan Chau Trinh High School (GPA 9.2/10.0), FPT Software alumnus, SIT Singapore Hackathon Winner 2026, IELTS 6.0.',
+      'Verified profile of Le Tri Trung (born May 26, 2005): IT Business Analyst & Product Team Lead at SynapForge Solutions, FPT University B.S. Software Engineering Graduate (12/2026, GPA 3.4/4.0), available full-time in HCMC, Phan Chau Trinh High School (GPA 9.2/10.0), FPT Software alumnus, SIT Singapore Hackathon Winner 2026, IELTS 6.0.',
     keywords:
       'Lê Trí Trung là ai, tiểu sử Lê Trí Trung, Lê Trí Trung Business Analyst, Lê Trí Trung Đại học FPT, Lê Trí Trung Phan Châu Trinh, Lê Trí Trung FPT Software, Le Tri Trung IT BA',
     breadcrumbVi: 'Giới Thiệu Lê Trí Trung',
@@ -63,9 +63,9 @@ export const ROUTE_META = {
     titleVi: 'Thành Tích Lê Trí Trung — Quán Quân SIT Singapore 2026, ICTA 2026 & 12 Chứng Chỉ BA/PM/Dữ Liệu',
     titleEn: 'Achievements of Le Tri Trung — SIT Singapore Hackathon Winner, ICTA 2026 & 12 Verified Credentials',
     descVi:
-      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 12 chứng chỉ BA, PM & Dữ liệu xác thực.',
+      'Hồ sơ học vấn và giải thưởng xác thực của Lê Trí Trung: Đại học FPT (Đã tốt nghiệp 12/2026, GPA 3.4/4.0), Du học chuyển tiếp TAR UMT Malaysia, Quán quân Hackathon CV 2026 (SIT Singapore), Đồng tác giả ICTA 2026, IELTS 6.0 và 12 chứng chỉ BA, PM & Dữ liệu xác thực.',
     descEn:
-      'Verified academic honors and credentials of Le Tri Trung: FPT University (Grad 12/2026, GPA 3.4/4.0), TAR UMT Malaysia exchange, SIT Singapore Hackathon CV 2026 Winner, ICTA 2026 Co-Author, IELTS 6.0, and 12 curated BA, PM & Data credentials.',
+      'Verified academic honors and credentials of Le Tri Trung: FPT University Graduate (12/2026, GPA 3.4/4.0), TAR UMT Malaysia exchange, SIT Singapore Hackathon CV 2026 Winner, ICTA 2026 Co-Author, IELTS 6.0, and 12 curated BA, PM & Data credentials.',
     keywords:
       'thành tích Lê Trí Trung, giải thưởng Lê Trí Trung, Lê Trí Trung Hackathon Computer Vision 2026, Lê Trí Trung SIT Singapore, Lê Trí Trung ICTA 2026, chứng chỉ Lê Trí Trung, Lê Trí Trung IELTS 6.0',
     breadcrumbVi: 'Thành Tích & Chứng Chỉ',
@@ -154,6 +154,14 @@ const SeoHeadManager = () => {
     setOrCreateLink('alternate', canonicalUrl, { hreflang: 'en-US' });
     setOrCreateLink('alternate', canonicalUrl, { hreflang: 'x-default' });
     setOrCreateMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    setOrCreateMeta('meta[name="twitter:url"]', 'name', 'twitter:url', canonicalUrl);
+
+    const ogType = cleanPath.startsWith('/blog/')
+      ? 'article'
+      : cleanPath === '/' || cleanPath === '/about' || cleanPath === '/resume'
+      ? 'profile'
+      : 'website';
+    setOrCreateMeta('meta[property="og:type"]', 'property', 'og:type', ogType);
 
     // Dynamic routes (/projects/:id and /blog/:slug) manage their own specific title/desc/schema
     const routeConfig = ROUTE_META[cleanPath];

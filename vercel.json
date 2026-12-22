@@ -2,6 +2,43 @@
   "installCommand": "npm install --legacy-peer-deps",
   "buildCommand": "CI=false npm run build",
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services",
+      "destination": "/dich-vu",
+      "permanent": true
+    },
+    {
+      "source": "/du-an",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/du-an/:id",
+      "destination": "/projects/:id",
+      "permanent": true
+    },
+    {
+      "source": "/education",
+      "destination": "/achievements",
+      "permanent": true
+    },
+    {
+      "source": "/certificates",
+      "destination": "/achievements",
+      "permanent": true
+    },
+    {
+      "source": "/prizes",
+      "destination": "/achievements",
+      "permanent": true
+    },
+    {
+      "source": "/activities",
+      "destination": "/achievements",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -9,6 +46,36 @@
         {
           "key": "X-Robots-Tag",
           "value": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/404.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },

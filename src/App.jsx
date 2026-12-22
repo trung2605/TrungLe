@@ -6,6 +6,7 @@ import { ThemeContextProvider } from './contexts/ThemeContext';
 import MainLayout from './layout/MainLayout/MainLayout';
 import PageLoader from './common/PageLoader';
 import ScrollToTop from './components/ScrollToTop';
+import SeoHeadManager from './common/SeoHeadManager';
 
 // Route-level code splitting — each page ships as its own chunk
 const HomePage = lazy(() => import('./pages/HomePage'));
@@ -57,6 +58,7 @@ function App() {
     <ThemeContextProvider>
       <AppContextProvider>
         <Router>
+          <SeoHeadManager />
           <ScrollToTop />
           <div className="App">
             <Suspense fallback={<PageLoader />}>

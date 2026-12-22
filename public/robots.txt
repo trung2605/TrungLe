@@ -7,6 +7,10 @@ User-agent: *
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
+Allow: /CV_LeTriTrung_IT_BA_VI.pdf
+Allow: /CV_LeTriTrung_IT_BA_EN.pdf
+Allow: /CV_LeTriTrung_Product_APM_VI.pdf
+Allow: /CV_LeTriTrung_Product_APM_EN.pdf
 Allow: /LeTriTrung_VI.pdf
 Allow: /LeTriTrung_EN.pdf
 
